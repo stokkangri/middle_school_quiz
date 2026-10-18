@@ -1,0 +1,5512 @@
+[
+  {
+    "id": "exp-plant_cells-001",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "plant_cells",
+    "question": "Plasmodesmata are",
+    "explanation": "Plasmodesmata are tiny living connections through the cell wall. Materials and signals can pass from one cell to the next.",
+    "options": [
+      "channels through cell walls that connect neighboring cells",
+      "pores on a leaf that let gases in",
+      "the tubes that carry water up a stem",
+      "hairs that absorb water from soil"
+    ],
+    "answer": "channels through cell walls that connect neighboring cells"
+  },
+  {
+    "id": "exp-plant_cells-002",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "plant_cells",
+    "question": "In a chloroplast, the fluid around the thylakoid membranes is the",
+    "explanation": "The stroma is the fluid-filled space of the chloroplast. The sugar-building reactions of photosynthesis happen there. Stacks of thylakoids are grana.",
+    "options": [
+      "stroma",
+      "grana",
+      "matrix",
+      "cuticle"
+    ],
+    "answer": "stroma"
+  },
+  {
+    "id": "exp-plant_cells-003",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "plant_cells",
+    "question": "A stack of thylakoids inside a chloroplast is called a",
+    "explanation": "Thylakoids are membrane sacs. A stack of them is a granum (plural grana). Chlorophyll sits in those membranes.",
+    "options": [
+      "granum",
+      "stoma",
+      "pit",
+      "nodule"
+    ],
+    "answer": "granum"
+  },
+  {
+    "id": "exp-plant_cells-004",
+    "type": "true_false",
+    "difficulty": "easy",
+    "topic": "plant_cells",
+    "question": "A green plant cell has mitochondria as well as chloroplasts.",
+    "explanation": "Chloroplasts make sugars. Mitochondria break sugars down for usable energy. A plant cell needs both.",
+    "answer": true
+  },
+  {
+    "id": "exp-plant_cells-005",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "plant_cells",
+    "question": "Which plastid stores the colored pigments that turn many ripe fruits and flower petals orange, yellow, or red?",
+    "explanation": "Chromoplasts hold pigments such as carotenoids. Chloroplasts are green. Amyloplasts store starch.",
+    "options": [
+      "Chromoplast",
+      "Amyloplast",
+      "Nucleus",
+      "Ribosome"
+    ],
+    "answer": "Chromoplast"
+  },
+  {
+    "id": "exp-plant_cells-006",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "plant_cells",
+    "question": "A potato cell stores starch in colorless plastids called",
+    "explanation": "Amyloplasts are plastids packed with starch grains. They are not green, so a potato tuber is not a photosynthetic organ.",
+    "options": [
+      "amyloplasts",
+      "chromoplasts",
+      "stomata",
+      "lenticels"
+    ],
+    "answer": "amyloplasts"
+  },
+  {
+    "id": "exp-plant_cells-007",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "plant_cells",
+    "question": "The membrane that surrounds the central vacuole is the",
+    "explanation": "The tonoplast controls what enters and leaves the vacuole. The middle lamella is the sticky layer between cell walls, not a vacuole membrane.",
+    "options": [
+      "tonoplast",
+      "cuticle",
+      "Casparian strip",
+      "middle lamella"
+    ],
+    "answer": "tonoplast"
+  },
+  {
+    "id": "exp-plant_cells-008",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "plant_cells",
+    "question": "The pectin-rich layer that sticks neighboring plant cells together is the",
+    "explanation": "The middle lamella lies between the primary walls of adjacent cells. Pectin in that layer acts like a glue.",
+    "options": [
+      "middle lamella",
+      "cuticle",
+      "tonoplast",
+      "bark"
+    ],
+    "answer": "middle lamella"
+  },
+  {
+    "id": "exp-plant_cells-009",
+    "type": "true_false",
+    "difficulty": "medium",
+    "topic": "plant_cells",
+    "question": "When a plant cell builds a thick secondary wall, that wall is laid down inside the primary wall.",
+    "explanation": "The primary wall is made while the cell is still growing. A secondary wall, if the cell makes one, is added later on the inside.",
+    "answer": true
+  },
+  {
+    "id": "exp-plant_cells-010",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "plant_cells",
+    "question": "The main strengthening carbohydrate in a young plant cell wall is",
+    "explanation": "Cellulose fibers give the wall strength. Chitin is typical of fungal cell walls. Glycogen is an animal storage carbohydrate.",
+    "options": [
+      "cellulose",
+      "chitin",
+      "glycogen",
+      "keratin"
+    ],
+    "answer": "cellulose"
+  },
+  {
+    "id": "exp-plant_cells-011",
+    "type": "multi_select",
+    "difficulty": "hard",
+    "topic": "plant_cells",
+    "question": "Select ALL of these structures that contain their own DNA.",
+    "explanation": "Chloroplasts and mitochondria have small circular DNA molecules of their own, in addition to the DNA in the nucleus. The vacuole does not.",
+    "options": [
+      "Nucleus",
+      "Chloroplast",
+      "Mitochondrion",
+      "Central vacuole"
+    ],
+    "answer": [
+      "Nucleus",
+      "Chloroplast",
+      "Mitochondrion"
+    ]
+  },
+  {
+    "id": "exp-plant_cells-012",
+    "type": "free_response",
+    "difficulty": "easy",
+    "topic": "plant_cells",
+    "question": "Name the green pigment that captures light in a chloroplast.",
+    "explanation": "Chlorophyll absorbs light energy for photosynthesis. It is built into the thylakoid membranes.",
+    "answer": "chlorophyll",
+    "accept": [
+      "chlorophyll",
+      "chlorophyll a",
+      "chlorophyll b"
+    ]
+  },
+  {
+    "id": "exp-plant_cells-013",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "plant_cells",
+    "question": "Where is the cell membrane of a plant cell?",
+    "explanation": "The cell wall is the outer support. The living cell membrane is pressed against the inside of that wall when the cell is firm.",
+    "options": [
+      "Just inside the cell wall",
+      "Outside the cell wall",
+      "Only inside the nucleus",
+      "Only in root hairs"
+    ],
+    "answer": "Just inside the cell wall"
+  },
+  {
+    "id": "exp-plant_cells-014",
+    "type": "true_false",
+    "difficulty": "hard",
+    "topic": "plant_cells",
+    "question": "Chlorophyll is embedded in the thylakoid membranes, not dissolved in the central vacuole.",
+    "explanation": "Light is captured on the thylakoid membranes. The vacuole stores water and other materials. It is not the site of the light reactions.",
+    "answer": true
+  },
+  {
+    "id": "exp-plant_cells-015",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "plant_cells",
+    "question": "A pit in a plant cell wall is",
+    "explanation": "Pits are thin spots in the wall. Plasmodesmata often pass through pit pairs, so neighboring cells stay connected.",
+    "options": [
+      "a thin region where transport between cells is easier",
+      "a pore between two guard cells",
+      "a bud on a potato",
+      "an annual growth ring"
+    ],
+    "answer": "a thin region where transport between cells is easier"
+  },
+  {
+    "id": "exp-plant_cells-016",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "plant_cells",
+    "question": "Which comparison is correct?",
+    "explanation": "The membrane decides much of what enters and leaves. The cellulose wall supports the cell and keeps it from bursting when it takes in water.",
+    "options": [
+      "The cell wall is nonliving support; the cell membrane is a living boundary",
+      "The cell wall controls every molecule that enters; the membrane is only for support",
+      "Both the wall and the membrane are made of cellulose",
+      "Animal cells have a cellulose wall and plant cells do not"
+    ],
+    "answer": "The cell wall is nonliving support; the cell membrane is a living boundary"
+  },
+  {
+    "id": "exp-roots-017",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "roots",
+    "question": "From the tip of a root upward, the usual order of regions is",
+    "explanation": "The cap covers the tip. Just behind it, cells divide, then lengthen, then mature. Root hairs form in the mature region.",
+    "options": [
+      "root cap, cell division, elongation, maturation",
+      "maturation, root cap, elongation, cell division",
+      "elongation, bark, root cap, flower",
+      "root hair, petal, cap, bud"
+    ],
+    "answer": "root cap, cell division, elongation, maturation"
+  },
+  {
+    "id": "exp-roots-018",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "roots",
+    "question": "A root hair is",
+    "explanation": "Each root hair is part of a single epidermis cell. The extra surface area takes in water and minerals. A lateral root is a whole new root, not a hair.",
+    "options": [
+      "a thin extension of one epidermal cell",
+      "a branch root with its own xylem and phloem",
+      "a leaf modified for climbing",
+      "the cap that protects the tip"
+    ],
+    "answer": "a thin extension of one epidermal cell"
+  },
+  {
+    "id": "exp-roots-019",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "roots",
+    "question": "Lateral roots begin in the",
+    "explanation": "The pericycle is a thin layer just inside the endodermis. New branch roots start there and push out through the cortex.",
+    "options": [
+      "pericycle",
+      "root cap",
+      "palisade mesophyll",
+      "anther"
+    ],
+    "answer": "pericycle"
+  },
+  {
+    "id": "exp-roots-020",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "roots",
+    "question": "The Casparian strip forces water and dissolved minerals to",
+    "explanation": "The strip is a waxy band in the endodermis walls. Water cannot sneak between those cells, so the plant can select which minerals enter the xylem.",
+    "options": [
+      "cross a cell membrane before entering the vascular cylinder",
+      "travel only through the bark",
+      "skip the root and enter a leaf directly",
+      "leave the plant through stomata"
+    ],
+    "answer": "cross a cell membrane before entering the vascular cylinder"
+  },
+  {
+    "id": "exp-roots-021",
+    "type": "true_false",
+    "difficulty": "easy",
+    "topic": "roots",
+    "question": "A carrot is a taproot that stores food.",
+    "explanation": "A taproot has one main root. Carrots, beets, and dandelions store food in that thickened root.",
+    "answer": true
+  },
+  {
+    "id": "exp-roots-022",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "roots",
+    "question": "Grasses usually have",
+    "explanation": "Fibrous roots spread near the surface and hold soil. Many monocots, including grasses, grow this way.",
+    "options": [
+      "a fibrous root system of many similar roots",
+      "one woody taproot and no side roots",
+      "roots only above the soil",
+      "no roots, only rhizoids"
+    ],
+    "answer": "a fibrous root system of many similar roots"
+  },
+  {
+    "id": "exp-roots-023",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "roots",
+    "question": "Prop roots of corn are",
+    "explanation": "Adventitious roots arise from a stem or leaf rather than from another root. Corn prop roots help keep the stalk upright.",
+    "options": [
+      "adventitious roots that grow from the stem and brace the plant",
+      "root hairs on the taproot",
+      "fungal threads around the root",
+      "the root cap itself"
+    ],
+    "answer": "adventitious roots that grow from the stem and brace the plant"
+  },
+  {
+    "id": "exp-roots-024",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "roots",
+    "question": "Pneumatophores of a mangrove are roots that",
+    "explanation": "Mangrove roots often sit in waterlogged mud, where oxygen is scarce. Pneumatophores are aerial roots used for gas exchange.",
+    "options": [
+      "stick up into the air and help the roots get oxygen",
+      "store starch like a carrot",
+      "make pollen",
+      "are the same structure as root hairs"
+    ],
+    "answer": "stick up into the air and help the roots get oxygen"
+  },
+  {
+    "id": "exp-roots-025",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "roots",
+    "question": "Mycorrhizae are",
+    "explanation": "The fungus extends the absorbing surface and takes up minerals. The plant shares sugars. Both partners benefit.",
+    "options": [
+      "a partnership between a fungus and plant roots",
+      "bacteria that cause leaf spots",
+      "the zones of a root tip",
+      "woody rings in a stem"
+    ],
+    "answer": "a partnership between a fungus and plant roots"
+  },
+  {
+    "id": "exp-roots-026",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "roots",
+    "question": "Swellings on the roots of beans and clover often house",
+    "explanation": "Rhizobia in those nodules turn nitrogen gas into forms the plant can use. The plant supplies the bacteria with sugars.",
+    "options": [
+      "nitrogen-fixing bacteria",
+      "pollen grains",
+      "chloroplasts that replace leaves",
+      "seed cones"
+    ],
+    "answer": "nitrogen-fixing bacteria"
+  },
+  {
+    "id": "exp-roots-027",
+    "type": "true_false",
+    "difficulty": "medium",
+    "topic": "roots",
+    "question": "In many dicot roots, the xylem forms a star or cross in the center, with no pith.",
+    "explanation": "A common dicot root has a solid core of xylem. Many monocot roots have a ring of vascular tissue around a pith.",
+    "answer": true
+  },
+  {
+    "id": "exp-roots-028",
+    "type": "free_response",
+    "difficulty": "easy",
+    "topic": "roots",
+    "question": "What protective tissue covers the very tip of a growing root?",
+    "explanation": "The root cap protects the dividing cells as the tip pushes through soil. Cells of the cap wear away and are replaced.",
+    "answer": "root cap",
+    "accept": [
+      "root cap",
+      "the root cap",
+      "cap"
+    ]
+  },
+  {
+    "id": "exp-roots-029",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "roots",
+    "question": "A sweet potato is a storage root. A white potato is",
+    "explanation": "A white potato has buds (the eyes) and forms underground from a stem. A sweet potato is a swollen root and does not have those stem buds.",
+    "options": [
+      "a stem tuber",
+      "also a root, with no buds",
+      "a fruit",
+      "a leaf bud"
+    ],
+    "answer": "a stem tuber"
+  },
+  {
+    "id": "exp-roots-030",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "roots",
+    "question": "Rhizoids of a moss differ from true roots because rhizoids",
+    "explanation": "Rhizoids anchor a moss and may absorb some water, but they are not true roots. Mosses lack vascular tissue.",
+    "options": [
+      "do not have xylem and phloem",
+      "make seeds",
+      "are always woody",
+      "contain annual rings"
+    ],
+    "answer": "do not have xylem and phloem"
+  },
+  {
+    "id": "exp-roots-031",
+    "type": "data_analysis",
+    "difficulty": "medium",
+    "topic": "roots",
+    "question": "Which root job increased the most when root hairs were present?",
+    "explanation": "The large gap is in water uptake. Root hairs add surface area for absorption. Stem height changed much less in this short trial.",
+    "stimulus": "Two sets of young radish seedlings were grown for one week. One set had its root hairs left intact. The other had the root-hair zone kept too wet and compacted, so almost no hairs formed. Values are practice measurements.",
+    "options": [
+      "Water uptake",
+      "Seed production",
+      "Flower number",
+      "Wood thickness"
+    ],
+    "answer": "Water uptake",
+    "chart": {
+      "type": "bar",
+      "xLabel": "What was measured",
+      "yLabel": "Relative amount",
+      "points": [
+        {
+          "label": "Water uptake, with hairs",
+          "value": 48
+        },
+        {
+          "label": "Water uptake, few hairs",
+          "value": 15
+        },
+        {
+          "label": "Stem height, with hairs",
+          "value": 12
+        },
+        {
+          "label": "Stem height, few hairs",
+          "value": 9
+        }
+      ]
+    }
+  },
+  {
+    "id": "exp-roots-032",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "roots",
+    "question": "The main functions of most roots are to",
+    "explanation": "Roots hold the plant in place and take in water and dissolved minerals. Some roots also store food.",
+    "options": [
+      "anchor the plant and absorb water and minerals",
+      "make pollen and nectar",
+      "open and close stomata",
+      "produce annual wood rings"
+    ],
+    "answer": "anchor the plant and absorb water and minerals"
+  },
+  {
+    "id": "exp-stems-033",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "stems",
+    "question": "A node on a stem is the place where",
+    "explanation": "Nodes are the attachment points. The stretch of stem between two nodes is an internode.",
+    "options": [
+      "a leaf and a bud attach",
+      "root hairs form",
+      "pollen is made",
+      "the root cap wears away"
+    ],
+    "answer": "a leaf and a bud attach"
+  },
+  {
+    "id": "exp-stems-034",
+    "type": "free_response",
+    "difficulty": "easy",
+    "topic": "stems",
+    "question": "What is the section of stem between two nodes called?",
+    "explanation": "Nodes bear leaves and buds. The internode is the length of stem between those points.",
+    "answer": "internode",
+    "accept": [
+      "internode",
+      "an internode",
+      "internodes"
+    ]
+  },
+  {
+    "id": "exp-stems-035",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "stems",
+    "question": "An axillary bud grows",
+    "explanation": "That angle is the leaf axil. The bud there can become a branch or a flower.",
+    "options": [
+      "at the angle between a leaf and the stem",
+      "only at the root tip",
+      "inside a seed's endosperm",
+      "on the surface of a petal"
+    ],
+    "answer": "at the angle between a leaf and the stem"
+  },
+  {
+    "id": "exp-stems-036",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "stems",
+    "question": "Apical dominance means the tip of the shoot",
+    "explanation": "Auxin from the shoot tip keeps many axillary buds from growing out. If the tip is removed, side branches often grow.",
+    "options": [
+      "slows the growth of side buds",
+      "forces the plant to make only roots",
+      "closes every stoma",
+      "turns the stem into a fruit"
+    ],
+    "answer": "slows the growth of side buds"
+  },
+  {
+    "id": "exp-stems-037",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "stems",
+    "question": "In a young dicot stem, the vascular bundles usually form",
+    "explanation": "The ring of bundles leaves a pith in the middle and cortex outside. Corn, a monocot, has scattered bundles instead.",
+    "options": [
+      "a ring, with pith in the center",
+      "a solid woody cylinder with no pith from the first year",
+      "a flower",
+      "scattered bundles with no pattern, as in corn"
+    ],
+    "answer": "a ring, with pith in the center"
+  },
+  {
+    "id": "exp-stems-038",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "stems",
+    "question": "Vascular cambium adds",
+    "explanation": "Each year the cambium makes a new layer of wood inside itself. The phloem it makes is pushed outward and does not build thick rings the way wood does.",
+    "options": [
+      "secondary xylem toward the inside and secondary phloem toward the outside",
+      "only bark, never wood",
+      "root hairs along the stem",
+      "pollen sacs"
+    ],
+    "answer": "secondary xylem toward the inside and secondary phloem toward the outside"
+  },
+  {
+    "id": "exp-stems-039",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "stems",
+    "question": "Heartwood in a tree trunk is mostly",
+    "explanation": "Heartwood is darker, older wood. It can support the tree, but the sapwood farther out does the water transport.",
+    "options": [
+      "older xylem that no longer carries water",
+      "living phloem that carries sugar",
+      "the cork cambium",
+      "a cluster of buds"
+    ],
+    "answer": "older xylem that no longer carries water"
+  },
+  {
+    "id": "exp-stems-040",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "stems",
+    "question": "A wide, lighter ring of wood usually formed in",
+    "explanation": "Early wood has larger cells and looks lighter. Late wood is denser and darker. Together they make one annual ring in many seasonal climates.",
+    "options": [
+      "spring, when water is plentiful and cells grow large",
+      "winter, when the cambium is frozen solid and makes its largest cells",
+      "the root cap",
+      "a flower petal"
+    ],
+    "answer": "spring, when water is plentiful and cells grow large"
+  },
+  {
+    "id": "exp-stems-041",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "stems",
+    "question": "Lenticels on a woody twig are",
+    "explanation": "Bark is waxy and tight. Lenticels are loose spots where oxygen and carbon dioxide can still move.",
+    "options": [
+      "small openings that let gases through the bark",
+      "buds that will become flowers",
+      "scars left only by root hairs",
+      "the same structures as stomata on a leaf"
+    ],
+    "answer": "small openings that let gases through the bark"
+  },
+  {
+    "id": "exp-stems-042",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "stems",
+    "question": "A white potato is a tuber, which is a modified",
+    "explanation": "The eyes are buds at nodes, so a potato is a stem. A sweet potato, by contrast, is a storage root.",
+    "options": [
+      "stem",
+      "root",
+      "leaf",
+      "fruit"
+    ],
+    "answer": "stem"
+  },
+  {
+    "id": "exp-stems-043",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "stems",
+    "question": "Ginger that you cook with is a rhizome, which is",
+    "explanation": "A rhizome has nodes and buds and grows sideways underground. Iris and ginger grow this way.",
+    "options": [
+      "a horizontal underground stem",
+      "a storage root like a carrot",
+      "a spore case",
+      "a seed leaf"
+    ],
+    "answer": "a horizontal underground stem"
+  },
+  {
+    "id": "exp-stems-044",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "stems",
+    "question": "A strawberry runner is a",
+    "explanation": "A stolon is a horizontal stem. New plantlets can root at its nodes, which is a form of asexual reproduction.",
+    "options": [
+      "stolon, a stem that creeps along the ground",
+      "root hair",
+      "petal",
+      "sorus"
+    ],
+    "answer": "stolon, a stem that creeps along the ground"
+  },
+  {
+    "id": "exp-stems-045",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "stems",
+    "question": "Which matching is right?",
+    "explanation": "Spines, thorns, and prickles all look sharp, but they come from different organs. A prickle peels off with the bark and is not a stem.",
+    "options": [
+      "Cactus spine: modified leaf. Honey-locust thorn: modified stem. Rose prickle: outgrowth of the surface",
+      "All three are modified roots",
+      "All three are fruits",
+      "A rose prickle contains xylem and is a whole branch"
+    ],
+    "answer": "Cactus spine: modified leaf. Honey-locust thorn: modified stem. Rose prickle: outgrowth of the surface"
+  },
+  {
+    "id": "exp-stems-046",
+    "type": "true_false",
+    "difficulty": "medium",
+    "topic": "stems",
+    "question": "An onion bulb is mostly thick food-storage leaves on a very short stem.",
+    "explanation": "The papery and fleshy layers of an onion are leaves. The stem is the small plate at the base where roots attach.",
+    "answer": true
+  },
+  {
+    "id": "exp-stems-047",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "stems",
+    "question": "Cork cambium produces",
+    "explanation": "Cork cambium is a lateral meristem near the outside of the stem. The cork cells it makes replace the epidermis as the twig thickens.",
+    "options": [
+      "the outer protective bark of a woody stem",
+      "the wood in the center of the trunk",
+      "pollen",
+      "root hairs"
+    ],
+    "answer": "the outer protective bark of a woody stem"
+  },
+  {
+    "id": "exp-stems-048",
+    "type": "data_analysis",
+    "difficulty": "medium",
+    "topic": "stems",
+    "question": "In which year did this tree add the most wood?",
+    "explanation": "Year 3 has the widest ring. Favorable water and light often make a wider ring. A narrow ring can mean a dry or stressful year.",
+    "stimulus": "The bars are the width of each annual ring in a practice diagram of one trunk. A wider ring means more wood was added that year.",
+    "options": [
+      "Year 3",
+      "Year 1",
+      "Year 5",
+      "The rings are all the same width"
+    ],
+    "answer": "Year 3",
+    "chart": {
+      "type": "bar",
+      "xLabel": "Year",
+      "yLabel": "Ring width (mm)",
+      "points": [
+        {
+          "label": "1",
+          "value": 2
+        },
+        {
+          "label": "2",
+          "value": 3
+        },
+        {
+          "label": "3",
+          "value": 8
+        },
+        {
+          "label": "4",
+          "value": 4
+        },
+        {
+          "label": "5",
+          "value": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "exp-leaves-049",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "leaves",
+    "question": "The flat green part of a leaf is the blade. The stalk that holds it out from the stem is the",
+    "explanation": "The petiole attaches the blade to the stem. A leaf with no petiole is called sessile.",
+    "options": [
+      "petiole",
+      "internode",
+      "radicle",
+      "sorus"
+    ],
+    "answer": "petiole"
+  },
+  {
+    "id": "exp-leaves-050",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "leaves",
+    "question": "A compound leaf is told apart from a simple leaf because",
+    "explanation": "Leaflets of a compound leaf do not have buds in their axils. The bud sits at the base of the whole leaf.",
+    "options": [
+      "the whole leaf has one axillary bud, while each leaflet does not",
+      "every leaflet grows a flower",
+      "compound leaves never have veins",
+      "simple leaves have no blade"
+    ],
+    "answer": "the whole leaf has one axillary bud, while each leaflet does not"
+  },
+  {
+    "id": "exp-leaves-051",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "leaves",
+    "question": "Leaflets that line up along a central stalk, like a feather, make a",
+    "explanation": "Pinnate leaflets attach along a rachis. Palmate leaflets spread from one point, like fingers from a palm.",
+    "options": [
+      "pinnately compound leaf",
+      "palmately compound leaf",
+      "bulb",
+      "cone"
+    ],
+    "answer": "pinnately compound leaf"
+  },
+  {
+    "id": "exp-leaves-052",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "leaves",
+    "question": "Many monocots, such as grass, have leaf veins that are",
+    "explanation": "Parallel veins run the length of many monocot leaves. Most dicot leaves have a branching, netlike pattern. There are exceptions.",
+    "options": [
+      "parallel",
+      "netted, with one strong midrib and a branching mesh",
+      "absent",
+      "arranged in annual rings"
+    ],
+    "answer": "parallel"
+  },
+  {
+    "id": "exp-leaves-053",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "leaves",
+    "question": "The waxy layer on the outside of a leaf epidermis is the",
+    "explanation": "The cuticle slows water loss. It is not a tissue. It is a coating made by the epidermis.",
+    "options": [
+      "cuticle",
+      "phloem",
+      "endosperm",
+      "pith"
+    ],
+    "answer": "cuticle"
+  },
+  {
+    "id": "exp-leaves-054",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "leaves",
+    "question": "Most photosynthesis in a typical leaf happens in the",
+    "explanation": "Palisade cells stand under the upper epidermis and hold many chloroplasts. Spongy mesophyll below them has more air space.",
+    "options": [
+      "palisade mesophyll",
+      "lower epidermis, which has no chloroplasts in many leaves",
+      "root cap",
+      "cork"
+    ],
+    "answer": "palisade mesophyll"
+  },
+  {
+    "id": "exp-leaves-055",
+    "type": "true_false",
+    "difficulty": "medium",
+    "topic": "leaves",
+    "question": "Guard cells are the pair of cells that open and close a stoma.",
+    "explanation": "When guard cells take in water and bend, the pore opens. When they lose water, the pore closes.",
+    "answer": true
+  },
+  {
+    "id": "exp-leaves-056",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "leaves",
+    "question": "Spongy mesophyll is specialized for",
+    "explanation": "The loose cells leave gaps. Carbon dioxide can diffuse from the stomata to the palisade cells through those spaces.",
+    "options": [
+      "air spaces that let gases move inside the leaf",
+      "carrying water from the roots by itself, with no veins",
+      "making pollen",
+      "protecting the root tip"
+    ],
+    "answer": "air spaces that let gases move inside the leaf"
+  },
+  {
+    "id": "exp-leaves-057",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "leaves",
+    "question": "A water-lily leaf floating on a pond often has most of its stomata",
+    "explanation": "The lower surface rests on the water, so gases are exchanged through stomata on the top. A typical land leaf has more stomata underneath.",
+    "options": [
+      "on the upper surface",
+      "only on the roots",
+      "inside the wood",
+      "on the lower surface, which is underwater"
+    ],
+    "answer": "on the upper surface"
+  },
+  {
+    "id": "exp-leaves-058",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "leaves",
+    "question": "Which set is a common adaptation of a plant in a dry habitat?",
+    "explanation": "Those traits reduce water loss. Sunken stomata sit in pockets of still, humid air.",
+    "options": [
+      "Thick cuticle, small leaves, and stomata in pits",
+      "Thin cuticle, huge leaves, and stomata that never close",
+      "No roots and no cuticle",
+      "Flowers that grow underground only"
+    ],
+    "answer": "Thick cuticle, small leaves, and stomata in pits"
+  },
+  {
+    "id": "exp-leaves-059",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "leaves",
+    "question": "The cactus pads that look like leaves and do photosynthesis are usually",
+    "explanation": "A cactus stem is green and stores water. Its spines are modified leaves and also shade the stem and discourage animals.",
+    "options": [
+      "stems; the spines are the leaves",
+      "roots; the spines are fruits",
+      "petals",
+      "seeds"
+    ],
+    "answer": "stems; the spines are the leaves"
+  },
+  {
+    "id": "exp-leaves-060",
+    "type": "free_response",
+    "difficulty": "medium",
+    "topic": "leaves",
+    "question": "What is the loss of water vapor from leaves called?",
+    "explanation": "Water evaporates from mesophyll cells and diffuses out through stomata. That loss is transpiration.",
+    "answer": "transpiration",
+    "accept": [
+      "transpiration",
+      "transpire"
+    ]
+  },
+  {
+    "id": "exp-leaves-061",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "leaves",
+    "question": "A leaf falls in autumn after cells break down in the",
+    "explanation": "The abscission zone is a layer of weak cells. When it separates, the leaf drops and a scar remains on the twig.",
+    "options": [
+      "abscission zone at the base of the petiole",
+      "root cap",
+      "anther",
+      "endosperm"
+    ],
+    "answer": "abscission zone at the base of the petiole"
+  },
+  {
+    "id": "exp-leaves-062",
+    "type": "true_false",
+    "difficulty": "hard",
+    "topic": "leaves",
+    "question": "In many dicot leaves, guard cells have chloroplasts, but the surrounding epidermal cells do not.",
+    "explanation": "Those chloroplasts help guard cells change shape. Ordinary epidermal cells of the leaf surface are often clear.",
+    "answer": true
+  },
+  {
+    "id": "exp-leaves-063",
+    "type": "data_analysis",
+    "difficulty": "medium",
+    "topic": "leaves",
+    "question": "At which light level does adding still more light stop raising the photosynthesis rate?",
+    "explanation": "The rate rises and then stays at 17. Past that point this leaf is light-saturated. More light does not help until another factor changes.",
+    "stimulus": "The line is a practice curve for one leaf. Photosynthesis is in relative units. It levels off when some other factor, such as carbon dioxide, limits the leaf.",
+    "options": [
+      "From 800 to 1000",
+      "From 0 to 200",
+      "From 200 to 400",
+      "It never levels off"
+    ],
+    "answer": "From 800 to 1000",
+    "chart": {
+      "type": "line",
+      "xLabel": "Light (relative)",
+      "yLabel": "Photosynthesis (relative)",
+      "series": [
+        {
+          "name": "Rate",
+          "points": [
+            {
+              "label": "0",
+              "value": 0
+            },
+            {
+              "label": "200",
+              "value": 6
+            },
+            {
+              "label": "400",
+              "value": 11
+            },
+            {
+              "label": "600",
+              "value": 15
+            },
+            {
+              "label": "800",
+              "value": 17
+            },
+            {
+              "label": "1000",
+              "value": 17
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "exp-leaves-064",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "leaves",
+    "question": "Veins in a leaf contain",
+    "explanation": "Xylem brings water in. Phloem carries sugars out. The vein also supports the blade.",
+    "options": [
+      "xylem and phloem",
+      "only cork",
+      "pollen sacs",
+      "root caps"
+    ],
+    "answer": "xylem and phloem"
+  },
+  {
+    "id": "exp-spores-065",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "spores",
+    "question": "A spore differs from a seed because a spore is usually",
+    "explanation": "Spores are tiny and often one-celled. A seed holds an embryo, stored food, and a seed coat.",
+    "options": [
+      "a single reproductive cell, while a seed contains a multicellular embryo",
+      "always enclosed in a fruit",
+      "a woody stem",
+      "the same thing as a pollen tube"
+    ],
+    "answer": "a single reproductive cell, while a seed contains a multicellular embryo"
+  },
+  {
+    "id": "exp-spores-066",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "spores",
+    "question": "On many ferns, a sorus is a cluster of",
+    "explanation": "Each sporangium makes spores. Sori are the brown or orange dots, often on the underside of a frond. An indusium may cover them.",
+    "options": [
+      "sporangia",
+      "seeds",
+      "petals",
+      "root hairs"
+    ],
+    "answer": "sporangia"
+  },
+  {
+    "id": "exp-spores-067",
+    "type": "free_response",
+    "difficulty": "medium",
+    "topic": "spores",
+    "question": "What is the thin flap that covers the sorus on many ferns called?",
+    "explanation": "The indusium protects the developing sporangia. Not every fern has one.",
+    "answer": "indusium",
+    "accept": [
+      "indusium",
+      "an indusium"
+    ]
+  },
+  {
+    "id": "exp-spores-068",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "spores",
+    "question": "A fern leaf is called a",
+    "explanation": "The frond is the leaf. Its central stalk is the rachis, and the side divisions are pinnae.",
+    "options": [
+      "frond",
+      "cone",
+      "cotyledon",
+      "tuber"
+    ],
+    "answer": "frond"
+  },
+  {
+    "id": "exp-spores-069",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "spores",
+    "question": "The small heart-shaped plant that grows from a fern spore is the",
+    "explanation": "That plant is a prothallus. It makes eggs and sperm. The familiar leafy fern grows later, from the fertilized egg, and is the sporophyte.",
+    "options": [
+      "gametophyte",
+      "woody trunk",
+      "fruit",
+      "seed coat"
+    ],
+    "answer": "gametophyte"
+  },
+  {
+    "id": "exp-spores-070",
+    "type": "true_false",
+    "difficulty": "medium",
+    "topic": "spores",
+    "question": "The large leafy fern is the sporophyte generation.",
+    "explanation": "The sporophyte is the diploid plant that makes spores. In ferns it is the generation you notice. The gametophyte is small and short-lived.",
+    "answer": true
+  },
+  {
+    "id": "exp-spores-071",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "spores",
+    "question": "In a moss, the green carpet you walk on is mostly the",
+    "explanation": "The moss gametophyte is the dominant, photosynthetic plant. The sporophyte is the capsule on a stalk that grows out of it.",
+    "options": [
+      "gametophyte",
+      "seed",
+      "fruit",
+      "woody stem"
+    ],
+    "answer": "gametophyte"
+  },
+  {
+    "id": "exp-spores-072",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "spores",
+    "question": "A moss sporophyte depends on the gametophyte because the sporophyte",
+    "explanation": "The capsule and its stalk stay attached to the green moss plant. They do not live on their own the way a fern sporophyte does.",
+    "options": [
+      "grows attached to it and gets much of its food from it",
+      "is a free-living tree",
+      "makes flowers",
+      "has true wood"
+    ],
+    "answer": "grows attached to it and gets much of its food from it"
+  },
+  {
+    "id": "exp-spores-073",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "spores",
+    "question": "A moss spore first grows into a filament called a",
+    "explanation": "The protonema looks a bit like a green thread. Buds on it grow into the leafy moss gametophytes.",
+    "options": [
+      "protonema",
+      "pollen tube",
+      "taproot",
+      "fruit"
+    ],
+    "answer": "protonema"
+  },
+  {
+    "id": "exp-spores-074",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "spores",
+    "question": "Gemmae cups on a liverwort are used for",
+    "explanation": "Gemmae are little packets of tissue. Rain can splash them out of the cup, and each one can grow into a new plant without fertilization.",
+    "options": [
+      "asexual reproduction",
+      "making seeds",
+      "secondary wood",
+      "nitrogen fixation"
+    ],
+    "answer": "asexual reproduction"
+  },
+  {
+    "id": "exp-spores-075",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "spores",
+    "question": "A strobilus, or cone-like cluster, on a club moss or horsetail holds",
+    "explanation": "Those plants are vascular but seedless. The strobilus is a compact shoot that bears spore cases, not seeds.",
+    "options": [
+      "sporangia",
+      "fruits",
+      "petals",
+      "root nodules"
+    ],
+    "answer": "sporangia"
+  },
+  {
+    "id": "exp-spores-076",
+    "type": "true_false",
+    "difficulty": "easy",
+    "topic": "spores",
+    "question": "Ferns need a film of water so sperm can swim to the egg.",
+    "explanation": "Fern sperm swim. That is why ferns are common in damp places even though the big sporophyte has vascular tissue.",
+    "answer": true
+  },
+  {
+    "id": "exp-spores-077",
+    "type": "multi_select",
+    "difficulty": "medium",
+    "topic": "spores",
+    "question": "Select ALL that are seedless.",
+    "explanation": "Mosses, ferns, and horsetails disperse by spores. A pine makes seeds in cones.",
+    "options": [
+      "Moss",
+      "Fern",
+      "Horsetail",
+      "Pine"
+    ],
+    "answer": [
+      "Moss",
+      "Fern",
+      "Horsetail"
+    ]
+  },
+  {
+    "id": "exp-spores-078",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "spores",
+    "question": "Most common ferns are homosporous, which means",
+    "explanation": "One kind of spore grows into a gametophyte that can make both eggs and sperm. Some plants, including seed plants, make two kinds of spores.",
+    "options": [
+      "they make one kind of spore",
+      "they make seeds of two colors",
+      "they have no sporophyte",
+      "they flower twice a year"
+    ],
+    "answer": "they make one kind of spore"
+  },
+  {
+    "id": "exp-spores-079",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "spores",
+    "question": "Spanish moss hanging from a tree is",
+    "explanation": "Spanish moss is a bromeliad. It is an epiphyte with tiny flowers. True mosses do not make flowers.",
+    "options": [
+      "a flowering plant, not a true moss",
+      "a moss gametophyte",
+      "a fern prothallus",
+      "a fungus"
+    ],
+    "answer": "a flowering plant, not a true moss"
+  },
+  {
+    "id": "exp-spores-080",
+    "type": "data_analysis",
+    "difficulty": "easy",
+    "topic": "spores",
+    "question": "Which patch released the most spores?",
+    "explanation": "The fern frond carried ripe sori, so it dropped the most spores. Pine needles and rose petals are not spore-making structures.",
+    "stimulus": "Students tapped equal areas of four practice samples onto slides and counted spores. These counts are for practice.",
+    "options": [
+      "Fern frond",
+      "Moss cushion",
+      "Pine needle",
+      "Rose petal"
+    ],
+    "answer": "Fern frond",
+    "chart": {
+      "type": "bar",
+      "xLabel": "Sample",
+      "yLabel": "Spores counted",
+      "points": [
+        {
+          "label": "Moss cushion",
+          "value": 40
+        },
+        {
+          "label": "Fern frond",
+          "value": 120
+        },
+        {
+          "label": "Pine needle",
+          "value": 0
+        },
+        {
+          "label": "Rose petal",
+          "value": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "exp-flowers_seeds-081",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "flowers_seeds",
+    "question": "A stamen is made of",
+    "explanation": "The filament holds up the anther. Pollen forms in the anther. The stigma, style, and ovary belong to the pistil.",
+    "options": [
+      "an anther and a filament",
+      "a stigma, style, and ovary",
+      "a sepal and a petal",
+      "a root and a hair"
+    ],
+    "answer": "an anther and a filament"
+  },
+  {
+    "id": "exp-flowers_seeds-082",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "flowers_seeds",
+    "question": "Pollination is the transfer of pollen",
+    "explanation": "Pollination moves pollen to the stigma. Fertilization is the later joining of sperm and egg inside the ovule.",
+    "options": [
+      "from an anther to a stigma",
+      "from an egg to a sperm",
+      "from a root to a leaf",
+      "from a seed to a fruit"
+    ],
+    "answer": "from an anther to a stigma"
+  },
+  {
+    "id": "exp-flowers_seeds-083",
+    "type": "true_false",
+    "difficulty": "easy",
+    "topic": "flowers_seeds",
+    "question": "Fertilization and pollination are the same event.",
+    "explanation": "Pollination delivers pollen to the stigma. Fertilization happens later, when a sperm nucleus joins the egg.",
+    "answer": false
+  },
+  {
+    "id": "exp-flowers_seeds-084",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "flowers_seeds",
+    "question": "A perfect flower has",
+    "explanation": "Perfect means both male and female parts are in the same flower. A flower can be perfect even if it lacks petals.",
+    "options": [
+      "both stamens and a pistil",
+      "only petals",
+      "no reproductive parts",
+      "seeds already formed"
+    ],
+    "answer": "both stamens and a pistil"
+  },
+  {
+    "id": "exp-flowers_seeds-085",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "flowers_seeds",
+    "question": "A complete flower has",
+    "explanation": "Those are the four whorls. If any whorl is missing, the flower is incomplete. A perfect flower can still be incomplete.",
+    "options": [
+      "sepals, petals, stamens, and a pistil",
+      "only a pistil",
+      "only wind-blown pollen",
+      "roots, stems, and leaves"
+    ],
+    "answer": "sepals, petals, stamens, and a pistil"
+  },
+  {
+    "id": "exp-flowers_seeds-086",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "flowers_seeds",
+    "question": "Corn is monoecious because",
+    "explanation": "The tassel is a cluster of male flowers. The ear is female. Both are on one corn plant, so the species is monoecious.",
+    "options": [
+      "separate male and female flowers grow on the same plant",
+      "each flower has both stamens and a pistil",
+      "it never flowers",
+      "male and female plants are different individuals"
+    ],
+    "answer": "separate male and female flowers grow on the same plant"
+  },
+  {
+    "id": "exp-flowers_seeds-087",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "flowers_seeds",
+    "question": "A holly is often dioecious, which means",
+    "explanation": "Only the female holly plants make berries. A male plant nearby can supply the pollen.",
+    "options": [
+      "a plant has only male flowers or only female flowers",
+      "every flower is perfect",
+      "it reproduces only by spores",
+      "it has no stems"
+    ],
+    "answer": "a plant has only male flowers or only female flowers"
+  },
+  {
+    "id": "exp-flowers_seeds-088",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "flowers_seeds",
+    "question": "In botany, a fruit develops from",
+    "explanation": "After fertilization, the ovary wall becomes the fruit. The ovules inside become seeds. Some fruits also include other flower parts.",
+    "options": [
+      "the ovary of a flower",
+      "the root cap",
+      "a fern sorus",
+      "the cork cambium"
+    ],
+    "answer": "the ovary of a flower"
+  },
+  {
+    "id": "exp-flowers_seeds-089",
+    "type": "multi_select",
+    "difficulty": "medium",
+    "topic": "flowers_seeds",
+    "question": "Select ALL that are fruits in the botanical sense.",
+    "explanation": "Tomatoes, pea pods, and cucumbers develop from ovaries and hold seeds, so they are fruits. A carrot is a root.",
+    "options": [
+      "Tomato",
+      "Pea pod",
+      "Cucumber",
+      "Carrot"
+    ],
+    "answer": [
+      "Tomato",
+      "Pea pod",
+      "Cucumber"
+    ]
+  },
+  {
+    "id": "exp-flowers_seeds-090",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "flowers_seeds",
+    "question": "A peach, with one seed inside a hard pit and a fleshy outside, is a",
+    "explanation": "A drupe has a fleshy outer layer and a stony inner layer around the seed. Cherries, olives, and peaches are drupes.",
+    "options": [
+      "drupe",
+      "grain",
+      "cone",
+      "bulb"
+    ],
+    "answer": "drupe"
+  },
+  {
+    "id": "exp-flowers_seeds-091",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "flowers_seeds",
+    "question": "A tomato is a berry because",
+    "explanation": "In botany a berry is a fleshy fruit from one ovary, with many seeds. Grapes and tomatoes fit. A strawberry does not, because its little 'seeds' are separate fruits on the surface.",
+    "options": [
+      "the whole ovary wall is fleshy and it has several seeds",
+      "it grows on a tree and has a stone",
+      "it is a root",
+      "it is a dry fruit that splits"
+    ],
+    "answer": "the whole ovary wall is fleshy and it has several seeds"
+  },
+  {
+    "id": "exp-flowers_seeds-092",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "flowers_seeds",
+    "question": "The core of an apple is the ovary. The part you eat is mostly",
+    "explanation": "An accessory fruit includes tissue that is not the ovary wall. An apple is also a pome.",
+    "options": [
+      "swollen receptacle, so an apple is an accessory fruit",
+      "root tissue",
+      "a fern prothallus",
+      "bark"
+    ],
+    "answer": "swollen receptacle, so an apple is an accessory fruit"
+  },
+  {
+    "id": "exp-flowers_seeds-093",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "flowers_seeds",
+    "question": "A maple samara is a fruit adapted for",
+    "explanation": "The wing of a samara spins as it falls, so the seed can travel away from the parent tree.",
+    "options": [
+      "wind dispersal",
+      "sticking to fur with no wing",
+      "swimming sperm",
+      "underground storage like a tuber"
+    ],
+    "answer": "wind dispersal"
+  },
+  {
+    "id": "exp-flowers_seeds-094",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "flowers_seeds",
+    "question": "The scar where a seed was attached inside the fruit is the",
+    "explanation": "The hilum is the mark left by the stalk of the ovule. On a bean seed it is the oval scar on the seed coat.",
+    "options": [
+      "hilum",
+      "stoma",
+      "lenticel",
+      "node"
+    ],
+    "answer": "hilum"
+  },
+  {
+    "id": "exp-flowers_seeds-095",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "flowers_seeds",
+    "question": "In a bean seed, the two large halves that store food are",
+    "explanation": "A bean is a dicot, so the embryo has two cotyledons. They take up most of the seed. The tiny plant axis lies between them.",
+    "options": [
+      "cotyledons",
+      "root caps",
+      "sepals",
+      "anthers"
+    ],
+    "answer": "cotyledons"
+  },
+  {
+    "id": "exp-flowers_seeds-096",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "flowers_seeds",
+    "question": "In a corn grain, most of the stored food is",
+    "explanation": "Corn is a monocot. The single cotyledon stays small, and the endosperm feeds the embryo. The grain is also a fruit, because the ovary wall is stuck to the seed coat.",
+    "options": [
+      "endosperm",
+      "the seed coat alone",
+      "a fruit wing",
+      "bark"
+    ],
+    "answer": "endosperm"
+  },
+  {
+    "id": "exp-flowers_seeds-097",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "flowers_seeds",
+    "question": "Double fertilization in a flowering plant produces",
+    "explanation": "One sperm joins the egg and starts the embryo. A second sperm joins the central cell and starts the endosperm, the food tissue. This happens in angiosperms.",
+    "options": [
+      "a zygote and the endosperm",
+      "two sporophytes and no food",
+      "a spore and a cone",
+      "only pollen"
+    ],
+    "answer": "a zygote and the endosperm"
+  },
+  {
+    "id": "exp-flowers_seeds-098",
+    "type": "free_response",
+    "difficulty": "easy",
+    "topic": "flowers_seeds",
+    "question": "Which part of the embryo becomes the first root?",
+    "explanation": "The radicle is the embryonic root. The hypocotyl is the stem region below the cotyledons, and the epicotyl is above them.",
+    "answer": "radicle",
+    "accept": [
+      "radicle",
+      "the radicle"
+    ]
+  },
+  {
+    "id": "exp-flowers_seeds-099",
+    "type": "data_analysis",
+    "difficulty": "medium",
+    "topic": "flowers_seeds",
+    "question": "Which flower shape in this practice count is most likely pollinated by wind?",
+    "explanation": "Wind-pollinated flowers shed a lot of pollen and do not spend resources on showy petals. The high count fits that type. Showy flowers advertise to animals.",
+    "stimulus": "Students sorted 40 flowers of each kind. 'Tiny, no petals, dangling stamens' matches a grass-type flower. The other kinds are showy.",
+    "options": [
+      "Tiny flowers with no petals and dangling stamens",
+      "Large red flowers with nectar",
+      "Blue flowers with a sweet scent",
+      "Flowers with a landing platform and nectar guides"
+    ],
+    "answer": "Tiny flowers with no petals and dangling stamens",
+    "chart": {
+      "type": "bar",
+      "xLabel": "Flower type",
+      "yLabel": "Pollen grains caught on a sticky slide nearby",
+      "points": [
+        {
+          "label": "Tiny, no petals",
+          "value": 90
+        },
+        {
+          "label": "Large red",
+          "value": 12
+        },
+        {
+          "label": "Blue, scented",
+          "value": 8
+        },
+        {
+          "label": "Landing platform",
+          "value": 10
+        }
+      ]
+    }
+  },
+  {
+    "id": "exp-growth-100",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "growth",
+    "question": "Meristem cells are",
+    "explanation": "Meristems are the growing places. Their cells can still divide and later become specialized tissues.",
+    "options": [
+      "unspecialized cells that keep dividing",
+      "dead cells that only store wood",
+      "pollen grains",
+      "fully grown root hairs"
+    ],
+    "answer": "unspecialized cells that keep dividing"
+  },
+  {
+    "id": "exp-growth-101",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "growth",
+    "question": "Primary growth makes a plant",
+    "explanation": "Apical meristems cause primary growth. Secondary growth, from lateral meristems, makes stems and roots thicker.",
+    "options": [
+      "longer at the tips of shoots and roots",
+      "thicker by adding wood",
+      "produce only fruits",
+      "lose its cuticle"
+    ],
+    "answer": "longer at the tips of shoots and roots"
+  },
+  {
+    "id": "exp-growth-102",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "growth",
+    "question": "Grasses can keep growing after the tips are mowed because they have",
+    "explanation": "Intercalary meristems sit between mature regions, often at the base of grass leaves and internodes. Mowing removes the tip, but those meristems remain.",
+    "options": [
+      "intercalary meristems above the nodes",
+      "no meristems at all",
+      "flowers in the roots",
+      "a root cap on every leaf"
+    ],
+    "answer": "intercalary meristems above the nodes"
+  },
+  {
+    "id": "exp-growth-103",
+    "type": "true_false",
+    "difficulty": "easy",
+    "topic": "growth",
+    "question": "An annual plant completes its life cycle in one growing season.",
+    "explanation": "Annuals grow, flower, set seed, and die within a year. Biennials take two seasons. Perennials live and flower for many years.",
+    "answer": true
+  },
+  {
+    "id": "exp-growth-104",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "growth",
+    "question": "A carrot that grows a storage root the first year and flowers the second year is a",
+    "explanation": "Biennials usually store food in the first season and use it to flower in the second. Many garden carrots are pulled before that second year.",
+    "options": [
+      "biennial",
+      "annual that lives for decades",
+      "fern",
+      "gymnosperm"
+    ],
+    "answer": "biennial"
+  },
+  {
+    "id": "exp-growth-105",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "growth",
+    "question": "Phototropism is growth",
+    "explanation": "Shoots usually bend toward light. Auxin collects on the shaded side and those cells elongate, so the tip curves.",
+    "options": [
+      "toward or away from light",
+      "only in response to touch",
+      "only downward, no matter the light",
+      "that makes wood"
+    ],
+    "answer": "toward or away from light"
+  },
+  {
+    "id": "exp-growth-106",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "growth",
+    "question": "A root that turns downward is showing",
+    "explanation": "Positive gravitropism is growth toward gravity. Shoots usually show negative gravitropism and grow up.",
+    "options": [
+      "positive gravitropism",
+      "photoperiodism",
+      "abscission",
+      "double fertilization"
+    ],
+    "answer": "positive gravitropism"
+  },
+  {
+    "id": "exp-growth-107",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "growth",
+    "question": "A vine that coils around a stake is responding by",
+    "explanation": "Thigmotropism is growth in response to touch. Tendrils use it to wrap around a support.",
+    "options": [
+      "thigmotropism",
+      "only photoperiodism",
+      "guttation",
+      "spore release"
+    ],
+    "answer": "thigmotropism"
+  },
+  {
+    "id": "exp-growth-108",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "growth",
+    "question": "Which hormone is most closely tied to fruit ripening and to leaves dropping?",
+    "explanation": "Ethylene is a gas. Ripening fruit releases it, and it also plays a part in abscission. Auxin is more about elongation and apical dominance.",
+    "options": [
+      "Ethylene",
+      "Chlorophyll",
+      "Cellulose",
+      "Nitrogen gas"
+    ],
+    "answer": "Ethylene"
+  },
+  {
+    "id": "exp-growth-109",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "growth",
+    "question": "Abscisic acid helps a plant",
+    "explanation": "Abscisic acid is a stress and dormancy hormone. It is not the same thing as abscission, even though the names look alike. Ethylene is more directly tied to leaf drop.",
+    "options": [
+      "close stomata during drought and keep seeds dormant",
+      "make wood rings",
+      "attract pollinators",
+      "fix nitrogen gas by itself"
+    ],
+    "answer": "close stomata during drought and keep seeds dormant"
+  },
+  {
+    "id": "exp-growth-110",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "growth",
+    "question": "Gibberellins are known for",
+    "explanation": "Gibberellins promote cell elongation and can break dormancy in some seeds. Dwarf plants may be short because they make less of this hormone.",
+    "options": [
+      "making stems elongate and helping some seeds germinate",
+      "forming the Casparian strip",
+      "building cellulose only",
+      "carrying water in xylem"
+    ],
+    "answer": "making stems elongate and helping some seeds germinate"
+  },
+  {
+    "id": "exp-growth-111",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "growth",
+    "question": "A 'short-day' plant such as a chrysanthemum flowers when",
+    "explanation": "Day length is sensed, but the length of uninterrupted darkness is what these plants measure. A brief flash of light in the middle of the night can stop a short-day plant from flowering.",
+    "options": [
+      "the night is long enough",
+      "the soil is frozen",
+      "it is kept in continuous light with no dark period",
+      "root hairs are removed"
+    ],
+    "answer": "the night is long enough"
+  },
+  {
+    "id": "exp-growth-112",
+    "type": "true_false",
+    "difficulty": "medium",
+    "topic": "growth",
+    "question": "Many plant cells stay totipotent, so a cutting or a bit of tissue can grow into a whole new plant.",
+    "explanation": "Totipotent cells can still produce every kind of cell. That is why stem cuttings, leaf cuttings, and tissue culture can regenerate a plant.",
+    "answer": true
+  },
+  {
+    "id": "exp-growth-113",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "growth",
+    "question": "Differentiation is the process in which",
+    "explanation": "A meristem cell can become a vessel, a fiber, or a guard cell. As it differentiates, its shape and chemistry change to fit that job.",
+    "options": [
+      "cells take on special structures and jobs",
+      "a seed coat forms annual rings",
+      "pollen turns into wood",
+      "all cells stay identical forever"
+    ],
+    "answer": "cells take on special structures and jobs"
+  },
+  {
+    "id": "exp-growth-114",
+    "type": "free_response",
+    "difficulty": "medium",
+    "topic": "growth",
+    "question": "Name the plant hormone, made in the shoot tip, that causes stems to bend toward light.",
+    "explanation": "Auxin moves to the shaded side of a shoot tip. Cells there elongate more, so the shoot bends toward the light.",
+    "answer": "auxin",
+    "accept": [
+      "auxin",
+      "auxins",
+      "indoleacetic acid",
+      "IAA"
+    ]
+  },
+  {
+    "id": "exp-growth-115",
+    "type": "data_analysis",
+    "difficulty": "easy",
+    "topic": "growth",
+    "question": "On which day was the seedling tallest?",
+    "explanation": "The line keeps rising, and day 10 is the highest point. Primary growth at the shoot tip added length through the week.",
+    "stimulus": "Height of one bean seedling was measured at the same time each day. Numbers are a practice record.",
+    "options": [
+      "Day 10",
+      "Day 2",
+      "Day 4",
+      "Day 6"
+    ],
+    "answer": "Day 10",
+    "chart": {
+      "type": "line",
+      "xLabel": "Day",
+      "yLabel": "Height (cm)",
+      "series": [
+        {
+          "name": "Seedling",
+          "points": [
+            {
+              "label": "2",
+              "value": 3
+            },
+            {
+              "label": "4",
+              "value": 6
+            },
+            {
+              "label": "6",
+              "value": 10
+            },
+            {
+              "label": "8",
+              "value": 13
+            },
+            {
+              "label": "10",
+              "value": 15
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "exp-transport-116",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "transport",
+    "question": "Xylem vessels and tracheids are",
+    "explanation": "The living contents break down, leaving a hollow tube. Thick walls, often with lignin, keep the tube from collapsing.",
+    "options": [
+      "dead when they are mature and working",
+      "alive and full of cytoplasm when they carry water",
+      "the same cells as guard cells",
+      "found only in flowers"
+    ],
+    "answer": "dead when they are mature and working"
+  },
+  {
+    "id": "exp-transport-117",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "transport",
+    "question": "Sieve-tube members in the phloem",
+    "explanation": "A companion cell next to each sieve-tube member keeps its nucleus and supports the sieve tube. Sugars move through the sieve tube.",
+    "options": [
+      "are alive but have no nucleus when they are mature",
+      "are dead hollow tubes like vessels",
+      "make pollen",
+      "are the same as root hairs"
+    ],
+    "answer": "are alive but have no nucleus when they are mature"
+  },
+  {
+    "id": "exp-transport-118",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "transport",
+    "question": "In the pressure-flow idea, sugar moves in the phloem from",
+    "explanation": "A source loads sugar into the phloem. Water follows, pressure rises, and the solution is pushed toward a sink that unloads the sugar.",
+    "options": [
+      "a source, such as a leaf, toward a sink, such as a root or fruit",
+      "the root cap up through the cuticle",
+      "a sink toward a source only",
+      "the heartwood to the cork"
+    ],
+    "answer": "a source, such as a leaf, toward a sink, such as a root or fruit"
+  },
+  {
+    "id": "exp-transport-119",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "transport",
+    "question": "Cohesion of water in the xylem means water molecules",
+    "explanation": "Hydrogen bonds make water molecules cling. Adhesion is water sticking to the xylem wall. Together they help the water column stay continuous.",
+    "options": [
+      "stick to one another",
+      "repel one another so the column breaks",
+      "turn into starch",
+      "leave through the cork only"
+    ],
+    "answer": "stick to one another"
+  },
+  {
+    "id": "exp-transport-120",
+    "type": "true_false",
+    "difficulty": "medium",
+    "topic": "transport",
+    "question": "Adhesion is water sticking to the cellulose walls of the xylem.",
+    "explanation": "Adhesion helps hold water in the narrow tubes. Cohesion holds the water molecules to each other. Transpiration supplies the pull.",
+    "answer": true
+  },
+  {
+    "id": "exp-transport-121",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "transport",
+    "question": "Guttation is",
+    "explanation": "On cool, damp nights, transpiration is low and root pressure can push xylem sap out special pores called hydathodes. The drops are liquid, not vapor.",
+    "options": [
+      "liquid water forced out of leaf tips when root pressure is high",
+      "the same process as transpiration",
+      "the making of pollen",
+      "wood formation"
+    ],
+    "answer": "liquid water forced out of leaf tips when root pressure is high"
+  },
+  {
+    "id": "exp-transport-122",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "transport",
+    "question": "Hydathodes differ from stomata because hydathodes",
+    "explanation": "Guttation droplets come from hydathodes, often at leaf margins. Stomata are the gas pores between guard cells.",
+    "options": [
+      "release liquid water and do not open and close to regulate gases the way stomata do",
+      "are root hairs",
+      "make sugar",
+      "are annual rings"
+    ],
+    "answer": "release liquid water and do not open and close to regulate gases the way stomata do"
+  },
+  {
+    "id": "exp-transport-123",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "transport",
+    "question": "Wilting happens when",
+    "explanation": "Turgor is the pressure of the vacuole against the wall. If water is scarce, that pressure falls and soft parts droop.",
+    "options": [
+      "cells lose turgor pressure",
+      "the vacuole is so full that the cell is rigid",
+      "the plant makes extra wood",
+      "stomata turn into seeds"
+    ],
+    "answer": "cells lose turgor pressure"
+  },
+  {
+    "id": "exp-transport-124",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "transport",
+    "question": "Water enters a root hair by osmosis when",
+    "explanation": "Osmosis moves water toward the side with more dissolved material. A salty soil can pull water out of roots instead.",
+    "options": [
+      "the soil solution is more dilute than the cell sap",
+      "the soil is saltier than the cell",
+      "the hair is full of air",
+      "sugar is pumped out of the xylem into the soil"
+    ],
+    "answer": "the soil solution is more dilute than the cell sap"
+  },
+  {
+    "id": "exp-transport-125",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "transport",
+    "question": "Mineral ions often enter root cells by",
+    "explanation": "Roots can take up ions even when those ions are scarcer in the soil than in the cell. That uphill movement needs membrane pumps and energy.",
+    "options": [
+      "active transport, which uses energy",
+      "osmosis, the same way water moves",
+      "diffusion through the cuticle of a leaf only",
+      "pollination"
+    ],
+    "answer": "active transport, which uses energy"
+  },
+  {
+    "id": "exp-transport-126",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "transport",
+    "question": "The oxygen gas released in photosynthesis comes from",
+    "explanation": "Light reactions split water. The oxygen atoms from water become O2. The carbon in carbon dioxide ends up in sugar, not in the oxygen gas.",
+    "options": [
+      "water",
+      "the carbon in carbon dioxide",
+      "nitrogen gas",
+      "soil minerals"
+    ],
+    "answer": "water"
+  },
+  {
+    "id": "exp-transport-127",
+    "type": "true_false",
+    "difficulty": "easy",
+    "topic": "transport",
+    "question": "Carbon dioxide enters a leaf mainly through open stomata.",
+    "explanation": "The cuticle blocks gases. Stomata are the controlled openings. When they shut to save water, carbon dioxide intake drops too.",
+    "answer": true
+  },
+  {
+    "id": "exp-transport-128",
+    "type": "free_response",
+    "difficulty": "medium",
+    "topic": "transport",
+    "question": "Name the tissue made of dead, hollow cells that carries water up a plant.",
+    "explanation": "Vessels and tracheids are dead at maturity, so water can flow through them. Phloem, which carries sugar, is made of living cells.",
+    "answer": "xylem",
+    "accept": [
+      "xylem"
+    ]
+  },
+  {
+    "id": "exp-transport-129",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "transport",
+    "question": "Why can root pressure not explain water reaching the top of a tall tree?",
+    "explanation": "Root pressure can push water a short way and can cause guttation. The cohesion-tension pull from transpiration is what supplies a tall crown.",
+    "options": [
+      "Root pressure is too weak, and it is lowest in the daytime when transpiration is highest",
+      "Trees have no xylem",
+      "Phloem carries all of the water",
+      "Tall trees do not transpire"
+    ],
+    "answer": "Root pressure is too weak, and it is lowest in the daytime when transpiration is highest"
+  },
+  {
+    "id": "exp-transport-130",
+    "type": "data_analysis",
+    "difficulty": "medium",
+    "topic": "transport",
+    "question": "On which day was the plant most water-stressed?",
+    "explanation": "Turgor falls each day after watering. Day 4 is the lowest, so the cells are closest to wilting. Watering would raise turgor again.",
+    "stimulus": "A practice sensor recorded how firm the leaves were. Lower turgor means the plant is closer to wilting. The plant was watered only on day 1.",
+    "options": [
+      "Day 4",
+      "Day 1",
+      "Day 2",
+      "All days were equal"
+    ],
+    "answer": "Day 4",
+    "chart": {
+      "type": "line",
+      "xLabel": "Day",
+      "yLabel": "Leaf turgor (relative)",
+      "series": [
+        {
+          "name": "Turgor",
+          "points": [
+            {
+              "label": "1",
+              "value": 10
+            },
+            {
+              "label": "2",
+              "value": 8
+            },
+            {
+              "label": "3",
+              "value": 5
+            },
+            {
+              "label": "4",
+              "value": 2
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "exp-transport-131",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "transport",
+    "question": "Phloem can move sugar",
+    "explanation": "A leaf is a source in summer. A growing bud, a fruit, or a storage root can be a sink. The direction depends on where sugar is loaded and unloaded.",
+    "options": [
+      "both up and down, toward whichever sink is using or storing it",
+      "only upward, like xylem water",
+      "only into the atmosphere as vapor",
+      "only through stomata"
+    ],
+    "answer": "both up and down, toward whichever sink is using or storing it"
+  },
+  {
+    "id": "exp-plant_groups-132",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "plant_groups",
+    "question": "Land plants are called embryophytes because",
+    "explanation": "An embryophyte keeps the developing embryo inside the parent. Many algae release a zygote that develops on its own.",
+    "options": [
+      "the young embryo is protected in parent tissue",
+      "they all live in the ocean",
+      "they never make a multicellular body",
+      "they lack chlorophyll"
+    ],
+    "answer": "the young embryo is protected in parent tissue"
+  },
+  {
+    "id": "exp-plant_groups-133",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "plant_groups",
+    "question": "Kelp looks like a plant, but it is",
+    "explanation": "Kelp is a brown alga. It has holdfasts, not true roots, and it does not protect an embryo the way land plants do.",
+    "options": [
+      "a large alga, not a land plant",
+      "a moss",
+      "a conifer",
+      "a flowering tree"
+    ],
+    "answer": "a large alga, not a land plant"
+  },
+  {
+    "id": "exp-plant_groups-134",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "plant_groups",
+    "question": "Mosses are nonvascular, so they",
+    "explanation": "Without vascular tissue, mosses stay low and live in damp places. Their 'roots' are rhizoids.",
+    "options": [
+      "have no true xylem and phloem",
+      "make flowers",
+      "add annual wood rings",
+      "enclose seeds in fruit"
+    ],
+    "answer": "have no true xylem and phloem"
+  },
+  {
+    "id": "exp-plant_groups-135",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "plant_groups",
+    "question": "Ferns differ from mosses because ferns",
+    "explanation": "Ferns have xylem and phloem, so they can grow taller than mosses. They still use spores and need water for sperm to swim.",
+    "options": [
+      "have vascular tissue and a dominant sporophyte",
+      "make flowers and fruit",
+      "have no spores",
+      "are algae"
+    ],
+    "answer": "have vascular tissue and a dominant sporophyte"
+  },
+  {
+    "id": "exp-plant_groups-136",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "plant_groups",
+    "question": "A pine is a gymnosperm because its seeds are",
+    "explanation": "Gymnosperm means 'naked seed.' Pine seeds sit on cone scales. They are not wrapped in an ovary wall.",
+    "options": [
+      "not enclosed in a fruit",
+      "formed inside a fleshy ovary",
+      "actually spores",
+      "made by a moss capsule"
+    ],
+    "answer": "not enclosed in a fruit"
+  },
+  {
+    "id": "exp-plant_groups-137",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "plant_groups",
+    "question": "Angiosperms are the plants that",
+    "explanation": "The flower is the reproductive shoot. After pollination and fertilization, the ovary becomes a fruit around the seeds.",
+    "options": [
+      "make flowers and enclose seeds in fruit",
+      "only make spores",
+      "have no leaves",
+      "are all algae"
+    ],
+    "answer": "make flowers and enclose seeds in fruit"
+  },
+  {
+    "id": "exp-plant_groups-138",
+    "type": "multi_select",
+    "difficulty": "medium",
+    "topic": "plant_groups",
+    "question": "Select ALL traits that are typical of monocots.",
+    "explanation": "Monocots usually have one seed leaf, floral parts in threes, and parallel veins. A ring of stem bundles is the dicot pattern. Scattered bundles are typical of monocot stems.",
+    "options": [
+      "One cotyledon",
+      "Flower parts in multiples of three",
+      "Parallel leaf veins",
+      "Vascular bundles in a ring in the stem"
+    ],
+    "answer": [
+      "One cotyledon",
+      "Flower parts in multiples of three",
+      "Parallel leaf veins"
+    ]
+  },
+  {
+    "id": "exp-plant_groups-139",
+    "type": "multi_select",
+    "difficulty": "medium",
+    "topic": "plant_groups",
+    "question": "Select ALL traits that are typical of dicots (eudicots).",
+    "explanation": "Those three traits fit many dicots. Naked seeds on a cone scale are a gymnosperm trait, not a dicot trait.",
+    "options": [
+      "Two cotyledons",
+      "Netlike leaf veins",
+      "Flower parts in fours or fives",
+      "Seeds sitting open on a cone scale"
+    ],
+    "answer": [
+      "Two cotyledons",
+      "Netlike leaf veins",
+      "Flower parts in fours or fives"
+    ]
+  },
+  {
+    "id": "exp-plant_groups-140",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "plant_groups",
+    "question": "A cryptogam is a plant that reproduces with",
+    "explanation": "Mosses, ferns, and their relatives are cryptogams. The name refers to 'hidden' reproduction. Seed plants are not cryptogams.",
+    "options": [
+      "spores, without flowers or seeds",
+      "flowers only",
+      "cones that hold fruit",
+      "tubers only"
+    ],
+    "answer": "spores, without flowers or seeds"
+  },
+  {
+    "id": "exp-plant_groups-141",
+    "type": "true_false",
+    "difficulty": "hard",
+    "topic": "plant_groups",
+    "question": "Every embryophyte is a cryptogam.",
+    "explanation": "All land plants are embryophytes, including seed plants. Cryptogams are the spore-producing land plants. A sunflower is an embryophyte but not a cryptogam.",
+    "answer": false
+  },
+  {
+    "id": "exp-plant_groups-142",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "plant_groups",
+    "question": "A herbaceous plant",
+    "explanation": "Herbaceous stems stay green and soft. A woody plant has persistent stems thickened by secondary growth.",
+    "options": [
+      "has soft, nonwoody stems",
+      "adds a thick cylinder of wood every year",
+      "is always a moss",
+      "never photosynthesizes"
+    ],
+    "answer": "has soft, nonwoody stems"
+  },
+  {
+    "id": "exp-plant_groups-143",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "plant_groups",
+    "question": "Ginkgo is",
+    "explanation": "Ginkgo has seeds that are not enclosed in a fruit, so it is a gymnosperm. The fleshy covering is part of the seed, not a true fruit.",
+    "options": [
+      "a gymnosperm",
+      "an angiosperm",
+      "a fern",
+      "a brown alga"
+    ],
+    "answer": "a gymnosperm"
+  },
+  {
+    "id": "exp-plant_groups-144",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "plant_groups",
+    "question": "Club mosses are lycophytes. They differ from true ferns because they",
+    "explanation": "Lycophytes are an older lineage of vascular plants. Their leaves are microphylls. True ferns have larger, branching leaves called fronds.",
+    "options": [
+      "have small leaves with a single vein, and they are not ferns",
+      "make flowers",
+      "are brown algae",
+      "lack chlorophyll"
+    ],
+    "answer": "have small leaves with a single vein, and they are not ferns"
+  },
+  {
+    "id": "exp-plant_groups-145",
+    "type": "free_response",
+    "difficulty": "easy",
+    "topic": "plant_groups",
+    "question": "What group of seed plants encloses its seeds in a fruit?",
+    "explanation": "Angiosperms are the flowering plants. The ovary wall becomes the fruit around the seeds.",
+    "answer": "angiosperms",
+    "accept": [
+      "angiosperms",
+      "angiosperm",
+      "flowering plants",
+      "anthophyta"
+    ]
+  },
+  {
+    "id": "exp-plant_groups-146",
+    "type": "data_analysis",
+    "difficulty": "medium",
+    "topic": "plant_groups",
+    "question": "Which plant in the table is the monocot?",
+    "explanation": "Plant C has two classic monocot traits: parallel veins and flower parts in threes. A and B fit dicots. D is a gymnosperm, not a monocot.",
+    "stimulus": "Four practice specimens were scored. A check means the trait was present.",
+    "options": [
+      "Plant C",
+      "Plant A",
+      "Plant B",
+      "Plant D"
+    ],
+    "answer": "Plant C",
+    "chart": {
+      "type": "bar",
+      "xLabel": "Trait score (1 = present)",
+      "yLabel": "Number of monocot-type traits",
+      "points": [
+        {
+          "label": "A net veins, 5 petals",
+          "value": 0
+        },
+        {
+          "label": "B two cotyledons",
+          "value": 0
+        },
+        {
+          "label": "C parallel veins, 3 petals",
+          "value": 2
+        },
+        {
+          "label": "D cone, naked seeds",
+          "value": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "exp-plant_groups-147",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "plant_groups",
+    "question": "Reindeer moss is",
+    "explanation": "A lichen is a fungus living with an alga or a cyanobacterium. The common name 'moss' is misleading.",
+    "options": [
+      "a lichen, not a moss",
+      "a true moss",
+      "a conifer",
+      "a fruit"
+    ],
+    "answer": "a lichen, not a moss"
+  },
+  {
+    "id": "exp-history-148",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "history",
+    "question": "Theophrastus, a student of Aristotle, is remembered because he",
+    "explanation": "His works, including Enquiry into Plants, described plant form and classified plants. Later writers called him the Father of Botany.",
+    "options": [
+      "wrote early systematic books about plants",
+      "invented the microscope",
+      "discovered the Calvin cycle",
+      "bred the first hybrid corn"
+    ],
+    "answer": "wrote early systematic books about plants"
+  },
+  {
+    "id": "exp-history-149",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "history",
+    "question": "Linnaeus published the two-word naming system still used for plants in",
+    "explanation": "Species Plantarum, in 1753, is the starting point for modern plant names. Each species gets a genus name and a species epithet.",
+    "options": [
+      "the 1700s",
+      "ancient Egypt, about 3000 BCE",
+      "2020",
+      "the time of the first land plants"
+    ],
+    "answer": "the 1700s"
+  },
+  {
+    "id": "exp-history-150",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "history",
+    "question": "Robert Hooke saw 'cells' in 1665 while looking at",
+    "explanation": "Cork cells were empty boxes. Hooke named the little rooms cells. He was seeing cell walls, not living cells at work.",
+    "options": [
+      "cork, which is dead plant tissue",
+      "a living chloroplast under an electron microscope",
+      "DNA",
+      "a pollen tube on a stigma"
+    ],
+    "answer": "cork, which is dead plant tissue"
+  },
+  {
+    "id": "exp-history-151",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "history",
+    "question": "van Helmont grew a willow in a pot of soil and concluded, partly incorrectly, that the added mass came from",
+    "explanation": "The soil lost very little mass, so he decided water was the source. He missed carbon dioxide from the air, which supplies most of the dry mass.",
+    "options": [
+      "water alone",
+      "the soil minerals alone, with no water involved",
+      "sunlight turning into wood with no water or air",
+      "pollen"
+    ],
+    "answer": "water alone"
+  },
+  {
+    "id": "exp-history-152",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "history",
+    "question": "Joseph Priestley's experiments in the 1770s showed that a plant can",
+    "explanation": "A mint plant kept a mouse alive, or let a candle burn, in air that combustion had changed. He had found that plants change the gases in air.",
+    "options": [
+      "restore air that a candle or an animal had 'spoiled'",
+      "make nitrogen fertilizer from rock",
+      "live without light forever",
+      "turn lead into gold"
+    ],
+    "answer": "restore air that a candle or an animal had 'spoiled'"
+  },
+  {
+    "id": "exp-history-153",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "history",
+    "question": "Jan Ingenhousz showed that plants refresh the air",
+    "explanation": "In 1779 he linked oxygen release to sunlight and to green tissue. That connected plants, light, and the gas animals need.",
+    "options": [
+      "only in light, and mainly from green parts",
+      "only in the dark",
+      "only from the roots, never the leaves",
+      "only when they are flowering"
+    ],
+    "answer": "only in light, and mainly from green parts"
+  },
+  {
+    "id": "exp-history-154",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "history",
+    "question": "Gregor Mendel's pea experiments were ignored for decades and then",
+    "explanation": "Mendel published in 1866. About 1900, other biologists found the same patterns and his work became the start of genetics.",
+    "options": [
+      "rediscovered around 1900",
+      "lost forever",
+      "shown to work only for animals, not plants",
+      "replaced by the idea that traits never pass to offspring"
+    ],
+    "answer": "rediscovered around 1900"
+  },
+  {
+    "id": "exp-history-155",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "history",
+    "question": "Melvin Calvin worked out",
+    "explanation": "The Calvin cycle, in the chloroplast stroma, fixes carbon dioxide into sugars. Calvin received a Nobel Prize for that work.",
+    "options": [
+      "the path of carbon in the sugar-building reactions of photosynthesis",
+      "the structure of DNA with Franklin, Watson, and Crick",
+      "how to name plants with two words",
+      "the cause of Dutch elm disease"
+    ],
+    "answer": "the path of carbon in the sugar-building reactions of photosynthesis"
+  },
+  {
+    "id": "exp-history-156",
+    "type": "true_false",
+    "difficulty": "easy",
+    "topic": "history",
+    "question": "The word cell was first used for the boxlike spaces in cork.",
+    "explanation": "Hooke coined the word in Micrographia in 1665. The cell theory, that living things are made of cells, came later.",
+    "answer": true
+  },
+  {
+    "id": "exp-history-157",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "history",
+    "question": "Nehemiah Grew and Marcello Malpighi are important in botany because they",
+    "explanation": "Both used early microscopes to study internal plant structure. They worked at about the same time as Hooke.",
+    "options": [
+      "described plant anatomy, including vessels, in the 1600s",
+      "invented binomial names in 1753",
+      "discovered nitrogen fixation in 1901",
+      "bred Golden Rice"
+    ],
+    "answer": "described plant anatomy, including vessels, in the 1600s"
+  },
+  {
+    "id": "exp-history-158",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "history",
+    "question": "Charles Darwin and his son Francis studied",
+    "explanation": "Their experiments in the 1880s showed that the tip of the coleoptile senses light. That work led toward the discovery of auxin.",
+    "options": [
+      "how grass seedlings bend toward light",
+      "the genetic code",
+      "how to edit genes with CRISPR",
+      "the Calvin cycle"
+    ],
+    "answer": "how grass seedlings bend toward light"
+  },
+  {
+    "id": "exp-history-159",
+    "type": "free_response",
+    "difficulty": "easy",
+    "topic": "history",
+    "question": "Who introduced the two-word scientific name for each species?",
+    "explanation": "Linnaeus gave every species a genus name plus a species epithet, such as Quercus alba for white oak.",
+    "answer": "Linnaeus",
+    "accept": [
+      "Linnaeus",
+      "Carl Linnaeus",
+      "Carolus Linnaeus",
+      "Carl von Linne",
+      "Linnaeus (Carl)"
+    ]
+  },
+  {
+    "id": "exp-history-160",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "history",
+    "question": "Which sequence matches history?",
+    "explanation": "Hooke published in 1665, Ingenhousz in 1779, and Mendel in 1866. Theophrastus lived in ancient Greece, long before any of them.",
+    "options": [
+      "Hooke names cells, then Ingenhousz links light to oxygen release, then Mendel studies peas",
+      "Mendel studies peas, then Hooke names cells, then Theophrastus writes his books",
+      "Calvin describes the carbon cycle, then Theophrastus invents the microscope",
+      "Linnaeus names cells in cork"
+    ],
+    "answer": "Hooke names cells, then Ingenhousz links light to oxygen release, then Mendel studies peas"
+  },
+  {
+    "id": "exp-history-161",
+    "type": "data_analysis",
+    "difficulty": "easy",
+    "topic": "history",
+    "question": "Which scientist's work is earliest in this list?",
+    "explanation": "Hooke's bar is the tallest, so his work is the oldest of the four. He named cells in 1665, before Linnaeus, Mendel, and Calvin.",
+    "stimulus": "Bar height is how many years before 2000 the work was published. A taller bar is an older discovery. These are timeline markers, not measurements of importance.",
+    "options": [
+      "Hooke, cells",
+      "Linnaeus, two-word names",
+      "Mendel, peas",
+      "Calvin, carbon path"
+    ],
+    "answer": "Hooke, cells",
+    "chart": {
+      "type": "bar",
+      "xLabel": "Work",
+      "yLabel": "Years before 2000",
+      "points": [
+        {
+          "label": "Hooke, cells",
+          "value": 335
+        },
+        {
+          "label": "Linnaeus, names",
+          "value": 247
+        },
+        {
+          "label": "Mendel, peas",
+          "value": 134
+        },
+        {
+          "label": "Calvin, carbon path",
+          "value": 50
+        }
+      ]
+    }
+  },
+  {
+    "id": "exp-history-162",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "history",
+    "question": "Binomial nomenclature means a species name has",
+    "explanation": "Acer rubrum is a binomial. Acer is the genus. rubrum is the species epithet. Together they name the red maple.",
+    "options": [
+      "two words: the genus and the species epithet",
+      "a number for each chromosome",
+      "only a common name",
+      "four words, one for each flower whorl"
+    ],
+    "answer": "two words: the genus and the species epithet"
+  },
+  {
+    "id": "exp-genetics-163",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "genetics",
+    "question": "In alternation of generations, a plant switches between",
+    "explanation": "The gametophyte makes gametes. Fertilization starts the sporophyte. The sporophyte makes spores by meiosis, and the cycle repeats.",
+    "options": [
+      "a haploid gametophyte and a diploid sporophyte",
+      "a root and a leaf, with no change in chromosomes",
+      "two diploid sporophytes only",
+      "a seed and a fruit only"
+    ],
+    "answer": "a haploid gametophyte and a diploid sporophyte"
+  },
+  {
+    "id": "exp-genetics-164",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "genetics",
+    "question": "In a flowering plant, the pollen grain is",
+    "explanation": "Pollen is tiny and haploid. It grows a tube and delivers sperm. The big plant you see is the sporophyte.",
+    "options": [
+      "the male gametophyte",
+      "the whole sporophyte",
+      "a seed",
+      "a fruit"
+    ],
+    "answer": "the male gametophyte"
+  },
+  {
+    "id": "exp-genetics-165",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "genetics",
+    "question": "The female gametophyte of a flowering plant is",
+    "explanation": "The embryo sac is a few haploid cells, including the egg. It is hidden inside the ovule, which is inside the ovary.",
+    "options": [
+      "the embryo sac inside the ovule",
+      "the whole flower",
+      "the trunk of the tree",
+      "the pollen grain"
+    ],
+    "answer": "the embryo sac inside the ovule"
+  },
+  {
+    "id": "exp-genetics-166",
+    "type": "true_false",
+    "difficulty": "easy",
+    "topic": "genetics",
+    "question": "Meiosis cuts the chromosome number in half.",
+    "explanation": "Meiosis makes haploid spores or, in animals, gametes. Mitosis copies a cell without changing the chromosome number.",
+    "answer": true
+  },
+  {
+    "id": "exp-genetics-167",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "genetics",
+    "question": "A plant with the genotype Tt for height, when T is tall and dominant, looks",
+    "explanation": "One dominant allele is enough to give the dominant trait. The plant is heterozygous, but its phenotype is tall.",
+    "options": [
+      "tall",
+      "short",
+      "medium, halfway between the parents",
+      "unable to grow"
+    ],
+    "answer": "tall"
+  },
+  {
+    "id": "exp-genetics-168",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "genetics",
+    "question": "Two heterozygous tall pea plants, Tt and Tt, are crossed. The expected phenotype ratio among many offspring is about",
+    "explanation": "The Punnett square gives TT, Tt, Tt, and tt. Three of the four genotypes have at least one T, so about three-fourths are tall.",
+    "options": [
+      "3 tall : 1 short",
+      "1 tall : 1 short",
+      "all short",
+      "1 tall : 2 short : 1 medium"
+    ],
+    "answer": "3 tall : 1 short"
+  },
+  {
+    "id": "exp-genetics-169",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "genetics",
+    "question": "An allele is",
+    "explanation": "A gene may come in different versions, such as purple flowers or white flowers. Those versions are alleles.",
+    "options": [
+      "a version of a gene",
+      "a kind of root",
+      "a whole chromosome set from another kingdom",
+      "a fruit type"
+    ],
+    "answer": "a version of a gene"
+  },
+  {
+    "id": "exp-genetics-170",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "genetics",
+    "question": "Genotype differs from phenotype because genotype is",
+    "explanation": "Tt and TT can have the same tall phenotype and different genotypes. The environment can also affect the phenotype.",
+    "options": [
+      "the alleles the organism has, while phenotype is the trait you observe",
+      "only the trait you see",
+      "the soil type",
+      "the scientific name"
+    ],
+    "answer": "the alleles the organism has, while phenotype is the trait you observe"
+  },
+  {
+    "id": "exp-genetics-171",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "genetics",
+    "question": "A runner that grows a new strawberry plant produces",
+    "explanation": "Vegetative reproduction copies the parent's cells by mitosis. The new plant is a clone, unless a mutation occurs.",
+    "options": [
+      "a clone, genetically the same as the parent",
+      "offspring that must be genetically unique",
+      "seeds by meiosis in the stem",
+      "a new species every time"
+    ],
+    "answer": "a clone, genetically the same as the parent"
+  },
+  {
+    "id": "exp-genetics-172",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "genetics",
+    "question": "In a graft, the scion and the rootstock",
+    "explanation": "Grafting joins tissues so water and sugar can move. It does not mix the DNA of the two plants. Apples are often a named scion grafted onto a sturdy rootstock.",
+    "options": [
+      "keep their own genes; the fruit matches the scion",
+      "fuse into one new genotype in every cell",
+      "become a fern",
+      "exchange all of their chromosomes"
+    ],
+    "answer": "keep their own genes; the fruit matches the scion"
+  },
+  {
+    "id": "exp-genetics-173",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "genetics",
+    "question": "Polyploidy means a plant has",
+    "explanation": "Many crops are polyploid. Modern bread wheat has six sets. Extra sets can make larger cells and are common in plant evolution.",
+    "options": [
+      "more than two complete sets of chromosomes",
+      "no nucleus",
+      "only one cell",
+      "flowers with no petals, by definition"
+    ],
+    "answer": "more than two complete sets of chromosomes"
+  },
+  {
+    "id": "exp-genetics-174",
+    "type": "true_false",
+    "difficulty": "medium",
+    "topic": "genetics",
+    "question": "Self-pollination means pollen comes from the same plant, often the same flower.",
+    "explanation": "Many pea flowers self-pollinate before they open. Cross-pollination brings pollen from a different plant.",
+    "answer": true
+  },
+  {
+    "id": "exp-genetics-175",
+    "type": "free_response",
+    "difficulty": "easy",
+    "topic": "genetics",
+    "question": "What word describes an organism with two identical alleles for a gene, such as TT or tt?",
+    "explanation": "Homozygous means both alleles match. Heterozygous means the two alleles differ, as in Tt.",
+    "answer": "homozygous",
+    "accept": [
+      "homozygous",
+      "homozygote"
+    ]
+  },
+  {
+    "id": "exp-genetics-176",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "genetics",
+    "question": "In mosses the gametophyte is the plant you notice. In flowering plants the plant you notice is the",
+    "explanation": "The trend in land plants is toward a larger sporophyte and a smaller gametophyte. In flowers, the gametophytes are microscopic.",
+    "options": [
+      "sporophyte",
+      "spore",
+      "protonema only",
+      "pollen grain only"
+    ],
+    "answer": "sporophyte"
+  },
+  {
+    "id": "exp-genetics-177",
+    "type": "data_analysis",
+    "difficulty": "medium",
+    "topic": "genetics",
+    "question": "A student crossed two heterozygous purple-flowered plants. Purple is dominant. Out of 400 offspring, about how many should have white flowers?",
+    "explanation": "A heterozygous cross is expected to give about one-fourth recessive offspring. One-fourth of 400 is 100. The count of 95 is close to that prediction.",
+    "stimulus": "The bars show a practice count from that cross. Purple is P and white is pp.",
+    "options": [
+      "About 100",
+      "About 400",
+      "About 0",
+      "About 300"
+    ],
+    "answer": "About 100",
+    "chart": {
+      "type": "bar",
+      "xLabel": "Flower color",
+      "yLabel": "Number of offspring",
+      "points": [
+        {
+          "label": "Purple",
+          "value": 305
+        },
+        {
+          "label": "White",
+          "value": 95
+        }
+      ]
+    }
+  },
+  {
+    "id": "exp-genetics-178",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "genetics",
+    "question": "Sperm of a fern are made by the gametophyte using",
+    "explanation": "Meiosis already happened when the sporophyte made spores. The haploid gametophyte makes gametes by mitosis.",
+    "options": [
+      "mitosis, because the gametophyte is already haploid",
+      "meiosis, which would cut the chromosome number again",
+      "double fertilization",
+      "grafting"
+    ],
+    "answer": "mitosis, because the gametophyte is already haploid"
+  },
+  {
+    "id": "exp-photosynthesis-179",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "photosynthesis",
+    "question": "A balanced summary of photosynthesis is",
+    "explanation": "Chlorophyll captures the light. Carbon dioxide and water are the raw materials. Sugar stores energy, and oxygen is released.",
+    "options": [
+      "carbon dioxide + water + light → sugar + oxygen",
+      "sugar + oxygen → carbon dioxide + water + light",
+      "nitrogen + soil → sugar + oxygen",
+      "oxygen + light → carbon dioxide + water"
+    ],
+    "answer": "carbon dioxide + water + light → sugar + oxygen"
+  },
+  {
+    "id": "exp-photosynthesis-180",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "photosynthesis",
+    "question": "The light reactions happen in the",
+    "explanation": "Chlorophyll in the thylakoids absorbs light, water is split, and ATP and NADPH are made. The Calvin cycle then runs in the stroma.",
+    "options": [
+      "thylakoid membranes",
+      "stroma only, with no membranes",
+      "central vacuole",
+      "seed coat"
+    ],
+    "answer": "thylakoid membranes"
+  },
+  {
+    "id": "exp-photosynthesis-181",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "photosynthesis",
+    "question": "The Calvin cycle needs ATP and NADPH from the light reactions. It occurs in the",
+    "explanation": "The stroma is the fluid of the chloroplast. Carbon dioxide is fixed there and built into sugars. The cycle does not capture light itself.",
+    "options": [
+      "stroma",
+      "root cap",
+      "cuticle",
+      "cell wall"
+    ],
+    "answer": "stroma"
+  },
+  {
+    "id": "exp-photosynthesis-182",
+    "type": "true_false",
+    "difficulty": "medium",
+    "topic": "photosynthesis",
+    "question": "The Calvin cycle can continue for a short time in the dark if ATP and NADPH are already available.",
+    "explanation": "The cycle itself does not use light. It stops once the ATP and NADPH from the light reactions run out, so it cannot run all night.",
+    "answer": true
+  },
+  {
+    "id": "exp-photosynthesis-183",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "photosynthesis",
+    "question": "Leaves look green because chlorophyll",
+    "explanation": "The colors you see are the ones that bounce back to your eye. Green is used the least by chlorophyll.",
+    "options": [
+      "reflects green light and absorbs red and blue",
+      "absorbs green light and reflects red and blue",
+      "absorbs every color equally",
+      "makes green light from sugar"
+    ],
+    "answer": "reflects green light and absorbs red and blue"
+  },
+  {
+    "id": "exp-photosynthesis-184",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "photosynthesis",
+    "question": "The oxygen gas from photosynthesis comes from",
+    "explanation": "Experiments with labeled oxygen showed that O2 is released from water. Carbon dioxide's oxygen atoms end up in sugar and in water made by the cycle.",
+    "options": [
+      "water molecules that are split",
+      "the carbon dioxide, which loses its oxygen atoms as O2",
+      "nitrogen gas",
+      "the soil"
+    ],
+    "answer": "water molecules that are split"
+  },
+  {
+    "id": "exp-photosynthesis-185",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "photosynthesis",
+    "question": "If stomata close on a hot afternoon, photosynthesis often slows because",
+    "explanation": "Closed stomata save water. They also block the carbon dioxide the Calvin cycle needs, so sugar-making slows.",
+    "options": [
+      "carbon dioxide cannot enter",
+      "the leaf gets too much carbon dioxide",
+      "xylem turns into phloem",
+      "chlorophyll leaves the cell"
+    ],
+    "answer": "carbon dioxide cannot enter"
+  },
+  {
+    "id": "exp-photosynthesis-186",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "photosynthesis",
+    "question": "Which factor can limit photosynthesis?",
+    "explanation": "The rate is held back by whichever requirement is in shortest supply. Enzymes also work poorly if the leaf is too cold or too hot.",
+    "options": [
+      "Light, carbon dioxide, or temperature",
+      "Only the phase of the moon",
+      "The color of the flower pot",
+      "The plant's scientific name"
+    ],
+    "answer": "Light, carbon dioxide, or temperature"
+  },
+  {
+    "id": "exp-photosynthesis-187",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "photosynthesis",
+    "question": "At the compensation point,",
+    "explanation": "Below that light level, the plant uses more sugar than it makes. Above it, the plant gains sugar. Respiration continues either way.",
+    "options": [
+      "photosynthesis and respiration exchange equal amounts of carbon dioxide",
+      "the plant makes no ATP in any way",
+      "the plant stops all respiration forever",
+      "only roots photosynthesize"
+    ],
+    "answer": "photosynthesis and respiration exchange equal amounts of carbon dioxide"
+  },
+  {
+    "id": "exp-photosynthesis-188",
+    "type": "true_false",
+    "difficulty": "easy",
+    "topic": "photosynthesis",
+    "question": "Plant cells respire in the daytime as well as at night.",
+    "explanation": "Respiration in mitochondria runs all the time to supply energy. Photosynthesis is added in the light. At night, only respiration continues.",
+    "answer": true
+  },
+  {
+    "id": "exp-photosynthesis-189",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "photosynthesis",
+    "question": "Extra sugar from photosynthesis is often stored in the leaf as",
+    "explanation": "Starch is a chain of glucose. Iodine turns it blue-black, which is a common test that photosynthesis has been storing sugar.",
+    "options": [
+      "starch",
+      "DNA",
+      "cellulose only, with none stored",
+      "nitrogen gas"
+    ],
+    "answer": "starch"
+  },
+  {
+    "id": "exp-photosynthesis-190",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "photosynthesis",
+    "question": "C4 plants such as corn first attach carbon dioxide to a molecule in the mesophyll, then release it",
+    "explanation": "This Kranz anatomy concentrates carbon dioxide around the Calvin-cycle enzyme and reduces photorespiration in hot, bright places.",
+    "options": [
+      "in bundle-sheath cells, where the Calvin cycle runs",
+      "in the root cap",
+      "only at night in the vacuole, with stomata open all day",
+      "outside the leaf as nitrogen"
+    ],
+    "answer": "in bundle-sheath cells, where the Calvin cycle runs"
+  },
+  {
+    "id": "exp-photosynthesis-191",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "photosynthesis",
+    "question": "CAM plants such as many cacti",
+    "explanation": "Night opening reduces water loss. The stored acid releases carbon dioxide during the day while stomata stay shut and the light reactions run.",
+    "options": [
+      "open stomata at night and store carbon for use in the daytime",
+      "never open stomata",
+      "have no chlorophyll",
+      "fix carbon only in the wood"
+    ],
+    "answer": "open stomata at night and store carbon for use in the daytime"
+  },
+  {
+    "id": "exp-photosynthesis-192",
+    "type": "free_response",
+    "difficulty": "easy",
+    "topic": "photosynthesis",
+    "question": "Name the organelle where photosynthesis happens.",
+    "explanation": "Chlorophyll and the enzymes of photosynthesis are in the chloroplast. Mitochondria handle respiration.",
+    "answer": "chloroplast",
+    "accept": [
+      "chloroplast",
+      "chloroplasts",
+      "a chloroplast"
+    ]
+  },
+  {
+    "id": "exp-photosynthesis-193",
+    "type": "data_analysis",
+    "difficulty": "medium",
+    "topic": "photosynthesis",
+    "question": "Which color gave the lowest rate?",
+    "explanation": "Green produced the fewest bubbles because chlorophyll absorbs green poorly. Blue and red drove much more photosynthesis. White light includes those useful colors.",
+    "stimulus": "Equal intensities of colored light were shone on a water plant. Bubbles of oxygen were counted for one minute. These are practice numbers.",
+    "options": [
+      "Green",
+      "Blue",
+      "Red",
+      "They were all equal"
+    ],
+    "answer": "Green",
+    "chart": {
+      "type": "bar",
+      "xLabel": "Light color",
+      "yLabel": "Oxygen bubbles per minute",
+      "points": [
+        {
+          "label": "Blue",
+          "value": 24
+        },
+        {
+          "label": "Green",
+          "value": 4
+        },
+        {
+          "label": "Red",
+          "value": 22
+        },
+        {
+          "label": "White",
+          "value": 30
+        }
+      ]
+    }
+  },
+  {
+    "id": "exp-photosynthesis-194",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "photosynthesis",
+    "question": "Chlorophyll a is",
+    "explanation": "Chlorophyll a sits in the reaction center. Chlorophyll b and carotenoids pass extra energy to it. They are accessory pigments.",
+    "options": [
+      "the main photosynthetic pigment; chlorophyll b helps collect extra light",
+      "a soil mineral",
+      "the gas released from stomata",
+      "a kind of root"
+    ],
+    "answer": "the main photosynthetic pigment; chlorophyll b helps collect extra light"
+  },
+  {
+    "id": "exp-taxonomy-195",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "taxonomy",
+    "question": "In the name Quercus alba, Quercus is the",
+    "explanation": "The first word is the genus and is capitalized. alba, the species epithet, is not capitalized. Both words are italicized or underlined.",
+    "options": [
+      "genus",
+      "species epithet",
+      "family",
+      "kingdom"
+    ],
+    "answer": "genus"
+  },
+  {
+    "id": "exp-taxonomy-196",
+    "type": "true_false",
+    "difficulty": "easy",
+    "topic": "taxonomy",
+    "question": "In a handwritten scientific name, both words are underlined.",
+    "explanation": "Print and web pages use italics. Handwriting uses an underline instead. Only the genus is capitalized.",
+    "answer": true
+  },
+  {
+    "id": "exp-taxonomy-197",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "taxonomy",
+    "question": "Which rank is the narrowest?",
+    "explanation": "A kingdom contains many species. The usual order from broad to narrow is kingdom, phylum, class, order, family, genus, species.",
+    "options": [
+      "Species",
+      "Kingdom",
+      "Family",
+      "Genus"
+    ],
+    "answer": "Species"
+  },
+  {
+    "id": "exp-taxonomy-198",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "taxonomy",
+    "question": "Two plants in the same genus are",
+    "explanation": "Sharing a genus is a closer grouping than sharing only a family. They are still different species if their species epithets differ.",
+    "options": [
+      "more closely related than two plants that share only a family",
+      "always the same species",
+      "unrelated",
+      "always able to make a fertile hybrid"
+    ],
+    "answer": "more closely related than two plants that share only a family"
+  },
+  {
+    "id": "exp-taxonomy-199",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "taxonomy",
+    "question": "A dichotomous key works by",
+    "explanation": "At each couplet you pick the statement that fits. The choices lead to the next couplet or to a name.",
+    "options": [
+      "offering two choices at each step",
+      "listing plants in alphabetical order of common names only",
+      "measuring only the height of the plant",
+      "naming every plant after its discoverer"
+    ],
+    "answer": "offering two choices at each step"
+  },
+  {
+    "id": "exp-taxonomy-200",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "taxonomy",
+    "question": "Common names are less reliable than scientific names because",
+    "explanation": "Beargrass, for example, is not a grass. A scientific name is meant to point to one species everywhere.",
+    "options": [
+      "one plant may have many common names, and one name may mean different plants",
+      "scientific names never change",
+      "common names include the genus",
+      "plants do not have common names"
+    ],
+    "answer": "one plant may have many common names, and one name may mean different plants"
+  },
+  {
+    "id": "exp-taxonomy-201",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "taxonomy",
+    "question": "Land plants are placed in kingdom",
+    "explanation": "Kingdom Plantae includes mosses, ferns, conifers, and flowering plants. Many algae are classified outside this kingdom.",
+    "options": [
+      "Plantae",
+      "Animalia",
+      "Fungi",
+      "Bacteria"
+    ],
+    "answer": "Plantae"
+  },
+  {
+    "id": "exp-taxonomy-202",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "taxonomy",
+    "question": "Plants are in domain Eukarya because their cells",
+    "explanation": "Eukaryotic cells have a nucleus and other membrane-bound organelles. Bacteria and archaea do not.",
+    "options": [
+      "have a nucleus",
+      "have no nucleus",
+      "are always prokaryotic",
+      "lack DNA"
+    ],
+    "answer": "have a nucleus"
+  },
+  {
+    "id": "exp-taxonomy-203",
+    "type": "free_response",
+    "difficulty": "medium",
+    "topic": "taxonomy",
+    "question": "What is the species epithet in Acer saccharum, the sugar maple?",
+    "explanation": "Acer is the genus, shared with other maples. saccharum specifies the sugar maple. The epithet is not capitalized.",
+    "answer": "saccharum",
+    "accept": [
+      "saccharum"
+    ]
+  },
+  {
+    "id": "exp-taxonomy-204",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "taxonomy",
+    "question": "Which list is in the correct order from broader to narrower?",
+    "explanation": "Each step is a smaller group. A helpful sentence is 'King Philip came over for good soup.' Domain sits above kingdom.",
+    "options": [
+      "Kingdom, phylum, class, order, family, genus, species",
+      "Species, genus, kingdom, atom",
+      "Family, kingdom, species, genus",
+      "Genus, kingdom, species, order"
+    ],
+    "answer": "Kingdom, phylum, class, order, family, genus, species"
+  },
+  {
+    "id": "exp-taxonomy-205",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "taxonomy",
+    "question": "Vascular plants are called tracheophytes because they have",
+    "explanation": "Tracheids are water-conducting cells. Ferns, conifers, and flowering plants are tracheophytes. Mosses are not.",
+    "options": [
+      "xylem and phloem",
+      "flowers only, and no xylem",
+      "no tissues at all",
+      "seeds but never stems"
+    ],
+    "answer": "xylem and phloem"
+  },
+  {
+    "id": "exp-taxonomy-206",
+    "type": "true_false",
+    "difficulty": "medium",
+    "topic": "taxonomy",
+    "question": "All plants with seeds are vascular plants.",
+    "explanation": "Seed plants have xylem and phloem. The seedless nonvascular plants are the bryophytes. Some seedless plants, such as ferns, are vascular too.",
+    "answer": true
+  },
+  {
+    "id": "exp-taxonomy-207",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "taxonomy",
+    "question": "Modern botanists often say eudicot instead of dicot because",
+    "explanation": "Eudicots are the large natural group with three pollen pores and two cotyledons. A few former 'dicots,' such as magnolias in some schemes, sit outside that group. Middle-school keys still say dicot.",
+    "options": [
+      "the old dicot group mixed together plants that are not one natural branch",
+      "monocots were renamed eudicots",
+      "eudicots have one cotyledon",
+      "dicot means 'with flowers'"
+    ],
+    "answer": "the old dicot group mixed together plants that are not one natural branch"
+  },
+  {
+    "id": "exp-taxonomy-208",
+    "type": "data_analysis",
+    "difficulty": "easy",
+    "topic": "taxonomy",
+    "question": "Using the key counts below, which plant is the conifer?",
+    "explanation": "Plant 3 has the cone and needle traits. Plant 1 is a flowering plant, plant 2 is a fern, and plant 4 is a moss.",
+    "stimulus": "A practice key scored four plants. Higher bars mean more conifer traits: needle leaves, woody cone, naked seeds.",
+    "options": [
+      "Plant 3",
+      "Plant 1",
+      "Plant 2",
+      "Plant 4"
+    ],
+    "answer": "Plant 3",
+    "chart": {
+      "type": "bar",
+      "xLabel": "Plant",
+      "yLabel": "Conifer traits present",
+      "points": [
+        {
+          "label": "1 broad leaves, flower",
+          "value": 0
+        },
+        {
+          "label": "2 frond and sori",
+          "value": 0
+        },
+        {
+          "label": "3 needles and a cone",
+          "value": 3
+        },
+        {
+          "label": "4 moss cushion",
+          "value": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "exp-taxonomy-209",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "taxonomy",
+    "question": "The scientific name of a species should be written so that",
+    "explanation": "Zea mays is correct. zea Mays and Zea Mays are not the standard form.",
+    "options": [
+      "the genus is capitalized and the species epithet is not",
+      "both words are capitalized",
+      "neither word is capitalized",
+      "only the species epithet is capitalized"
+    ],
+    "answer": "the genus is capitalized and the species epithet is not"
+  },
+  {
+    "id": "exp-evolution-210",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "evolution",
+    "question": "The closest living relatives of land plants are",
+    "explanation": "Charophytes share chlorophylls, cell-division details, and DNA similarities with land plants. Kelp is a brown alga and is not that close relative.",
+    "options": [
+      "charophyte green algae",
+      "brown kelp",
+      "fungi",
+      "cyanobacteria only, with no algal relatives"
+    ],
+    "answer": "charophyte green algae"
+  },
+  {
+    "id": "exp-evolution-211",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "evolution",
+    "question": "A major problem for the first plants on land was",
+    "explanation": "Air dries cells. A cuticle, stomata, and later vascular tissue and seeds helped descendants live away from standing water.",
+    "options": [
+      "drying out",
+      "too much water in the ocean",
+      "a lack of sunlight above the water",
+      "having too much vascular tissue before they needed it"
+    ],
+    "answer": "drying out"
+  },
+  {
+    "id": "exp-evolution-212",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "evolution",
+    "question": "Sporopollenin is important because it",
+    "explanation": "Sporopollenin resists drying and decay. It let spores, and later pollen, survive a trip through the air.",
+    "options": [
+      "makes a tough coat on spores and pollen",
+      "is the sugar made in the Calvin cycle",
+      "is the wood of a tree",
+      "is a plant hormone"
+    ],
+    "answer": "makes a tough coat on spores and pollen"
+  },
+  {
+    "id": "exp-evolution-213",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "evolution",
+    "question": "Pollen was an advantage because",
+    "explanation": "A pollen tube carries sperm to the egg. Ferns and mosses still need a film of water. Seed plants do not.",
+    "options": [
+      "sperm no longer had to swim through outside water",
+      "plants no longer needed light",
+      "roots became unnecessary",
+      "flowers could not evolve after pollen"
+    ],
+    "answer": "sperm no longer had to swim through outside water"
+  },
+  {
+    "id": "exp-evolution-214",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "evolution",
+    "question": "A seed helps a young plant by",
+    "explanation": "The embryo can wait through a dry or cold season inside the seed, then germinate when conditions improve.",
+    "options": [
+      "protecting the embryo and giving it stored food",
+      "replacing the need for photosynthesis forever",
+      "making the parent a moss",
+      "removing the seed coat"
+    ],
+    "answer": "protecting the embryo and giving it stored food"
+  },
+  {
+    "id": "exp-evolution-215",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "evolution",
+    "question": "Flowers and fruits mainly helped angiosperms",
+    "explanation": "Showy flowers attract pollinators. Fleshy or hooked fruits move seeds. Some angiosperms still use the wind.",
+    "options": [
+      "use animals, and also wind, to move pollen and seeds",
+      "live without chlorophyll",
+      "return to the ocean",
+      "stop making seeds"
+    ],
+    "answer": "use animals, and also wind, to move pollen and seeds"
+  },
+  {
+    "id": "exp-evolution-216",
+    "type": "true_false",
+    "difficulty": "medium",
+    "topic": "evolution",
+    "question": "In the history of plants, vascular tissue appears before seeds, and seeds appear before flowers.",
+    "explanation": "Early land plants lacked veins. Vascular plants came next, then seed plants, then flowering plants. Fossils and the groups alive today agree on that order.",
+    "answer": true
+  },
+  {
+    "id": "exp-evolution-217",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "evolution",
+    "question": "Much of the coal we burn formed from",
+    "explanation": "Those forests were rich in lycophytes, horsetails, and early seed plants. Buried plant tissue became peat and then coal.",
+    "options": [
+      "ancient swamp forests of the Carboniferous",
+      "modern annual herbs last year",
+      "sea salt",
+      "volcanic glass"
+    ],
+    "answer": "ancient swamp forests of the Carboniferous"
+  },
+  {
+    "id": "exp-evolution-218",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "evolution",
+    "question": "About when do fossils show the first land plants?",
+    "explanation": "Spores and plant fragments from the Ordovician are about 470 million years old. Flowers appear much later, in the Cretaceous.",
+    "options": [
+      "Roughly 470 million years ago",
+      "Roughly 470 years ago",
+      "After the first flowering plants",
+      "After humans began farming"
+    ],
+    "answer": "Roughly 470 million years ago"
+  },
+  {
+    "id": "exp-evolution-219",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "evolution",
+    "question": "Lignin helped early vascular plants because it",
+    "explanation": "Lignin is the hard material in wood and in the walls of tracheids. It resists collapse when water is pulled through the xylem.",
+    "options": [
+      "stiffened cell walls so stems could stand upright and carry water",
+      "replaced chlorophyll",
+      "made flowers",
+      "fixed nitrogen"
+    ],
+    "answer": "stiffened cell walls so stems could stand upright and carry water"
+  },
+  {
+    "id": "exp-evolution-220",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "evolution",
+    "question": "Coevolution of flowers and insects means",
+    "explanation": "A long nectar tube fits a long moth tongue. Flower shape, color, and scent, and insect mouthparts, changed together over time.",
+    "options": [
+      "each changed in ways that affected the other",
+      "insects invented photosynthesis",
+      "flowers stopped needing pollination",
+      "insects became plants"
+    ],
+    "answer": "each changed in ways that affected the other"
+  },
+  {
+    "id": "exp-evolution-221",
+    "type": "free_response",
+    "difficulty": "easy",
+    "topic": "evolution",
+    "question": "What waxy leaf covering helped early land plants slow water loss?",
+    "explanation": "The cuticle is a wax layer on the epidermis. Stomata then became necessary so gases could still enter.",
+    "answer": "cuticle",
+    "accept": [
+      "cuticle",
+      "the cuticle",
+      "waxy cuticle"
+    ]
+  },
+  {
+    "id": "exp-evolution-222",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "evolution",
+    "question": "Endosperm is a food tissue of flowering plants. In a pine seed, the stored food is mostly",
+    "explanation": "Gymnosperms do not do double fertilization, so they do not make triploid endosperm. The large food supply in a pine seed is haploid gametophyte tissue.",
+    "options": [
+      "tissue of the female gametophyte",
+      "a fruit",
+      "bark",
+      "pollen"
+    ],
+    "answer": "tissue of the female gametophyte"
+  },
+  {
+    "id": "exp-evolution-223",
+    "type": "data_analysis",
+    "difficulty": "medium",
+    "topic": "evolution",
+    "question": "Which trait appears latest on this timeline?",
+    "explanation": "The shortest bar is the most recent. Flowers at about 130 million years ago come after cuticle, veins, and seeds.",
+    "stimulus": "The bars mark the first widespread appearance of each trait, in millions of years ago. Taller bars are older. These dates are rounded practice figures.",
+    "options": [
+      "Flowers",
+      "Cuticle and spores",
+      "Vascular tissue",
+      "Seeds"
+    ],
+    "answer": "Flowers",
+    "chart": {
+      "type": "bar",
+      "xLabel": "Trait",
+      "yLabel": "Millions of years ago",
+      "points": [
+        {
+          "label": "Cuticle and spores",
+          "value": 470
+        },
+        {
+          "label": "Vascular tissue",
+          "value": 430
+        },
+        {
+          "label": "Seeds",
+          "value": 360
+        },
+        {
+          "label": "Flowers",
+          "value": 130
+        }
+      ]
+    }
+  },
+  {
+    "id": "exp-evolution-224",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "evolution",
+    "question": "A fruit is an evolutionary advantage over a naked seed because it can",
+    "explanation": "Dispersal reduces competition with the parent. Animals eat fleshy fruits and drop the seeds. Wings and hooks work without an animal eating them.",
+    "options": [
+      "attract animals or catch the wind and carry seeds farther",
+      "replace the embryo",
+      "make the plant nonvascular",
+      "stop germination forever"
+    ],
+    "answer": "attract animals or catch the wind and carry seeds farther"
+  },
+  {
+    "id": "exp-evolution-225",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "evolution",
+    "question": "Mosses are used as a model of early land plants because they",
+    "explanation": "Living mosses are not unchanged fossils, but they keep several traits thought to be early: no xylem, a dominant gametophyte, and swimming sperm.",
+    "options": [
+      "lack vascular tissue and still need water for fertilization",
+      "have flowers and wood",
+      "are brown algae",
+      "make fruit"
+    ],
+    "answer": "lack vascular tissue and still need water for fertilization"
+  },
+  {
+    "id": "exp-cycles-226",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "cycles",
+    "question": "In a food chain, plants are",
+    "explanation": "Producers build sugars from carbon dioxide and light. Animals and decomposers depend on that stored energy.",
+    "options": [
+      "producers",
+      "decomposers only",
+      "top carnivores",
+      "unable to store energy"
+    ],
+    "answer": "producers"
+  },
+  {
+    "id": "exp-cycles-227",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "cycles",
+    "question": "Photosynthesis moves carbon from the atmosphere into",
+    "explanation": "Carbon dioxide is fixed in the Calvin cycle. The carbon becomes part of glucose and, later, of starch, cellulose, and other molecules.",
+    "options": [
+      "plant sugars and tissues",
+      "nitrogen gas",
+      "the rock cycle only, with no plants involved",
+      "pollen tubes"
+    ],
+    "answer": "plant sugars and tissues"
+  },
+  {
+    "id": "exp-cycles-228",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "cycles",
+    "question": "Cellular respiration and decomposition return carbon to the air as",
+    "explanation": "Breaking down sugar releases carbon dioxide. The same gas leaves decomposers as they consume dead plants.",
+    "options": [
+      "carbon dioxide",
+      "nitrogen gas only",
+      "solid limestone immediately",
+      "oxygen with no carbon"
+    ],
+    "answer": "carbon dioxide"
+  },
+  {
+    "id": "exp-cycles-229",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "cycles",
+    "question": "Most plants cannot use nitrogen gas from the air. They take in nitrogen as",
+    "explanation": "Nitrogen-fixing bacteria, and fertilizer, supply usable forms. Legumes host some of those bacteria in root nodules.",
+    "options": [
+      "nitrate or ammonium from the soil",
+      "pure N2 through stomata as their only source",
+      "carbon dioxide",
+      "oxygen"
+    ],
+    "answer": "nitrate or ammonium from the soil"
+  },
+  {
+    "id": "exp-cycles-230",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "cycles",
+    "question": "Denitrification is the process in which bacteria",
+    "explanation": "Denitrification closes the nitrogen cycle. Fixation does the opposite: it captures nitrogen gas into ammonia.",
+    "options": [
+      "return nitrogen to the air as nitrogen gas",
+      "turn nitrogen gas into ammonia",
+      "build glucose",
+      "make pollen"
+    ],
+    "answer": "return nitrogen to the air as nitrogen gas"
+  },
+  {
+    "id": "exp-cycles-231",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "cycles",
+    "question": "Nitrification converts",
+    "explanation": "Soil bacteria do these steps. Plant roots readily absorb nitrate.",
+    "options": [
+      "ammonium into nitrite and then nitrate",
+      "sugar into wood",
+      "carbon dioxide into oxygen with no bacteria",
+      "pollen into seeds"
+    ],
+    "answer": "ammonium into nitrite and then nitrate"
+  },
+  {
+    "id": "exp-cycles-232",
+    "type": "true_false",
+    "difficulty": "medium",
+    "topic": "cycles",
+    "question": "Phosphorus has no major gas form in its cycle, unlike carbon and nitrogen.",
+    "explanation": "Phosphorus moves from rock into soil, into plants, and back through decay. It does not travel as a common atmospheric gas.",
+    "answer": true
+  },
+  {
+    "id": "exp-cycles-233",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "cycles",
+    "question": "Transpiration connects plants to the water cycle by",
+    "explanation": "Water taken up by roots can leave through stomata as vapor. That vapor can later condense and fall as rain.",
+    "options": [
+      "returning water vapor to the air",
+      "making rainfall inside the stem with no evaporation",
+      "removing all water from the oceans",
+      "freezing soil water"
+    ],
+    "answer": "returning water vapor to the air"
+  },
+  {
+    "id": "exp-cycles-234",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "cycles",
+    "question": "Decomposers are essential because they",
+    "explanation": "Fungi and bacteria break down litter. Without them, nutrients would stay locked in dead leaves and logs.",
+    "options": [
+      "release minerals from dead bodies back into the soil",
+      "photosynthesize for the whole forest",
+      "fix carbon dioxide into wood",
+      "pollinate flowers"
+    ],
+    "answer": "release minerals from dead bodies back into the soil"
+  },
+  {
+    "id": "exp-cycles-235",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "cycles",
+    "question": "A legume rotation helps a field because",
+    "explanation": "When legume roots and nodules decay, usable nitrogen remains. Farmers have used clover and alfalfa this way for a long time.",
+    "options": [
+      "nitrogen fixed in the legume year is left for the next crop",
+      "legumes remove all nitrogen from the soil",
+      "legumes replace the need for sunlight",
+      "legumes do not use water"
+    ],
+    "answer": "nitrogen fixed in the legume year is left for the next crop"
+  },
+  {
+    "id": "exp-cycles-236",
+    "type": "free_response",
+    "difficulty": "easy",
+    "topic": "cycles",
+    "question": "What gas do plants release as a product of photosynthesis and that animals use?",
+    "explanation": "The oxygen comes from splitting water. Animals and plants both use oxygen in cellular respiration.",
+    "answer": "oxygen",
+    "accept": [
+      "oxygen",
+      "O2"
+    ]
+  },
+  {
+    "id": "exp-cycles-237",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "cycles",
+    "question": "Cutting a forest and burning the wood",
+    "explanation": "Wood is stored carbon. Burning or decay releases it as carbon dioxide. Living forests keep taking carbon dioxide back in.",
+    "options": [
+      "sends stored carbon back to the atmosphere",
+      "permanently removes carbon from the carbon cycle",
+      "turns the carbon into nitrogen gas",
+      "creates new fossil coal overnight"
+    ],
+    "answer": "sends stored carbon back to the atmosphere"
+  },
+  {
+    "id": "exp-cycles-238",
+    "type": "multi_select",
+    "difficulty": "medium",
+    "topic": "cycles",
+    "question": "Select ALL processes that add carbon dioxide to the air.",
+    "explanation": "Respiration, decay, and fire release carbon dioxide. Photosynthesis removes it from the air.",
+    "options": [
+      "Plant respiration",
+      "Decomposition",
+      "Burning wood",
+      "Photosynthesis"
+    ],
+    "answer": [
+      "Plant respiration",
+      "Decomposition",
+      "Burning wood"
+    ]
+  },
+  {
+    "id": "exp-cycles-239",
+    "type": "data_analysis",
+    "difficulty": "medium",
+    "topic": "cycles",
+    "question": "In which month did this practice meadow store the most new carbon?",
+    "explanation": "June has the tallest bar. Long days and warm temperatures let photosynthesis run well ahead of respiration.",
+    "stimulus": "The bars show net carbon taken into plants each month. Positive numbers mean the plants gained carbon. These are practice values.",
+    "options": [
+      "June",
+      "January",
+      "November",
+      "March"
+    ],
+    "answer": "June",
+    "chart": {
+      "type": "bar",
+      "xLabel": "Month",
+      "yLabel": "Net carbon gain",
+      "points": [
+        {
+          "label": "January",
+          "value": 1
+        },
+        {
+          "label": "March",
+          "value": 4
+        },
+        {
+          "label": "June",
+          "value": 12
+        },
+        {
+          "label": "August",
+          "value": 9
+        },
+        {
+          "label": "November",
+          "value": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "exp-cycles-240",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "cycles",
+    "question": "Plants are the usual base of a land food web because they",
+    "explanation": "That chemical energy, in sugars and in plant bodies, is what herbivores eat. Carnivores get it one step later.",
+    "options": [
+      "turn light energy into chemical energy",
+      "eat carnivores",
+      "recycle nitrogen without any bacteria",
+      "do not contain carbon"
+    ],
+    "answer": "turn light energy into chemical energy"
+  },
+  {
+    "id": "exp-cycles-241",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "cycles",
+    "question": "Why do farmers add phosphorus fertilizer if phosphorus is already in rock?",
+    "explanation": "Weathering frees phosphorus slowly. Harvesting crops removes it. Fertilizer replaces what the harvest took away.",
+    "options": [
+      "The phosphorus in rock is released too slowly for a heavy crop",
+      "plants cannot use any phosphorus",
+      "phosphorus is a gas plants breathe",
+      "phosphorus replaces chlorophyll"
+    ],
+    "answer": "The phosphorus in rock is released too slowly for a heavy crop"
+  },
+  {
+    "id": "exp-plant_uses-242",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "plant_uses",
+    "question": "Paper is made mainly from",
+    "explanation": "The fibers are pulped, washed, and pressed into sheets. Cotton and linen fibers are plant cellulose too.",
+    "options": [
+      "cellulose fibers from wood or other plant stems",
+      "animal bone",
+      "sand",
+      "metal ore"
+    ],
+    "answer": "cellulose fibers from wood or other plant stems"
+  },
+  {
+    "id": "exp-plant_uses-243",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "plant_uses",
+    "question": "Cotton cloth comes from",
+    "explanation": "The cotton boll is a fruit. The long white fibers are seed hairs, almost pure cellulose.",
+    "options": [
+      "hairs on the seeds of the cotton plant",
+      "the wood of pine trees only",
+      "fern spores",
+      "root hairs of grass"
+    ],
+    "answer": "hairs on the seeds of the cotton plant"
+  },
+  {
+    "id": "exp-plant_uses-244",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "plant_uses",
+    "question": "Aspirin was developed from a compound related to one in",
+    "explanation": "Willow bark contains salicin. Chemists later made acetylsalicylic acid, the aspirin used as a medicine. Do not chew bark as a substitute for medicine.",
+    "options": [
+      "willow bark",
+      "granite",
+      "table salt",
+      "seaweed only, with no land plant involved"
+    ],
+    "answer": "willow bark"
+  },
+  {
+    "id": "exp-plant_uses-245",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "plant_uses",
+    "question": "Digitalis, a heart medicine, comes from",
+    "explanation": "Foxglove leaves contain cardiac glycosides. The dose used as a drug is carefully measured. The plant itself is poisonous.",
+    "options": [
+      "foxglove",
+      "the root cap of every plant",
+      "kelp holdfasts only",
+      "coal"
+    ],
+    "answer": "foxglove"
+  },
+  {
+    "id": "exp-plant_uses-246",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "plant_uses",
+    "question": "Quinine, long used against malaria, was taken from the bark of",
+    "explanation": "Cinchona is a tropical tree in the coffee family. Its bark was the source of quinine.",
+    "options": [
+      "cinchona trees",
+      "oak firewood with no special bark chemistry",
+      "moss capsules",
+      "corn tassels"
+    ],
+    "answer": "cinchona trees"
+  },
+  {
+    "id": "exp-plant_uses-247",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "plant_uses",
+    "question": "Natural rubber is tapped from",
+    "explanation": "Hevea brasiliensis makes a milky latex under its bark. The latex is collected and processed into rubber.",
+    "options": [
+      "the latex of rubber trees",
+      "maple wood",
+      "fern sori",
+      "pollen"
+    ],
+    "answer": "the latex of rubber trees"
+  },
+  {
+    "id": "exp-plant_uses-248",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "plant_uses",
+    "question": "Plant roots reduce erosion because they",
+    "explanation": "A dense root mat, especially fibrous grass roots, binds soil so wind and water do not carry it away.",
+    "options": [
+      "hold soil particles in place",
+      "melt rock into sand overnight",
+      "stop all rainfall",
+      "remove the cuticle from the soil"
+    ],
+    "answer": "hold soil particles in place"
+  },
+  {
+    "id": "exp-plant_uses-249",
+    "type": "multi_select",
+    "difficulty": "easy",
+    "topic": "plant_uses",
+    "question": "Select ALL of these products that come from plants.",
+    "explanation": "Lumber is wood. Linen is flax fiber. Cotton is seed hair. Wool is animal hair from sheep.",
+    "options": [
+      "Lumber",
+      "Linen",
+      "Cotton",
+      "Wool"
+    ],
+    "answer": [
+      "Lumber",
+      "Linen",
+      "Cotton"
+    ]
+  },
+  {
+    "id": "exp-plant_uses-250",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "plant_uses",
+    "question": "Flax is grown for",
+    "explanation": "The stem fibers are retted, combed, and spun. Flax seeds are also pressed for linseed oil.",
+    "options": [
+      "fibers in the stem that are woven into linen",
+      "its spores",
+      "maple syrup",
+      "a poisonous heart drug only"
+    ],
+    "answer": "fibers in the stem that are woven into linen"
+  },
+  {
+    "id": "exp-plant_uses-251",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "plant_uses",
+    "question": "Indigo dye traditionally comes from",
+    "explanation": "Several plants make indigo precursors in their leaves. Fermenting the leaves produces the blue dye.",
+    "options": [
+      "leaves of indigo plants",
+      "the root cap",
+      "animal shells only",
+      "quartz"
+    ],
+    "answer": "leaves of indigo plants"
+  },
+  {
+    "id": "exp-plant_uses-252",
+    "type": "true_false",
+    "difficulty": "easy",
+    "topic": "plant_uses",
+    "question": "People and many animals depend on plants for food and for oxygen.",
+    "explanation": "Crops and wild plants are the producers in our food supply. Photosynthesis also releases the oxygen used in respiration.",
+    "answer": true
+  },
+  {
+    "id": "exp-plant_uses-253",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "plant_uses",
+    "question": "Vincristine, a cancer drug, was developed from compounds in",
+    "explanation": "The periwinkle is Catharanthus roseus. Its alkaloids were the starting point for medicines. That is one reason to protect plant diversity.",
+    "options": [
+      "Madagascar periwinkle",
+      "table sugar",
+      "granite",
+      "nitrogen gas"
+    ],
+    "answer": "Madagascar periwinkle"
+  },
+  {
+    "id": "exp-plant_uses-254",
+    "type": "free_response",
+    "difficulty": "easy",
+    "topic": "plant_uses",
+    "question": "What plant fiber, almost pure cellulose, is spun from hairs on a seed?",
+    "explanation": "The cotton boll opens to show the fibers. They are seed hairs, not stem fibers like linen.",
+    "answer": "cotton",
+    "accept": [
+      "cotton"
+    ]
+  },
+  {
+    "id": "exp-plant_uses-255",
+    "type": "data_analysis",
+    "difficulty": "easy",
+    "topic": "plant_uses",
+    "question": "Which product used the most plant material in this practice tally?",
+    "explanation": "Paper has the greatest mass on the chart. All four items still come from plants.",
+    "stimulus": "A class weighed the plant material that went into four products they used in a week. Masses are practice numbers.",
+    "options": [
+      "Paper",
+      "Cotton shirt sample",
+      "Wooden pencil",
+      "Apple"
+    ],
+    "answer": "Paper",
+    "chart": {
+      "type": "bar",
+      "xLabel": "Item",
+      "yLabel": "Dry plant mass (g)",
+      "points": [
+        {
+          "label": "Paper",
+          "value": 80
+        },
+        {
+          "label": "Cotton shirt sample",
+          "value": 40
+        },
+        {
+          "label": "Wooden pencil",
+          "value": 15
+        },
+        {
+          "label": "Apple",
+          "value": 25
+        }
+      ]
+    }
+  },
+  {
+    "id": "exp-plant_uses-256",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "plant_uses",
+    "question": "Wood is useful as a building material largely because of",
+    "explanation": "Cellulose fibers resist stretching. Lignin makes the walls hard. Together they make timber strong.",
+    "options": [
+      "lignin and cellulose in thick-walled xylem",
+      "the nectar in flowers",
+      "root hairs",
+      "soft petals"
+    ],
+    "answer": "lignin and cellulose in thick-walled xylem"
+  },
+  {
+    "id": "exp-plant_uses-257",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "plant_uses",
+    "question": "Plants provide habitat when they",
+    "explanation": "A tree can feed insects, house birds, and shade the soil. Losing the plants removes that structure from the community.",
+    "options": [
+      "offer food, shelter, and nest sites to other organisms",
+      "remove all oxygen from a forest",
+      "stop the water cycle",
+      "replace soil with solid rock"
+    ],
+    "answer": "offer food, shelter, and nest sites to other organisms"
+  },
+  {
+    "id": "exp-competition-258",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "competition",
+    "question": "Plants in a crowded patch compete most directly for",
+    "explanation": "Those resources are limited. A plant that captures more of them can grow faster and leave more offspring.",
+    "options": [
+      "light, water, minerals, and space",
+      "telephone signals",
+      "animal fur",
+      "annual wood rings in animals"
+    ],
+    "answer": "light, water, minerals, and space"
+  },
+  {
+    "id": "exp-competition-259",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "competition",
+    "question": "Allelopathy is",
+    "explanation": "Black walnut is a classic case. Its roots and hulls release juglone, which stunts some neighboring plants.",
+    "options": [
+      "a plant releasing chemicals that slow nearby plants",
+      "two plants sharing nectar",
+      "a fungus disease",
+      "pollination by wind"
+    ],
+    "answer": "a plant releasing chemicals that slow nearby plants"
+  },
+  {
+    "id": "exp-competition-260",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "competition",
+    "question": "A shade-intolerant tree seedling under a closed canopy often",
+    "explanation": "Species such as many pines need bright light. Shade-tolerant seedlings, such as hemlock or beech, can wait under a canopy.",
+    "options": [
+      "grows poorly until a gap lets light in",
+      "grows fastest in the deepest shade",
+      "becomes a moss",
+      "stops needing water"
+    ],
+    "answer": "grows poorly until a gap lets light in"
+  },
+  {
+    "id": "exp-competition-261",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "competition",
+    "question": "Primary succession starts on",
+    "explanation": "After a lava flow or a retreating glacier, soil has to be built. Secondary succession starts where soil remains, such as after a fire or a field is abandoned.",
+    "options": [
+      "bare rock or new land with no soil",
+      "an abandoned farm that already has soil",
+      "a mowed lawn only",
+      "the ocean floor only, never on land"
+    ],
+    "answer": "bare rock or new land with no soil"
+  },
+  {
+    "id": "exp-competition-262",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "competition",
+    "question": "Secondary succession is faster than primary succession mainly because",
+    "explanation": "The soil holds nutrients and often a seed bank. Plants do not have to wait for rock to weather into the first thin soil.",
+    "options": [
+      "soil and seeds are already present",
+      "no plants are involved",
+      "rock has no minerals at all in secondary succession",
+      "it begins on the Moon"
+    ],
+    "answer": "soil and seeds are already present"
+  },
+  {
+    "id": "exp-competition-263",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "competition",
+    "question": "A pioneer species is",
+    "explanation": "Pioneers often grow fast, make many seeds, and tolerate poor soil. They change the site so later plants can grow.",
+    "options": [
+      "among the first to colonize a disturbed or bare site",
+      "always the tallest tree in an old forest",
+      "a plant that only grows in deep shade",
+      "an extinct fossil with no living role"
+    ],
+    "answer": "among the first to colonize a disturbed or bare site"
+  },
+  {
+    "id": "exp-competition-264",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "competition",
+    "question": "A climax community is",
+    "explanation": "Climax does not mean the community never changes. It means change is slower, and the species fit the local climate and soil.",
+    "options": [
+      "the later, more stable mix of species for that climate",
+      "the first plant on bare rock",
+      "a single weed",
+      "a plant disease"
+    ],
+    "answer": "the later, more stable mix of species for that climate"
+  },
+  {
+    "id": "exp-competition-265",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "competition",
+    "question": "An invasive plant can harm a community when it",
+    "explanation": "Without the animals or diseases that limited it at home, an introduced plant may take light, water, and space from native species.",
+    "options": [
+      "grows and spreads so well that it displaces native plants",
+      "is always rare and never sets seed",
+      "only grows in a laboratory",
+      "fixes carbon dioxide"
+    ],
+    "answer": "grows and spreads so well that it displaces native plants"
+  },
+  {
+    "id": "exp-competition-266",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "competition",
+    "question": "Mycorrhizal fungi can help a plant compete by",
+    "explanation": "The fungal network reaches soil the root hairs miss. The plant pays with sugar. A plant with the partnership may outgrow a neighbor without it.",
+    "options": [
+      "improving the uptake of water and minerals",
+      "eating the leaves",
+      "blocking all photosynthesis",
+      "removing the cuticle"
+    ],
+    "answer": "improving the uptake of water and minerals"
+  },
+  {
+    "id": "exp-competition-267",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "competition",
+    "question": "Dodder is a competitor and a parasite because it",
+    "explanation": "Dodder is a yellow vine with little chlorophyll. Its haustoria penetrate the host stem. Mistletoe is a different plant that is only partly parasitic.",
+    "options": [
+      "attaches to a host and draws water and sugar from it",
+      "only shades its neighbors and never touches them",
+      "is a nitrogen-fixing root nodule",
+      "is a pioneer moss"
+    ],
+    "answer": "attaches to a host and draws water and sugar from it"
+  },
+  {
+    "id": "exp-competition-268",
+    "type": "true_false",
+    "difficulty": "medium",
+    "topic": "competition",
+    "question": "Epiphytes such as many orchids grow on other plants but do not take food from them.",
+    "explanation": "An epiphyte uses the host as a perch to reach light. It is not a parasite unless it also taps the host's tissues. Spanish moss is an epiphyte.",
+    "answer": true
+  },
+  {
+    "id": "exp-competition-269",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "competition",
+    "question": "Weeds often succeed in gardens because they",
+    "explanation": "A garden is a disturbed habitat. Plants that sprout quickly and reproduce before they are pulled have an advantage there.",
+    "options": [
+      "grow fast and make many seeds in disturbed soil",
+      "need deep shade and never set seed",
+      "are all ferns",
+      "cannot photosynthesize"
+    ],
+    "answer": "grow fast and make many seeds in disturbed soil"
+  },
+  {
+    "id": "exp-competition-270",
+    "type": "free_response",
+    "difficulty": "easy",
+    "topic": "competition",
+    "question": "What resource are seedlings under a dense tree canopy most often short of?",
+    "explanation": "The canopy absorbs much of the light. Water and minerals can also be scarce, but the deep shade is the clearest limit for many seedlings.",
+    "answer": "light",
+    "accept": [
+      "light",
+      "sunlight"
+    ]
+  },
+  {
+    "id": "exp-competition-271",
+    "type": "data_analysis",
+    "difficulty": "medium",
+    "topic": "competition",
+    "question": "Which species declined as the canopy closed?",
+    "explanation": "Sun grass starts high and falls as taller plants shade the ground. The shade herb increases. That replacement is a common pattern in succession.",
+    "stimulus": "A practice plot was counted for 20 years after a field was abandoned. Counts are plants per square meter.",
+    "options": [
+      "Sun grass",
+      "Shade herb",
+      "Both increased the same way",
+      "Neither changed"
+    ],
+    "answer": "Sun grass",
+    "chart": {
+      "type": "line",
+      "xLabel": "Year",
+      "yLabel": "Plants per square meter",
+      "series": [
+        {
+          "name": "Sun grass",
+          "points": [
+            {
+              "label": "1",
+              "value": 40
+            },
+            {
+              "label": "5",
+              "value": 25
+            },
+            {
+              "label": "10",
+              "value": 8
+            },
+            {
+              "label": "20",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Shade herb",
+          "points": [
+            {
+              "label": "1",
+              "value": 1
+            },
+            {
+              "label": "5",
+              "value": 6
+            },
+            {
+              "label": "10",
+              "value": 14
+            },
+            {
+              "label": "20",
+              "value": 18
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "exp-competition-272",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "competition",
+    "question": "Two forest herbs can both live under the same trees if they",
+    "explanation": "This is resource partitioning. If their needs overlap completely, the stronger competitor tends to exclude the other.",
+    "options": [
+      "use the resources differently, for example by rooting at different depths",
+      "need exactly the same spot, same light, and same minerals at the same time",
+      "are the same individual",
+      "stop photosynthesizing"
+    ],
+    "answer": "use the resources differently, for example by rooting at different depths"
+  },
+  {
+    "id": "exp-competition-273",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "competition",
+    "question": "A treefall gap favors",
+    "explanation": "The gap is a pulse of light on the forest floor. Fast-growing, shade-intolerant seedlings often win the race to fill it.",
+    "options": [
+      "seedlings that grow quickly in bright light",
+      "only plants that die in sun",
+      "algae that need deep ocean water",
+      "plants with no seeds and no spores"
+    ],
+    "answer": "seedlings that grow quickly in bright light"
+  },
+  {
+    "id": "exp-gmos-274",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "gmos",
+    "question": "A genetically modified crop has",
+    "explanation": "Selection and hybridization change crops too, but those methods mix genes through breeding. A GMO has a specific genetic change made with biotechnology.",
+    "options": [
+      "a gene inserted or edited by laboratory methods",
+      "only been chosen by saving seed from the tallest plants",
+      "no DNA",
+      "been watered with fertilizer, which changes its genes"
+    ],
+    "answer": "a gene inserted or edited by laboratory methods"
+  },
+  {
+    "id": "exp-gmos-275",
+    "type": "true_false",
+    "difficulty": "easy",
+    "topic": "gmos",
+    "question": "A hybrid tomato, made by crossing two parent varieties, is not automatically a GMO.",
+    "explanation": "Hybrids are a breeding tool farmers have used for a long time. A hybrid is a GMO only if genetic engineering was also used.",
+    "answer": true
+  },
+  {
+    "id": "exp-gmos-276",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "gmos",
+    "question": "Bt corn makes a protein from a bacterium that",
+    "explanation": "The gene comes from Bacillus thuringiensis. The protein is toxic to some insects and is used to reduce insect feeding on the crop.",
+    "options": [
+      "harms certain caterpillars that eat the plant",
+      "fixes nitrogen in every plant on Earth",
+      "replaces chlorophyll",
+      "turns the corn into a fern"
+    ],
+    "answer": "harms certain caterpillars that eat the plant"
+  },
+  {
+    "id": "exp-gmos-277",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "gmos",
+    "question": "Golden Rice was engineered to make",
+    "explanation": "The yellow color comes from beta-carotene in the grain. The goal is to reduce vitamin A deficiency where rice is the main food.",
+    "options": [
+      "beta-carotene, which the body can turn into vitamin A",
+      "extra caffeine",
+      "animal wool protein as its main starch",
+      "nitrogen gas"
+    ],
+    "answer": "beta-carotene, which the body can turn into vitamin A"
+  },
+  {
+    "id": "exp-gmos-278",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "gmos",
+    "question": "A herbicide-tolerant crop",
+    "explanation": "The crop carries a gene that lets it keep growing after the spray. Weeds without that gene die. Overuse can select for resistant weeds.",
+    "options": [
+      "survives a weed killer that the farmer uses to kill competing weeds",
+      "cannot be killed by any chemical or drought",
+      "no longer photosynthesizes",
+      "makes its own insects"
+    ],
+    "answer": "survives a weed killer that the farmer uses to kill competing weeds"
+  },
+  {
+    "id": "exp-gmos-279",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "gmos",
+    "question": "Agrobacterium is used in plant engineering because it",
+    "explanation": "In nature this bacterium causes crown gall by inserting DNA. Scientists replace that DNA with a gene they want the plant to carry.",
+    "options": [
+      "naturally moves a piece of DNA into a plant cell",
+      "is a kind of chlorophyll",
+      "is the fruit of corn",
+      "replaces the need for a promoter"
+    ],
+    "answer": "naturally moves a piece of DNA into a plant cell"
+  },
+  {
+    "id": "exp-gmos-280",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "gmos",
+    "question": "A gene gun",
+    "explanation": "Some of those cells take up the DNA. It is another way to add a gene, used when Agrobacterium does not work well on that plant.",
+    "options": [
+      "shoots tiny metal particles coated with DNA into plant cells",
+      "is a fertilizer spreader",
+      "pollinates flowers with gold dust that becomes a gene",
+      "measures soil pH"
+    ],
+    "answer": "shoots tiny metal particles coated with DNA into plant cells"
+  },
+  {
+    "id": "exp-gmos-281",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "gmos",
+    "question": "Papaya resistant to ringspot virus helped Hawaii because",
+    "explanation": "Researchers added a piece of viral genetic material that keeps the virus from spreading in the plant. Farmers adopted the resistant papaya in the late 1990s.",
+    "options": [
+      "the virus was destroying the crop, and a resistant variety let orchards recover",
+      "papaya does not grow in Hawaii",
+      "the virus is a plant nutrient",
+      "resistance removed the need to harvest"
+    ],
+    "answer": "the virus was destroying the crop, and a resistant variety let orchards recover"
+  },
+  {
+    "id": "exp-gmos-282",
+    "type": "true_false",
+    "difficulty": "medium",
+    "topic": "gmos",
+    "question": "Saving seed from the best plants each year is selective breeding, not genetic engineering.",
+    "explanation": "Selection changes which alleles become common. It does not insert a gene from another species in a laboratory.",
+    "answer": true
+  },
+  {
+    "id": "exp-gmos-283",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "gmos",
+    "question": "One scientific concern about some GM crops is",
+    "explanation": "If a wild relative grows nearby and they can cross, pollen can move the trait. Isolation and sterile lines are among the ways this risk is studied.",
+    "options": [
+      "the new gene could spread to wild relatives by pollen",
+      "the plant will stop having DNA",
+      "chloroplasts will turn into nuclei",
+      "the crop can no longer be eaten by any animal because it is no longer a plant"
+    ],
+    "answer": "the new gene could spread to wild relatives by pollen"
+  },
+  {
+    "id": "exp-gmos-284",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "gmos",
+    "question": "Insect resistance to Bt is more likely if",
+    "explanation": "A refuge of ordinary plants lets susceptible insects survive and mate with resistant ones. That slows the spread of resistance. Using Bt everywhere removes that refuge.",
+    "options": [
+      "Bt plants are grown everywhere and susceptible insects never survive",
+      "farmers also plant a refuge of non-Bt corn",
+      "the insects never eat the crop",
+      "the gene is removed"
+    ],
+    "answer": "Bt plants are grown everywhere and susceptible insects never survive"
+  },
+  {
+    "id": "exp-gmos-285",
+    "type": "free_response",
+    "difficulty": "easy",
+    "topic": "gmos",
+    "question": "What does GMO stand for?",
+    "explanation": "The organism's DNA has been changed by genetic engineering. In crops, the phrase usually means a specific added or edited gene.",
+    "answer": "genetically modified organism",
+    "accept": [
+      "genetically modified organism",
+      "genetically modified organisms"
+    ]
+  },
+  {
+    "id": "exp-gmos-286",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "gmos",
+    "question": "CRISPR is a tool that can",
+    "explanation": "CRISPR guides an enzyme to a chosen DNA sequence. It can disable a gene or change a few letters. It is newer than the first Bt crops.",
+    "options": [
+      "edit a targeted place in a plant's own DNA",
+      "water a field",
+      "replace photosynthesis with batteries",
+      "turn a plant into an animal"
+    ],
+    "answer": "edit a targeted place in a plant's own DNA"
+  },
+  {
+    "id": "exp-gmos-287",
+    "type": "data_analysis",
+    "difficulty": "medium",
+    "topic": "gmos",
+    "question": "In this practice trial, which corn had the least insect damage?",
+    "explanation": "Fewer Bt plants were chewed. The Bt protein harms the caterpillars that would have eaten the leaves. This does not mean every insect in the field is affected.",
+    "stimulus": "Two varieties were grown side by side. Damaged leaves were counted on 50 plants of each. Numbers are for practice, not a published study.",
+    "options": [
+      "Bt corn",
+      "Non-Bt corn",
+      "They were equal",
+      "Neither was damaged"
+    ],
+    "answer": "Bt corn",
+    "chart": {
+      "type": "bar",
+      "xLabel": "Variety",
+      "yLabel": "Plants with chewing damage",
+      "points": [
+        {
+          "label": "Bt corn",
+          "value": 6
+        },
+        {
+          "label": "Non-Bt corn",
+          "value": 38
+        }
+      ]
+    }
+  },
+  {
+    "id": "exp-gmos-288",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "gmos",
+    "question": "Traditional breeding and genetic engineering both",
+    "explanation": "Breeding shuffles alleles that are already in plants that can cross. Engineering can add a specific sequence, sometimes from a different species. The goal in both cases can be a useful trait.",
+    "options": [
+      "can change the traits of a crop",
+      "insert bacterial genes with a gene gun",
+      "remove all DNA",
+      "make a plant nonliving"
+    ],
+    "answer": "can change the traits of a crop"
+  },
+  {
+    "id": "exp-gmos-289",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "gmos",
+    "question": "Fertilizer, pruning, and watering",
+    "explanation": "Those are environmental treatments. The DNA the plant inherited stays the same, aside from rare natural mutations.",
+    "options": [
+      "change how a plant grows but do not rewrite its genes",
+      "are forms of genetic engineering",
+      "make every plant a new species",
+      "remove the nucleus"
+    ],
+    "answer": "change how a plant grows but do not rewrite its genes"
+  },
+  {
+    "id": "exp-food_products-290",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "food_products",
+    "question": "Wheat, rice, and corn are",
+    "explanation": "A grain is a caryopsis: the ovary wall is fused to the seed coat. All three crops are monocot grasses.",
+    "options": [
+      "cereal grasses, and the grain is a fruit",
+      "ferns",
+      "cones",
+      "root hairs"
+    ],
+    "answer": "cereal grasses, and the grain is a fruit"
+  },
+  {
+    "id": "exp-food_products-291",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "food_products",
+    "question": "A white potato is a stem tuber. A sweet potato is a",
+    "explanation": "Sweet potatoes swell from root tissue. White potatoes have buds at nodes, which shows they are stems.",
+    "options": [
+      "storage root",
+      "fruit",
+      "flower",
+      "leaf only, with no storage"
+    ],
+    "answer": "storage root"
+  },
+  {
+    "id": "exp-food_products-292",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "food_products",
+    "question": "Table sugar comes mainly from",
+    "explanation": "Sugarcane stores sucrose in its stem. A sugar beet stores it in a swollen root. The purified sugar is the same sucrose.",
+    "options": [
+      "sugarcane stems and sugar-beet roots",
+      "fern spores",
+      "cotton fibers",
+      "cork"
+    ],
+    "answer": "sugarcane stems and sugar-beet roots"
+  },
+  {
+    "id": "exp-food_products-293",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "food_products",
+    "question": "Coffee 'beans' are",
+    "explanation": "The coffee fruit is a cherry-like drupe. Each fruit usually holds two seeds, which are roasted.",
+    "options": [
+      "seeds of a fleshy fruit",
+      "grains of a grass",
+      "root tubers",
+      "pieces of bark"
+    ],
+    "answer": "seeds of a fleshy fruit"
+  },
+  {
+    "id": "exp-food_products-294",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "food_products",
+    "question": "Cacao seeds, from which chocolate is made, grow",
+    "explanation": "The cacao pod is a fruit. The seeds are fermented, dried, and roasted before they become cocoa and chocolate.",
+    "options": [
+      "in pods on a tropical tree",
+      "underground as tubers",
+      "in pine cones",
+      "on a moss capsule"
+    ],
+    "answer": "in pods on a tropical tree"
+  },
+  {
+    "id": "exp-food_products-295",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "food_products",
+    "question": "Maple syrup is boiled down from",
+    "explanation": "In late winter, stored starch in the trunk is changed to sugar that moves in the xylem sap. Boiling drives off water and concentrates the sugar.",
+    "options": [
+      "xylem sap of sugar maple trees",
+      "phloem sap of corn",
+      "fern sori",
+      "cotton bolls"
+    ],
+    "answer": "xylem sap of sugar maple trees"
+  },
+  {
+    "id": "exp-food_products-296",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "food_products",
+    "question": "Vanilla flavor comes from the fruit of",
+    "explanation": "The vanilla 'bean' is a long capsule, a fruit. The orchid must be pollinated, and the pods are cured to develop the flavor.",
+    "options": [
+      "an orchid",
+      "a grass",
+      "a pine cone",
+      "a root hair"
+    ],
+    "answer": "an orchid"
+  },
+  {
+    "id": "exp-food_products-297",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "food_products",
+    "question": "Cinnamon is",
+    "explanation": "The spice is the inner bark of cinnamon trees, rolled into quills as it dries.",
+    "options": [
+      "bark",
+      "a seed leaf",
+      "pollen",
+      "a root cap"
+    ],
+    "answer": "bark"
+  },
+  {
+    "id": "exp-food_products-298",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "food_products",
+    "question": "A clove used in cooking is",
+    "explanation": "Clove buds are picked before they open and then dried. The clove tree is a tropical evergreen.",
+    "options": [
+      "an unopened flower bud",
+      "a seed of a grass",
+      "a piece of xylem only",
+      "a fern spore"
+    ],
+    "answer": "an unopened flower bud"
+  },
+  {
+    "id": "exp-food_products-299",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "food_products",
+    "question": "Cooking oil from soybeans, sunflowers, or olives comes from",
+    "explanation": "Many seeds store oil as food for the embryo. Olives are oily fruits. The oil is pressed or extracted from that tissue.",
+    "options": [
+      "seeds or fruits that store oil",
+      "the cell wall of wood",
+      "nitrogen gas",
+      "heartwood only"
+    ],
+    "answer": "seeds or fruits that store oil"
+  },
+  {
+    "id": "exp-food_products-300",
+    "type": "true_false",
+    "difficulty": "easy",
+    "topic": "food_products",
+    "question": "A peanut shell is a fruit, and the parts you eat are seeds.",
+    "explanation": "Peanuts are legumes. The pod is the fruit, and it matures underground. Each peanut inside is a seed.",
+    "answer": true
+  },
+  {
+    "id": "exp-food_products-301",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "food_products",
+    "question": "A coconut is botanically a",
+    "explanation": "It has a fibrous outer layer and a hard inner layer around the seed. The white meat and the coconut water are parts of the seed, not a tuber.",
+    "options": [
+      "drupe",
+      "grain",
+      "cone",
+      "tuber"
+    ],
+    "answer": "drupe"
+  },
+  {
+    "id": "exp-food_products-302",
+    "type": "free_response",
+    "difficulty": "easy",
+    "topic": "food_products",
+    "question": "Name the grass crop whose male flowers are the tassel and whose ears are the female flowers.",
+    "explanation": "Corn is monoecious. The tassel sheds pollen. Silks on the ear are the stigmas.",
+    "answer": "corn",
+    "accept": [
+      "corn",
+      "maize",
+      "zea mays"
+    ]
+  },
+  {
+    "id": "exp-food_products-303",
+    "type": "data_analysis",
+    "difficulty": "easy",
+    "topic": "food_products",
+    "question": "Which food in this practice basket is a root?",
+    "explanation": "The carrot is a storage root. The tomato and pea pod are fruits. The white potato is a stem tuber, so its bar is zero.",
+    "stimulus": "The chart sorts one basket by plant organ. Only one bar is a root.",
+    "options": [
+      "Carrot",
+      "Tomato",
+      "White potato",
+      "Pea pod"
+    ],
+    "answer": "Carrot",
+    "chart": {
+      "type": "bar",
+      "xLabel": "Food",
+      "yLabel": "Organ code (1 = root, 0 = not a root)",
+      "points": [
+        {
+          "label": "Carrot",
+          "value": 1
+        },
+        {
+          "label": "Tomato",
+          "value": 0
+        },
+        {
+          "label": "White potato",
+          "value": 0
+        },
+        {
+          "label": "Pea pod",
+          "value": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "exp-food_products-304",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "food_products",
+    "question": "Bread rises because yeast ferments sugars from",
+    "explanation": "Wheat flour is ground grain. Yeast uses sugars in the dough and releases carbon dioxide, which makes the bubbles.",
+    "options": [
+      "grain flour, which comes from grass fruits",
+      "fern spores",
+      "cellulose in the pan",
+      "table salt"
+    ],
+    "answer": "grain flour, which comes from grass fruits"
+  },
+  {
+    "id": "exp-food_products-305",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "food_products",
+    "question": "Black pepper is",
+    "explanation": "Each peppercorn is a small dried drupe. White pepper is the same fruit with the outer layer removed.",
+    "options": [
+      "a dried fruit",
+      "a leaf vein",
+      "a root hair",
+      "bark of a cinnamon tree"
+    ],
+    "answer": "a dried fruit"
+  },
+  {
+    "id": "exp-diseases-306",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "topic": "diseases",
+    "question": "Chlorosis means",
+    "explanation": "Chlorophyll makes leaves green. Disease, poor light, or a mineral shortage can all cause chlorosis. The pattern of yellowing is a clue to the cause.",
+    "options": [
+      "leaves are yellow because chlorophyll is lacking",
+      "the stem has added a wood ring",
+      "flowers are double",
+      "roots have extra hairs"
+    ],
+    "answer": "leaves are yellow because chlorophyll is lacking"
+  },
+  {
+    "id": "exp-diseases-307",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "diseases",
+    "question": "Nitrogen is mobile in the plant, so a shortage shows first in",
+    "explanation": "The plant moves nitrogen from old leaves to new growth. The old leaves yellow. Iron and calcium are immobile, so their shortages show in new leaves.",
+    "options": [
+      "older leaves",
+      "the youngest leaves only",
+      "the root cap only",
+      "pollen"
+    ],
+    "answer": "older leaves"
+  },
+  {
+    "id": "exp-diseases-308",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "diseases",
+    "question": "A shortage of iron often yellows",
+    "explanation": "Iron does not move well from old leaves. New leaves cannot get enough, so they turn yellow while older leaves stay greener.",
+    "options": [
+      "young leaves, sometimes with green veins",
+      "only the oldest leaves, because iron moves freely to new growth",
+      "the wood in the center of the trunk",
+      "seeds that have already been harvested"
+    ],
+    "answer": "young leaves, sometimes with green veins"
+  },
+  {
+    "id": "exp-diseases-309",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "diseases",
+    "question": "Magnesium is part of the chlorophyll molecule. A shortage often causes",
+    "explanation": "Magnesium is mobile, so old leaves give it up to new growth. The tissue between veins loses chlorophyll first.",
+    "options": [
+      "yellowing between the veins of older leaves",
+      "purple flowers",
+      "extra wood",
+      "instant wilting with no color change"
+    ],
+    "answer": "yellowing between the veins of older leaves"
+  },
+  {
+    "id": "exp-diseases-310",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "diseases",
+    "question": "Blossom-end rot of tomato, a dark patch on the fruit tip, is tied to",
+    "explanation": "Calcium is immobile and must travel with the water stream. Uneven watering can keep calcium from the growing fruit even when the soil has some calcium.",
+    "options": [
+      "calcium not reaching the young fruit",
+      "a virus that only infects roots",
+      "too much chlorophyll",
+      "a shortage of sunlight on the roots"
+    ],
+    "answer": "calcium not reaching the young fruit"
+  },
+  {
+    "id": "exp-diseases-311",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "diseases",
+    "question": "Powdery mildew looks like",
+    "explanation": "The powder is the fungus and its spores. It sits on the surface. Rust fungi, by contrast, make orange or brown pustules.",
+    "options": [
+      "a white powdery fungus on the leaf surface",
+      "orange pustules bursting through the epidermis",
+      "a mosaic of light and dark green from a virus",
+      "a clean nutrient shortage with no growth on the leaf"
+    ],
+    "answer": "a white powdery fungus on the leaf surface"
+  },
+  {
+    "id": "exp-diseases-312",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "diseases",
+    "question": "Rust diseases are caused by",
+    "explanation": "Rust fungi are obligate parasites. They often need two different plant hosts to complete a life cycle. Wheat rust is a famous example.",
+    "options": [
+      "fungi",
+      "a shortage of water only",
+      "too much nitrogen",
+      "insects chewing holes, with no pathogen"
+    ],
+    "answer": "fungi"
+  },
+  {
+    "id": "exp-diseases-313",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "diseases",
+    "question": "Late blight of potato, linked to the Irish famine, is caused by",
+    "explanation": "Phytophthora infestans is fungus-like but is in a different group. It spreads in cool, wet weather and rots leaves and tubers.",
+    "options": [
+      "an oomycete, a water mold, not a true fungus",
+      "a shortage of light",
+      "a fern",
+      "a GMO gene"
+    ],
+    "answer": "an oomycete, a water mold, not a true fungus"
+  },
+  {
+    "id": "exp-diseases-314",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "diseases",
+    "question": "Fire blight of apple and pear is caused by",
+    "explanation": "The bacterium Erwinia amylovora blackens shoots so they look burned. It is not a fungus, so many fungicides do not control it.",
+    "options": [
+      "bacteria",
+      "a nutrient shortage of iron only",
+      "too much starch",
+      "a lichen"
+    ],
+    "answer": "bacteria"
+  },
+  {
+    "id": "exp-diseases-315",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "diseases",
+    "question": "Tobacco mosaic virus causes",
+    "explanation": "Viruses cannot be cured with a fungicide or an antibiotic the way some other infections can. Infected tools and hands can spread TMV.",
+    "options": [
+      "a mottled pattern of light and dark green on leaves",
+      "orange spore pustules",
+      "a white powder on the surface only",
+      "annual wood rings"
+    ],
+    "answer": "a mottled pattern of light and dark green on leaves"
+  },
+  {
+    "id": "exp-diseases-316",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "topic": "diseases",
+    "question": "Dutch elm disease is spread from tree to tree largely by",
+    "explanation": "The beetles carry the fungus when they feed and tunnel under the bark. The fungus clogs the xylem and the crown wilts.",
+    "options": [
+      "bark beetles",
+      "honeybees collecting nectar",
+      "windblown seeds",
+      "root hairs"
+    ],
+    "answer": "bark beetles"
+  },
+  {
+    "id": "exp-diseases-317",
+    "type": "true_false",
+    "difficulty": "easy",
+    "topic": "diseases",
+    "question": "A yellow leaf is not always proof of a virus.",
+    "explanation": "Poor drainage, drought, nitrogen shortage, and fungi can also yellow a leaf. The pattern, the host, and lab tests separate the causes.",
+    "answer": true
+  },
+  {
+    "id": "exp-diseases-318",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "topic": "diseases",
+    "question": "Aphids can spread plant disease when they",
+    "explanation": "An aphid's mouthparts pierce phloem. A virus picked up from one plant can be injected into the next. Aphids are vectors.",
+    "options": [
+      "carry viruses as they feed from plant to plant",
+      "add nitrogen to root nodules",
+      "pollinate wheat",
+      "make annual rings"
+    ],
+    "answer": "carry viruses as they feed from plant to plant"
+  },
+  {
+    "id": "exp-diseases-319",
+    "type": "multi_select",
+    "difficulty": "medium",
+    "topic": "diseases",
+    "question": "Select ALL that are infectious diseases rather than nutrient shortages.",
+    "explanation": "Mildew and rust are fungal infections. Tobacco mosaic is a virus. A nitrogen shortage is a nutritional problem and does not spread from plant to plant like a pathogen.",
+    "options": [
+      "Powdery mildew",
+      "Wheat rust",
+      "Tobacco mosaic",
+      "Nitrogen deficiency"
+    ],
+    "answer": [
+      "Powdery mildew",
+      "Wheat rust",
+      "Tobacco mosaic"
+    ]
+  },
+  {
+    "id": "exp-diseases-320",
+    "type": "data_analysis",
+    "difficulty": "medium",
+    "topic": "diseases",
+    "question": "Which treatment best fits a nitrogen shortage rather than a fungus?",
+    "explanation": "The plants recovered when nitrogen was supplied, so the yellowing was a shortage, not a fungus. A fungicide would have helped if mildew had been the cause.",
+    "stimulus": "Four practice plots of yellowing beans were treated. The bars show how many plants turned green again after two weeks.",
+    "options": [
+      "Added nitrogen fertilizer",
+      "A fungicide spray",
+      "Removing all leaves",
+      "Keeping the soil flooded"
+    ],
+    "answer": "Added nitrogen fertilizer",
+    "chart": {
+      "type": "bar",
+      "xLabel": "Treatment",
+      "yLabel": "Plants that regreened",
+      "points": [
+        {
+          "label": "Nitrogen fertilizer",
+          "value": 18
+        },
+        {
+          "label": "Fungicide",
+          "value": 2
+        },
+        {
+          "label": "Leaves removed",
+          "value": 0
+        },
+        {
+          "label": "Soil flooded",
+          "value": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "exp-diseases-321",
+    "type": "free_response",
+    "difficulty": "medium",
+    "topic": "diseases",
+    "question": "What mobile nutrient, needed for chlorophyll and proteins, yellows older leaves first when it is scarce?",
+    "explanation": "The plant ships nitrogen from old leaves to the growing tip. Those older leaves lose chlorophyll and turn yellow.",
+    "answer": "nitrogen",
+    "accept": [
+      "nitrogen",
+      "N"
+    ]
+  },
+  {
+    "id": "exp-plant_cells-322",
+    "type": "multi_select",
+    "difficulty": "medium",
+    "topic": "plant_cells",
+    "question": "Select ALL that are parts of a chloroplast.",
+    "explanation": "The stroma, thylakoids, and grana are inside the chloroplast. The Casparian strip is a waxy band in the root endodermis.",
+    "options": [
+      "Stroma",
+      "Thylakoid",
+      "Granum",
+      "Casparian strip"
+    ],
+    "answer": [
+      "Stroma",
+      "Thylakoid",
+      "Granum"
+    ]
+  },
+  {
+    "id": "exp-roots-323",
+    "type": "multi_select",
+    "difficulty": "medium",
+    "topic": "roots",
+    "question": "Select ALL structures that are part of a typical root tip.",
+    "explanation": "The cap, the dividing meristem, and the elongation zone are in the root tip. Palisade mesophyll is leaf tissue.",
+    "options": [
+      "Root cap",
+      "Zone of elongation",
+      "Apical meristem",
+      "Palisade mesophyll"
+    ],
+    "answer": [
+      "Root cap",
+      "Zone of elongation",
+      "Apical meristem"
+    ]
+  },
+  {
+    "id": "exp-stems-324",
+    "type": "multi_select",
+    "difficulty": "medium",
+    "topic": "stems",
+    "question": "Select ALL that are modified stems.",
+    "explanation": "Tubers, rhizomes, and runners have nodes and buds, so they are stems. A carrot is a storage root.",
+    "options": [
+      "White potato tuber",
+      "Ginger rhizome",
+      "Strawberry runner",
+      "Carrot"
+    ],
+    "answer": [
+      "White potato tuber",
+      "Ginger rhizome",
+      "Strawberry runner"
+    ]
+  },
+  {
+    "id": "exp-leaves-325",
+    "type": "multi_select",
+    "difficulty": "easy",
+    "topic": "leaves",
+    "question": "Select ALL that are usual parts of a leaf cross section.",
+    "explanation": "The cuticle, palisade, and stomata belong to the leaf. The root cap covers a root tip.",
+    "options": [
+      "Cuticle",
+      "Palisade mesophyll",
+      "Stoma",
+      "Root cap"
+    ],
+    "answer": [
+      "Cuticle",
+      "Palisade mesophyll",
+      "Stoma"
+    ]
+  },
+  {
+    "id": "exp-spores-326",
+    "type": "multi_select",
+    "difficulty": "medium",
+    "topic": "spores",
+    "question": "Select ALL that make spores rather than seeds.",
+    "explanation": "Ferns, mosses, and horsetails are seedless. A sunflower is a flowering plant and makes seeds inside a fruit.",
+    "options": [
+      "Fern",
+      "Moss",
+      "Horsetail",
+      "Sunflower"
+    ],
+    "answer": [
+      "Fern",
+      "Moss",
+      "Horsetail"
+    ]
+  },
+  {
+    "id": "exp-flowers_seeds-327",
+    "type": "multi_select",
+    "difficulty": "medium",
+    "topic": "flowers_seeds",
+    "question": "Select ALL that are parts of a pistil.",
+    "explanation": "The pistil is stigma, style, and ovary. The filament holds up an anther and is part of the stamen.",
+    "options": [
+      "Stigma",
+      "Style",
+      "Ovary",
+      "Filament"
+    ],
+    "answer": [
+      "Stigma",
+      "Style",
+      "Ovary"
+    ]
+  },
+  {
+    "id": "exp-growth-328",
+    "type": "multi_select",
+    "difficulty": "medium",
+    "topic": "growth",
+    "question": "Select ALL that are plant hormones.",
+    "explanation": "Auxin, ethylene, and gibberellin are hormones. Cellulose is the carbohydrate in the cell wall, not a hormone.",
+    "options": [
+      "Auxin",
+      "Ethylene",
+      "Gibberellin",
+      "Cellulose"
+    ],
+    "answer": [
+      "Auxin",
+      "Ethylene",
+      "Gibberellin"
+    ]
+  },
+  {
+    "id": "exp-transport-329",
+    "type": "multi_select",
+    "difficulty": "easy",
+    "topic": "transport",
+    "question": "Select ALL that move through xylem.",
+    "explanation": "Xylem carries water and minerals up from the roots. Sugar is the main cargo of phloem. Pollen travels by wind or animals, not through xylem.",
+    "options": [
+      "Water",
+      "Dissolved minerals",
+      "Sugar sap as the main cargo",
+      "Pollen"
+    ],
+    "answer": [
+      "Water",
+      "Dissolved minerals"
+    ]
+  },
+  {
+    "id": "exp-plant_groups-330",
+    "type": "multi_select",
+    "difficulty": "medium",
+    "topic": "plant_groups",
+    "question": "Select ALL that are gymnosperms.",
+    "explanation": "Pines, ginkgoes, and spruces have naked seeds. A rose is an angiosperm. Its seeds form inside a fruit.",
+    "options": [
+      "Pine",
+      "Ginkgo",
+      "Spruce",
+      "Rose"
+    ],
+    "answer": [
+      "Pine",
+      "Ginkgo",
+      "Spruce"
+    ]
+  },
+  {
+    "id": "exp-history-331",
+    "type": "multi_select",
+    "difficulty": "easy",
+    "topic": "history",
+    "question": "Select ALL of these people who studied plants.",
+    "explanation": "Theophrastus described plants, Linnaeus named them, and Mendel studied inheritance in peas. Newton was a physicist and mathematician, not a botanist.",
+    "options": [
+      "Theophrastus",
+      "Linnaeus",
+      "Mendel",
+      "Isaac Newton"
+    ],
+    "answer": [
+      "Theophrastus",
+      "Linnaeus",
+      "Mendel"
+    ]
+  },
+  {
+    "id": "exp-genetics-332",
+    "type": "multi_select",
+    "difficulty": "medium",
+    "topic": "genetics",
+    "question": "Select ALL that are forms of asexual, or vegetative, reproduction.",
+    "explanation": "Runners, cuttings, and bulbs copy the parent by mitosis. A cross of two varieties is sexual reproduction.",
+    "options": [
+      "Strawberry runners",
+      "Stem cuttings",
+      "Bulbs splitting off",
+      "A cross of two different parent varieties"
+    ],
+    "answer": [
+      "Strawberry runners",
+      "Stem cuttings",
+      "Bulbs splitting off"
+    ]
+  },
+  {
+    "id": "exp-photosynthesis-333",
+    "type": "multi_select",
+    "difficulty": "easy",
+    "topic": "photosynthesis",
+    "question": "Select ALL that are needed for photosynthesis.",
+    "explanation": "Light, carbon dioxide, and water go in. Oxygen is a product, not a raw material.",
+    "options": [
+      "Light",
+      "Carbon dioxide",
+      "Water",
+      "Oxygen as a raw material"
+    ],
+    "answer": [
+      "Light",
+      "Carbon dioxide",
+      "Water"
+    ]
+  },
+  {
+    "id": "exp-taxonomy-334",
+    "type": "multi_select",
+    "difficulty": "medium",
+    "topic": "taxonomy",
+    "question": "Select ALL that are true of a printed scientific name.",
+    "explanation": "Quercus alba is the pattern: capital genus, lowercase epithet, italics. All capitals is not the rule.",
+    "options": [
+      "The genus is capitalized",
+      "The species epithet is not capitalized",
+      "Both words are italicized",
+      "Both words are written in all capitals"
+    ],
+    "answer": [
+      "The genus is capitalized",
+      "The species epithet is not capitalized",
+      "Both words are italicized"
+    ]
+  },
+  {
+    "id": "exp-evolution-335",
+    "type": "multi_select",
+    "difficulty": "medium",
+    "topic": "evolution",
+    "question": "Select ALL adaptations that helped plants live on land.",
+    "explanation": "A cuticle slows drying, stomata let gases through, and veins move water. Gills are an animal adaptation to water, not a land-plant trait.",
+    "options": [
+      "Cuticle",
+      "Stomata",
+      "Vascular tissue",
+      "Gills for breathing underwater"
+    ],
+    "answer": [
+      "Cuticle",
+      "Stomata",
+      "Vascular tissue"
+    ]
+  },
+  {
+    "id": "exp-cycles-336",
+    "type": "multi_select",
+    "difficulty": "medium",
+    "topic": "cycles",
+    "question": "Select ALL organisms or structures that can add usable nitrogen to soil for plants.",
+    "explanation": "Nodule bacteria fix nitrogen gas. Decomposers recycle nitrogen already in organic matter. Lightning also forms some nitrate. Releasing oxygen does not add soil nitrogen.",
+    "options": [
+      "Nitrogen-fixing bacteria in legume nodules",
+      "Decomposers breaking down dead leaves",
+      "Lightning, which forms nitrates",
+      "A plant that only releases oxygen"
+    ],
+    "answer": [
+      "Nitrogen-fixing bacteria in legume nodules",
+      "Decomposers breaking down dead leaves",
+      "Lightning, which forms nitrates"
+    ]
+  },
+  {
+    "id": "exp-plant_uses-337",
+    "type": "multi_select",
+    "difficulty": "easy",
+    "topic": "plant_uses",
+    "question": "Select ALL medicines or medicine sources that come from plants.",
+    "explanation": "Willow, foxglove, and cinchona are plants. Penicillin comes from a mold, which is a fungus, not a plant.",
+    "options": [
+      "Willow bark, related to aspirin",
+      "Foxglove, the source of digitalis",
+      "Cinchona bark, the source of quinine",
+      "Penicillin from a fungus"
+    ],
+    "answer": [
+      "Willow bark, related to aspirin",
+      "Foxglove, the source of digitalis",
+      "Cinchona bark, the source of quinine"
+    ]
+  },
+  {
+    "id": "exp-competition-338",
+    "type": "multi_select",
+    "difficulty": "medium",
+    "topic": "competition",
+    "question": "Select ALL resources plants compete for in a crowded field.",
+    "explanation": "Light, water, and minerals are limited, so neighbors compete for them. Plants do not use phone signals.",
+    "options": [
+      "Light",
+      "Water",
+      "Soil minerals",
+      "Cell phone signals"
+    ],
+    "answer": [
+      "Light",
+      "Water",
+      "Soil minerals"
+    ]
+  },
+  {
+    "id": "exp-gmos-339",
+    "type": "multi_select",
+    "difficulty": "medium",
+    "topic": "gmos",
+    "question": "Select ALL that are examples of genetic engineering in crops.",
+    "explanation": "Bt corn, Golden Rice, and virus-resistant papaya had genes added in the laboratory. Saving seed is selective breeding.",
+    "options": [
+      "Bt corn",
+      "Golden Rice",
+      "Virus-resistant papaya",
+      "Saving the largest seeds to plant next year"
+    ],
+    "answer": [
+      "Bt corn",
+      "Golden Rice",
+      "Virus-resistant papaya"
+    ]
+  },
+  {
+    "id": "exp-food_products-340",
+    "type": "multi_select",
+    "difficulty": "easy",
+    "topic": "food_products",
+    "question": "Select ALL that are botanical fruits.",
+    "explanation": "Those three develop from ovaries and hold seeds. An onion bulb is made of storage leaves on a short stem.",
+    "options": [
+      "Tomato",
+      "Pea pod",
+      "Cucumber",
+      "Onion bulb"
+    ],
+    "answer": [
+      "Tomato",
+      "Pea pod",
+      "Cucumber"
+    ]
+  },
+  {
+    "id": "exp-diseases-341",
+    "type": "multi_select",
+    "difficulty": "medium",
+    "topic": "diseases",
+    "question": "Select ALL shortages that usually show in the newest leaves first.",
+    "explanation": "Iron and calcium do not move easily out of older leaves, so new growth suffers first. Nitrogen and magnesium are mobile, so older leaves yellow first.",
+    "options": [
+      "Iron",
+      "Calcium",
+      "Nitrogen",
+      "Magnesium"
+    ],
+    "answer": [
+      "Iron",
+      "Calcium"
+    ]
+  }
+]

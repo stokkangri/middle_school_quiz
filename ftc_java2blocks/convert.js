@@ -184,6 +184,79 @@ const Java2BlocksConvert = (() => {
       types: [],
       returnType: "void",
     },
+    // RobotPinpointMyBlocks
+    initPinpoint: {
+      heading: "Pinpoint",
+      comment: "Init Pinpoint (4-bar pods). Config name: pinpoint",
+      tooltip: "",
+      labels: [],
+      types: [],
+      returnType: "void",
+    },
+    updatePose: {
+      heading: "Pinpoint",
+      comment: "Read Pinpoint sensors into pose",
+      tooltip: "",
+      labels: [],
+      types: [],
+      returnType: "void",
+    },
+    setPose: {
+      heading: "Pinpoint",
+      comment: "Set field pose inches / degrees",
+      tooltip: "",
+      labels: ["X inches", "Y inches", "Heading deg"],
+      types: ["double", "double", "double"],
+      returnType: "void",
+    },
+    reportPose: {
+      heading: "Pinpoint",
+      comment: "Write X/Y/heading to telemetry",
+      tooltip: "",
+      labels: [],
+      types: [],
+      returnType: "void",
+    },
+    getXIn: {
+      heading: "Pinpoint",
+      comment: "X position inches",
+      tooltip: "",
+      labels: [],
+      types: [],
+      returnType: "double",
+    },
+    getYIn: {
+      heading: "Pinpoint",
+      comment: "Y position inches",
+      tooltip: "",
+      labels: [],
+      types: [],
+      returnType: "double",
+    },
+    getHeadingDeg: {
+      heading: "Pinpoint",
+      comment: "Heading degrees",
+      tooltip: "",
+      labels: [],
+      types: [],
+      returnType: "double",
+    },
+    driveForwardOdo: {
+      heading: "Pinpoint",
+      comment: "Drive forward/back inches using Pinpoint",
+      tooltip: "",
+      labels: ["Inches", "Max power 0..1"],
+      types: ["double", "double"],
+      returnType: "void",
+    },
+    turnToHeadingOdo: {
+      heading: "Pinpoint",
+      comment: "Turn to heading degrees using Pinpoint",
+      tooltip: "",
+      labels: ["Heading deg", "Max power 0..1"],
+      types: ["double", "double"],
+      returnType: "void",
+    },
   };
 
   function myBlockLookupString(className, method, types, returnType) {
@@ -288,8 +361,21 @@ const Java2BlocksConvert = (() => {
         return "isStopRequested()";
       case "gamepad":
         return `${e.pad}.${e.field}`;
-      case "call":
+      case "call": {
+        // Preview like FTC Blocks property getters (not Java method names).
+        // .blk already emits dcMotor_getProperty_Number / servo_getProperty_Number.
+        const propMap = {
+          getCurrentPosition: "CurrentPosition",
+          getPower: "Power",
+          getPosition: "Position",
+          seconds: "Seconds",
+          milliseconds: "Milliseconds",
+        };
+        if ((!e.args || !e.args.length) && propMap[e.method]) {
+          return `${e.object}.${propMap[e.method]}`;
+        }
         return `${e.object}.${e.method}(${(e.args || []).map(exprToText).join(", ")})`;
+      }
       case "myBlockExpr":
         return `${e.className}.${e.method}(${(e.args || []).map(exprToText).join(", ")})`;
       case "clip":
@@ -359,12 +445,27 @@ const Java2BlocksConvert = (() => {
           `${n.className}.${n.method}`
         )} ${args}</div>`;
       }
-      case "telemetryAdd":
-        return `<div class="blk call"${pad}>telemetry.addData ${chip(`"${n.key}"`)} ${chip(
-          exprToText(n.value)
-        )}</div>`;
+      case "telemetryAdd": {
+        // Mirror FTC Blocks: key is always text; value socket is text OR number.
+        let val = n.value;
+        if (val && val.type === "binary" && val.op === "+" && (exprIsText(val.left) || exprIsText(val.right))) {
+          // Preview: show joined text as one string chip (same as .blk text path)
+          val = { type: "string", value: exprToText(val).replace(/^"|"$/g, "") };
+        }
+        const isText =
+          exprIsText(val) || (val && (val.type === "textJoin" || val.type === "string"));
+        const valueKind = isText ? "text" : "number";
+        const valueLabel = isText ? "Text" : "Number";
+        return `<div class="blk call telem telem-${valueKind}"${pad}>
+          <span class="telem-title">call Telemetry . addData</span>
+          <span class="telem-socket"><span class="telem-label">Key</span> <span class="telem-type">Text</span> ${chip(`"${n.key}"`)}</span>
+          <span class="telem-socket"><span class="telem-label">Value</span> <span class="telem-type">${valueLabel}</span> ${chip(
+            exprToText(val || n.value)
+          )}</span>
+        </div>`;
+      }
       case "telemetryUpdate":
-        return `<div class="blk call"${pad}>telemetry.update</div>`;
+        return `<div class="blk call"${pad}>call Telemetry . update</div>`;
       case "while":
         return `<div class="blk loop"${pad}>repeat while ${chip(exprToText(n.cond))}
           <div class="nest">${renderNodes(n.body, 0)}</div>

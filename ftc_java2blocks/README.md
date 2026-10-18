@@ -68,6 +68,10 @@ Static hosting: **GitHub Pages** or **Netlify**.
 
 **Breaks round-trip:** vision, threads, Road Runner, `switch`, lambdas, custom classes (except myBlocks libraries), arrays of motors, **`String + number` concatenation** (use separate `telemetry.addData` lines for numbers).
 
+**Telemetry preview:** Key is always **Text**. The value socket shows **Number** (`getCurrentPosition()`, literals) or **Text** (`"Auto done"`) — same split as FTC Blocks `telemetry_addNumericData_Number` vs `telemetry_addTextData` in the `.blk`.
+
+**Java vs Blocks names:** Java uses `left_back.getCurrentPosition()`; FTC Blocks shows a **property** `left_back.CurrentPosition` (dropdown = hardware device / variable, not a function list). The converter `.blk` already emits `dcMotor_getProperty_Number`; the preview now displays `.CurrentPosition` / `.Power` / `.Position` to match the RC.
+
 ### myBlocks (`*MyBlocks` / `BlocksOpModeCompanion`)
 
 | Input | Converter behavior |

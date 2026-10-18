@@ -4,6 +4,19 @@ Practice set for middle school Botany. Open `index.html` from a local web server
 
 At the start, choose difficulty, topic or all topics, how many questions, and whether correct answers show after each question or only at the end. Questions are drawn at random. Skip leaves a question blank so it can be answered later. Reveal shows the answer and that question scores 0. The results page shows points, topic and difficulty performance, and every answer.
 
+## Where more questions come from
+
+Write original questions from sources you may study and paraphrase. Do not paste official Science Olympiad tests, invitational exams, or the starter pack's exam wording into the bank. Those are copyrighted.
+
+Use these as the study base:
+
+- The 2027 Division B Botany rules on [soinc.org](https://www.soinc.org/botany-b). The rules list the topics. They are not a question bank.
+- [OpenStax Biology 2e](https://openstax.org/books/biology-2e/pages/26-introduction), plant unit, chapters 26–32. It is Creative Commons licensed. Paraphrase it, and keep the credit if you copy a figure.
+- The starter-pack diagrams already cropped into `images/pack/`. New image questions should use those crops, not a color key that names the answer.
+- A field guide, a dichotomous key, and live specimens for station-style identification.
+
+The file `tools/expansion.json` is a large set of original practice questions built from that topic list. Regenerate it with `python3 tools/build_expansion.py`, then merge it with `python3 tools/add_questions.py tools/expansion.json`.
+
 ## Add a question
 
 1. Ask an LLM to turn your question into one JSON object using the prompt below.
