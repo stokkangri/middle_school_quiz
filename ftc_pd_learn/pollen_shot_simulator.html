@@ -465,6 +465,8 @@ function drawSide(s) {
   ctx.fillStyle = "#1f6b4a";
   const roofMid = mapPoint(ctx, fieldX((BUCKET.roofOut.x + BUCKET.roofIn.x) / 2), (BUCKET.roofOut.z + BUCKET.roofIn.z) / 2, b);
   ctx.fillText("roof", roofMid[0] - 12, roofMid[1] - 8);
+  const roofTop = mapPoint(ctx, fieldX(BUCKET.roofOut.x), BUCKET.roofOut.z, b);
+  ctx.fillText(BUCKET.roofOut.z.toFixed(1) + " in", roofTop[0] - 46, roofTop[1] - 4);
   const floorMid = mapPoint(ctx, fieldX((BUCKET.floorOut.x + BUCKET.floorIn.x) / 2), (BUCKET.floorOut.z + BUCKET.floorIn.z) / 2, b);
   ctx.fillText("floor", floorMid[0] - 8, floorMid[1] + 14);
   const lowLip = mapPoint(ctx, fieldX(MOUTH_A.x), MOUTH_A.z, b);
