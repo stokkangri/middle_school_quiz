@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Pollen shot — hive simulator</title>
+<style>
+  :root { color-scheme: light; --ink: #1c1915; --muted: #5c564c; --line: #d9d3c7; --bg: #f6f3ec; --panel: #fff; --accent: #1f6b4a; --miss: #9a3412; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.45 "Iowan Old Style", Palatino, Georgia, serif; color: var(--ink); background: var(--bg); }
+  header { padding: 18px 22px 8px; }
+  h1 { font-size: 22px; font-weight: 600; margin: 0 0 4px; }
+  header p { margin: 0; color: var(--muted); max-width: 78ch; }
+  main { display: grid; grid-template-columns: 320px 1fr; gap: 16px; padding: 12px 22px 28px; align-items: start; }
+  form { background: var(--panel); border: 1px solid var(--line); padding: 14px; display: flex; flex-direction: column; gap: 10px; }
+  fieldset { border: 1px solid var(--line); margin: 0; padding: 8px 10px 10px; }
+  legend { padding: 0 4px; font-size: 13px; letter-spacing: 0.02em; }
+  label { display: grid; grid-template-columns: 1fr auto; gap: 8px; align-items: center; font-size: 13px; margin-top: 6px; }
+  input[type="range"] { width: 100%; grid-column: 1 / -1; }
+  output { font-variant-numeric: tabular-nums; font-family: ui-monospace, monospace; font-size: 12px; }
+  .views { display: grid; gap: 12px; }
+  .card { background: var(--panel); border: 1px solid var(--line); padding: 10px; }
+  .card h2 { margin: 0 0 6px; font-size: 15px; font-weight: 600; }
+  canvas { width: 100%; height: auto; display: block; background: #fbfaf7; }
+  #split { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  #chart { height: 240px; }
+  #view3d { height: 360px; cursor: grab; }
+  button { font: inherit; background: var(--accent); color: #fff; border: 0; padding: 8px 12px; margin-top: 8px; width: 100%; cursor: pointer; }
+  button:active { filter: brightness(0.92); }
+  #stats { font-family: ui-monospace, monospace; font-size: 12px; white-space: pre-wrap; margin-top: 8px; }
+  .bar { height: 8px; background: #eadfd0; margin-top: 6px; }
+  .bar > span { display: block; height: 100%; background: var(--accent); }
+  .result { font-family: ui-monospace, monospace; font-size: 13px; white-space: pre-wrap; }
+  .ok { color: var(--accent); }
+  .bad { color: var(--miss); }
+  equation { display: block; font-family: ui-monospace, monospace; font-size: 12px; background: #f3efe6; padding: 8px; margin-top: 8px; }
+  table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: 13px; }
+  th, td { text-align: right; padding: 3px 6px; border-bottom: 1px solid var(--line); }
+  th:first-child, td:first-child { text-align: left; }
+  @media (max-width: 900px) { main { grid-template-columns: 1fr; } #split { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Pollen shot into the upward hive cell</h1>
+  <p>The hive stays put. The mouth leans back into the hive. The pollen leaves along the grid plate measured on the robot in Fusion. That plate wraps the 96 mm wheel and the ball leaves where the gap opens back to the pollen diameter, about 59° above horizontal. The plate itself keeps going and ends near 67°, but the ball is no longer touching it there. Drive forward is how far the robot rolls toward the hive before it shoots.</p>
+</header>
+<main>
+  <form id="controls">
+    <fieldset>
+      <legend>Robot, hive fixed</legend>
+      <label>Robot depth <output id="oDepth"></output></label>
+      <label>Drive up from the bottom wall <output id="oDrive"></output>
+        <input id="drive" type="range" min="0" max="30" step="1" value="0" /></label>
+      <label>Robot center from the left wall <output id="oSide"></output>
+        <input id="placeY" type="range" min="57" max="87" step="0.25" value="59.25" /></label>
+      <label>Exit from wall <output id="oDist"></output></label>
+      <label>Exit height <output id="oHeight"></output></label>
+      <label>Grid exit angle <output id="oAngle"></output>
+        <input id="angle" type="number" min="56" max="80" step="0.5" value="59" /></label>
+      <label>Angle tolerance <output id="oAngTol"></output>
+        <input id="angTol" type="range" min="0" max="3" step="0.5" value="1.5" /></label>
+    </fieldset>
+    <fieldset>
+      <legend>Flywheel and windmill</legend>
+      <label><span>Use shootingtest pulse model</span>
+        <input id="link" type="checkbox" checked /></label>
+      <label>Shooter ticks/s <output id="oTicks"></output>
+        <input id="ticks" type="range" min="800" max="2400" step="10" value="1600" /></label>
+      <label>Speed at 1600 ticks <output id="oCal"></output>
+        <input id="cal" type="range" min="80" max="450" step="5" value="250" /></label>
+      <label>Windmill power <output id="oPower"></output>
+        <input id="power" type="range" min="0.15" max="1" step="0.05" value="0.75" /></label>
+      <label>Pulse length <output id="oPulse"></output>
+        <input id="pulse" type="range" min="0.1" max="1.2" step="0.05" value="0.40" /></label>
+      <label>Exit speed used <output id="oUsed"></output></label>
+      <label>Exit speed, direct <output id="oSpeed"></output>
+        <input id="speed" type="range" min="80" max="450" step="5" value="250" /></label>
+      <label>Speed tolerance <output id="oTol"></output>
+        <input id="tol" type="range" min="0" max="80" step="1" value="15" /></label>
+    </fieldset>
+    <fieldset>
+      <legend>Grid-plate path</legend>
+      <label>Grid flex <output id="oFlex"></output>
+        <input id="flex" type="range" min="0" max="7" step="1" value="0" /></label>
+      <label>Path width <output id="oWidth"></output>
+        <input id="width" type="range" min="1" max="16" step="0.5" value="6" /></label>
+      <label><span>Include a light drag guess</span>
+        <input id="drag" type="checkbox" /></label>
+    </fieldset>
+    <fieldset>
+      <legend>Random throws</legend>
+      <label>Throws
+        <input id="throws" type="number" min="10" max="2000" step="10" value="100" /></label>
+      <button type="button" id="throwBtn">Throw</button>
+      <div id="stats">Drive, exit speed, and exit angle stay fixed. Each throw is random within the max variability: angle tolerance, speed tolerance, and path width.</div>
+    </fieldset>
+    <div class="result" id="readout"></div>
+    <equation id="eqn"></equation>
+  </form>
+  <div class="views">
+    <section class="card">
+      <h2>Side view — one inch across equals one inch up</h2>
+      <canvas id="side" width="900" height="420"></canvas>
+    </section>
+    <div id="split">
+      <section class="card">
+        <h2>Top view — tiles (2,1) to (4,3). The bottom edge is the wall.</h2>
+        <canvas id="top" width="640" height="660"></canvas>
+      </section>
+      <section class="card">
+        <h2>Height at the mouth versus exit speed</h2>
+        <canvas id="chart" width="640" height="320"></canvas>
+      </section>
+    </div>
+    <section class="card">
+      <h2>3D — drag to turn. Hive is fixed, robot follows the distance slider.</h2>
+      <canvas id="view3d" width="900" height="460"></canvas>
+    </section>
+    <section class="card">
+      <h2>Does this speed reach the mouth?</h2>
+      <table id="table"></table>
+    </section>
+  </div>
+</main>
+<script>
+const G = 386.09;
+const BALL_R = 1.4;
+const MOUTH_W = 20;
+const MOUTH_ALONG = 14;
+// House-shaped cell rib: full width from the low lip to the eaves, then a roof to the peak.
+const EAVE = 0.55;
+// Low lip toward the robot (x = 0). High lip set back into the hive (x > 0).
+// The upward cell's outer lip is the low one. The 14 in face at 30° runs 7 in inboard and up to the peak.
+const MOUTH_A = { x: 0, z: 53.5 };
+const MOUTH_B = { x: 7.0, z: 65.62 };
+// Bucket behind the opening, shot coordinates. Floor slopes down into the cell. Roof stays under the peak.
+const BUCKET = {
+  floorOut: MOUTH_A,
+  roofOut: MOUTH_B,
+  floorIn: { x: 10.2, z: 47.5 },
+  roofIn: { x: 17.2, z: 59.6 }
+};
+// Field CAD, origin at center. The up cell (red south, or blue north) has its mouth face
+// 19.3 in from center toward the wall you shoot from, and the pivot 12.75 in off the centerline
+// toward that hive's alliance wall. On the 12 ft field the low lip is 52.7 in from the wall, not the 48 in seam.
+const LOW_LIP_FROM_WALL = 52.7;
+const PIVOT_OFF_CENTER_IN = 12.75;
+const TILE_IN = 24;
+const FIELD_IN = 144;
+const FIELD_CENTER_IN = FIELD_IN / 2;
+const MOUTH_FROM_SIDE_IN = FIELD_CENTER_IN - PIVOT_OFF_CENTER_IN;
+const ROBOT_WIDTH_IN = 17.8;
+
+const $ = (id) => document.getElementById(id);
+const inputs = ["drive","placeY","angle","angTol","flex","ticks","cal","power","pulse","speed","tol","width","link","drag"];
+const POLLEN_IN = 2.8;
+const WHEEL_R_MM = 48;
+const AXLE_ABOVE_GROUND_MM = 175.2;
+const REAR_TO_AXLE_MM = 300;
+const ROBOT_DEPTH_IN = 452 / 25.4;
+// Inner face of the curved grid plate, outgoing side, measured around the wheel.
+// gap is plate radius minus wheel radius. tang is the slope above horizontal.
+const RAMP = [
+  { gap: 66.2, tang: 47.2, pol: -42.6 },
+  { gap: 66.8, tang: 52.4, pol: -33.2 },
+  { gap: 69.0, tang: 56.7, pol: -24.0 },
+  { gap: 72.9, tang: 60.2, pol: -15.1 },
+  { gap: 78.5, tang: 63.0, pol: -6.7 },
+  { gap: 85.7, tang: 65.1, pol: 0.8 },
+  { gap: 94.2, tang: 67.0, pol: 7.4 },
+  { gap: 104.5, tang: 67.9, pol: 13.7 }
+];
+const PLATE_END_DEG = 68;
+
+function state() {
+  const s = {
+    drive: +$("drive").value,
+    side: +$("placeY").value,
+    flex: +$("flex").value / 100,
+    angle: Math.min(80, Math.max(56, +$("angle").value)),
+    angTol: +$("angTol").value,
+    ticks: +$("ticks").value,
+    cal: +$("cal").value,
+    power: +$("power").value,
+    pulse: +$("pulse").value,
+    speed: +$("speed").value,
+    tol: +$("tol").value,
+    width: +$("width").value,
+    link: $("link").checked,
+    drag: $("drag").checked
+  };
+  s.depth = ROBOT_DEPTH_IN;
+  s.lat = s.side - MOUTH_FROM_SIDE_IN;
+  const pollenMm = POLLEN_IN * 25.4;
+  const minGap = RAMP[0].gap;
+  s.pinch = (pollenMm - minGap) / pollenMm;
+  let polDeg = RAMP[0].pol;
+  for (let i = 0; i < RAMP.length - 1; i++) {
+    const a = RAMP[i], b = RAMP[i + 1];
+    if (s.angle <= b.tang) {
+      const t = (s.angle - a.tang) / (b.tang - a.tang);
+      polDeg = a.pol + t * (b.pol - a.pol);
+      break;
+    }
+    polDeg = b.pol;
+  }
+  const pol = polDeg * Math.PI / 180;
+  const centerR = WHEEL_R_MM + pollenMm / 2;
+  s.height = (AXLE_ABOVE_GROUND_MM + centerR * Math.sin(pol)) / 25.4;
+  s.minFromWall = (REAR_TO_AXLE_MM + centerR * Math.cos(pol)) / 25.4;
+  const maxDrive = Math.max(0, LOW_LIP_FROM_WALL - s.depth - 2);
+  s.drive = Math.min(s.drive, maxDrive);
+  s.exitFromWall = s.minFromWall + s.drive;
+  s.dist = LOW_LIP_FROM_WALL - s.exitFromWall;
+  const vSet = s.cal * (s.ticks / 1600);
+  const feed = (s.power / 0.75) * (s.pulse / 0.40);
+  const slip = 0.08 * Math.min(Math.max(feed, 0), 2);
+  const tickSpread = (50 / 1600) * s.cal;
+  const extra = feed > 1 ? tickSpread * 0.5 * (feed - 1) : 0;
+  if (s.link) {
+    s.v = vSet * (1 - slip);
+    s.vTol = Math.max(5, tickSpread + extra);
+  } else {
+    s.v = s.speed;
+    s.vTol = s.tol;
+  }
+  s.vSet = vSet;
+  s.feed = feed;
+  s.warn = "";
+  if (s.link && feed < 0.55) s.warn = "Pulse is short or weak. It may not push a ball in.";
+  if (s.link && feed > 1.35) s.warn = "Pulse is long or strong. A second ball may enter before the wheel recovers.";
+  return s;
+}
+
+function accel(vx, vz, dragOn) {
+  const speed = Math.hypot(vx, vz);
+  const k = dragOn ? 0.004 : 0;
+  return { ax: -k * speed * vx, az: -G - k * speed * vz };
+}
+
+function fly(v, angleDeg, x0, z0, dragOn) {
+  const th = angleDeg * Math.PI / 180;
+  let x = x0, z = z0;
+  let vx = v * Math.cos(th);
+  let vz = v * Math.sin(th);
+  const pts = [{ x, z, vz }];
+  const dt = 0.004;
+  for (let i = 0; i < 800; i++) {
+    const a1 = accel(vx, vz, dragOn);
+    const a2 = accel(vx + a1.ax * dt / 2, vz + a1.az * dt / 2, dragOn);
+    vx += a2.ax * dt;
+    vz += a2.az * dt;
+    x += vx * dt;
+    z += vz * dt;
+    pts.push({ x, z, vz });
+    if (z < 0 || x > 40) break;
+  }
+  return pts;
+}
+
+function mouthHalf(u) {
+  const eaveS = EAVE * MOUTH_ALONG;
+  const s = u * MOUTH_ALONG;
+  if (s < BALL_R) return 0;
+  const side = MOUTH_W / 2 - BALL_R;
+  const rise = MOUTH_ALONG - eaveS;
+  const run = MOUTH_W / 2;
+  const yRoof = (run * eaveS + rise * run - run * s - BALL_R * Math.hypot(run, rise)) / rise;
+  return Math.max(0, Math.min(side, yRoof));
+}
+
+function mouthAt(u, y) {
+  return {
+    x: MOUTH_A.x + (MOUTH_B.x - MOUTH_A.x) * u,
+    y,
+    z: MOUTH_A.z + (MOUTH_B.z - MOUTH_A.z) * u
+  };
+}
+
+function mouthOutline() {
+  const w = MOUTH_W / 2;
+  return [[0, -w], [0, w], [EAVE, w], [1, 0], [EAVE, -w]];
+}
+
+function hitMouth(pts) {
+  for (let i = 1; i < pts.length; i++) {
+    const p = pts[i - 1], q = pts[i];
+    const rx = q.x - p.x, rz = q.z - p.z;
+    const sx = MOUTH_B.x - MOUTH_A.x, sz = MOUTH_B.z - MOUTH_A.z;
+    const den = rx * sz - rz * sx;
+    if (Math.abs(den) < 1e-8) continue;
+    const t = ((MOUTH_A.x - p.x) * sz - (MOUTH_A.z - p.z) * sx) / den;
+    const u = ((MOUTH_A.x - p.x) * rz - (MOUTH_A.z - p.z) * rx) / den;
+    if (t >= 0 && t <= 1 && u >= -3 && u <= 3) {
+      return {
+        x: p.x + t * rx,
+        z: p.z + t * rz,
+        u,
+        scored: mouthHalf(u) > 0,
+        falling: q.vz < 0
+      };
+    }
+  }
+  return null;
+}
+
+function segCross(p, q, a, b) {
+  const rx = q.x - p.x, rz = q.z - p.z;
+  const sx = b.x - a.x, sz = b.z - a.z;
+  const den = rx * sz - rz * sx;
+  if (Math.abs(den) < 1e-8) return null;
+  const t = ((a.x - p.x) * sz - (a.z - p.z) * sx) / den;
+  const u = ((a.x - p.x) * rz - (a.z - p.z) * rx) / den;
+  if (t < -1e-6 || t > 1 + 1e-6 || u < -1e-6 || u > 1 + 1e-6) return null;
+  return { t, u, x: p.x + t * rx, z: p.z + t * rz };
+}
+
+function insideBucket(x, z) {
+  const poly = [BUCKET.floorOut, BUCKET.floorIn, BUCKET.roofIn, BUCKET.roofOut];
+  let sign = 0;
+  for (let i = 0; i < 4; i++) {
+    const a = poly[i], b = poly[(i + 1) % 4];
+    const c = (b.x - a.x) * (z - a.z) - (b.z - a.z) * (x - a.x);
+    if (Math.abs(c) < 1e-6) continue;
+    const s = c > 0 ? 1 : -1;
+    if (!sign) sign = s;
+    else if (s !== sign) return false;
+  }
+  return true;
+}
+
+function throughBucket(pts) {
+  const A = BUCKET.floorOut, B = BUCKET.roofOut, C = BUCKET.floorIn, D = BUCKET.roofIn;
+  for (let i = 1; i < pts.length; i++) {
+    const hit = segCross(pts[i - 1], pts[i], A, B);
+    if (!hit) continue;
+    if (insideBucket(pts[i - 1].x, pts[i - 1].z)) continue;
+    const seq = [{ x: hit.x, z: hit.z }, ...pts.slice(i)];
+    let fate = "inside";
+    for (let k = 1; k < seq.length; k++) {
+      const p = seq[k - 1], q = seq[k];
+      const events = [];
+      const add = (name, a, b) => {
+        const h = segCross(p, q, a, b);
+        if (h && h.t > 1e-3) events.push({ name, t: h.t });
+      };
+      add("roof", B, D);
+      add("floor", A, C);
+      add("back", C, D);
+      add("mouth", A, B);
+      events.sort((a, b) => a.t - b.t);
+      if (events.length) { fate = events[0].name; break; }
+    }
+    return {
+      u: hit.u,
+      z: hit.z,
+      falling: pts[i].vz < 0,
+      kept: fate === "floor" || fate === "back" || fate === "inside",
+      roof: fate === "roof"
+    };
+  }
+  return null;
+}
+
+function bucketCall(pts, lat, half) {
+  const r = throughBucket(pts);
+  if (!r) return "miss";
+  const room = mouthHalf(r.u);
+  if (!(room > 0 && Math.abs(lat) + half <= room)) return "outside";
+  if (r.roof || !r.kept) return "roof";
+  return "in";
+}
+
+function mapPoint(ctx, x, z, bounds) {
+  const { x0, x1, z0, z1, w, h, pad } = bounds;
+  const X = pad + (x - x0) / (x1 - x0) * (w - 2 * pad);
+  const Y = h - pad - (z - z0) / (z1 - z0) * (h - 2 * pad);
+  return [X, Y];
+}
+
+function strokePath(ctx, pts, bounds, color, width, dash) {
+  ctx.save();
+  ctx.strokeStyle = color;
+  ctx.lineWidth = width;
+  ctx.setLineDash(dash || []);
+  ctx.beginPath();
+  pts.forEach((p, i) => {
+    const [X, Y] = mapPoint(ctx, p.x, p.z, bounds);
+    if (i === 0) ctx.moveTo(X, Y); else ctx.lineTo(X, Y);
+  });
+  ctx.stroke();
+  ctx.restore();
+}
+
+function fieldX(x) {
+  return LOW_LIP_FROM_WALL + x;
+}
+
+function drawSide(s) {
+  const c = $("side");
+  const x0 = 0;
+  const x1 = LOW_LIP_FROM_WALL + 24;
+  const z0 = 0, z1 = 82;
+  const pad = 42;
+  // Same pixels per inch on both axes, so the tilted cell stays a rectangle.
+  const px = (c.width - 2 * pad) / (x1 - x0);
+  const hNeed = Math.round(2 * pad + (z1 - z0) * px);
+  if (c.height !== hNeed) c.height = hNeed;
+  const ctx = c.getContext("2d");
+  const w = c.width, h = c.height;
+  ctx.clearRect(0, 0, w, h);
+  const b = { x0, x1, z0, z1, w, h, pad };
+  ctx.strokeStyle = "#cfc8ba";
+  ctx.lineWidth = 1;
+  ctx.font = "11px ui-monospace, monospace";
+  for (let z = 0; z <= 80; z += 10) {
+    const [X0, Y] = mapPoint(ctx, x0, z, b);
+    const [X1] = mapPoint(ctx, x1, z, b);
+    ctx.beginPath(); ctx.moveTo(X0, Y); ctx.lineTo(X1, Y); ctx.stroke();
+    ctx.fillStyle = "#8a8378";
+    ctx.fillText(String(z), 6, Y + 3);
+  }
+  const groundY = mapPoint(ctx, 0, 0, b)[1];
+  ctx.strokeStyle = "#1c1915";
+  ctx.beginPath();
+  ctx.moveTo(mapPoint(ctx, x0, 0, b)[0], groundY);
+  ctx.lineTo(mapPoint(ctx, x1, 0, b)[0], groundY);
+  ctx.stroke();
+  ctx.fillStyle = "#1c1915";
+  for (let x = Math.ceil(x0 / 12) * 12; x <= x1; x += 12) {
+    const [X] = mapPoint(ctx, x, 0, b);
+    ctx.beginPath(); ctx.moveTo(X, groundY); ctx.lineTo(X, groundY + 5); ctx.stroke();
+    ctx.fillText(String(x), X - 8, groundY + 16);
+  }
+  ctx.fillText("inches from the bottom wall", mapPoint(ctx, (x0 + x1) / 2, 0, b)[0] - 80, h - 6);
+  if (x0 <= 0 && x1 >= 0) {
+    const [wallX] = mapPoint(ctx, 0, 0, b);
+    ctx.strokeStyle = "#1c1915";
+    ctx.beginPath(); ctx.moveTo(wallX, mapPoint(ctx, 0, 78, b)[1]); ctx.lineTo(wallX, groundY); ctx.stroke();
+    ctx.fillText("wall", wallX + 4, mapPoint(ctx, 0, 76, b)[1]);
+  }
+  const toField = (pts) => pts.map((p) => ({ x: fieldX(p.x), z: p.z, vz: p.vz }));
+  const origin = toField(fly(s.v, s.angle, -s.dist, s.height, s.drag));
+  const slow = toField(fly(s.v - s.vTol, s.angle, -s.dist, s.height, s.drag));
+  const fast = toField(fly(s.v + s.vTol, s.angle, -s.dist, s.height, s.drag));
+  const lowA = toField(fly(s.v, s.angle - s.angTol, -s.dist, s.height, s.drag));
+  const highA = toField(fly(s.v, s.angle + s.angTol, -s.dist, s.height, s.drag));
+  strokePath(ctx, lowA, b, "#c4a574", 1, [2, 3]);
+  strokePath(ctx, highA, b, "#c4a574", 1, [2, 3]);
+  strokePath(ctx, slow, b, "#7aa2c4", 1.5, [4, 3]);
+  strokePath(ctx, fast, b, "#7aa2c4", 1.5, [4, 3]);
+  strokePath(ctx, origin, b, "#1d4e89", 2.2);
+  const bucket = [BUCKET.floorOut, BUCKET.floorIn, BUCKET.roofIn, BUCKET.roofOut];
+  ctx.beginPath();
+  bucket.forEach((p, i) => {
+    const [X, Y] = mapPoint(ctx, fieldX(p.x), p.z, b);
+    if (i === 0) ctx.moveTo(X, Y); else ctx.lineTo(X, Y);
+  });
+  ctx.closePath();
+  ctx.fillStyle = "rgba(31,107,74,0.28)";
+  ctx.fill();
+  ctx.strokeStyle = "#1f6b4a";
+  ctx.lineWidth = 2.5;
+  ctx.stroke();
+  ctx.fillStyle = "#1f6b4a";
+  const roofMid = mapPoint(ctx, fieldX((BUCKET.roofOut.x + BUCKET.roofIn.x) / 2), (BUCKET.roofOut.z + BUCKET.roofIn.z) / 2, b);
+  ctx.fillText("roof", roofMid[0] - 12, roofMid[1] - 8);
+  const floorMid = mapPoint(ctx, fieldX((BUCKET.floorOut.x + BUCKET.floorIn.x) / 2), (BUCKET.floorOut.z + BUCKET.floorIn.z) / 2, b);
+  ctx.fillText("floor", floorMid[0] - 8, floorMid[1] + 14);
+  const lowLip = mapPoint(ctx, fieldX(MOUTH_A.x), MOUTH_A.z, b);
+  ctx.fillStyle = "#5c564c";
+  ctx.fillText("low lip " + LOW_LIP_FROM_WALL + " in", lowLip[0] - 36, lowLip[1] + 16);
+  const apex = origin.reduce((a, p) => p.z > a.z ? p : a, origin[0]);
+  const [ax, ay] = mapPoint(ctx, apex.x, apex.z, b);
+  ctx.fillStyle = "#1d4e89";
+  ctx.beginPath(); ctx.arc(ax, ay, 3.5, 0, Math.PI * 2); ctx.fill();
+  ctx.fillText("peak", ax + 6, ay - 6);
+  const back = mapPoint(ctx, s.drive, 0, b);
+  const front = mapPoint(ctx, s.drive + s.depth, 0, b);
+  const exit = mapPoint(ctx, s.exitFromWall, s.height, b);
+  ctx.strokeStyle = "#1c1915";
+  ctx.strokeRect(back[0], back[1] - 14, Math.max(8, front[0] - back[0]), 14);
+  ctx.fillStyle = "#1c1915";
+  ctx.fillRect(exit[0] - 4, exit[1] - 4, 8, 8);
+  ctx.fillText("exit " + s.exitFromWall.toFixed(0) + " in", exit[0] + 6, exit[1] - 6);
+}
+
+function drawTop(s) {
+  const c = $("top");
+  const ctx = c.getContext("2d");
+  const w = c.width, h = c.height;
+  ctx.clearRect(0, 0, w, h);
+  const x0 = TILE_IN, x1 = TILE_IN * 4;
+  const y0 = 0, y1 = TILE_IN * 3;
+  const padL = 18, padR = 14, padT = 22, padB = 28;
+  const X = (x) => padL + (x - x0) / (x1 - x0) * (w - padL - padR);
+  const Y = (y) => h - padB - (y - y0) / (y1 - y0) * (h - padT - padB);
+  for (let col = 1; col <= 3; col++) {
+    for (let row = 0; row <= 2; row++) {
+      const x = col * TILE_IN, y = row * TILE_IN;
+      ctx.fillStyle = (col + row) % 2 === 0 ? "#ddd6c8" : "#cfc6b6";
+      ctx.fillRect(X(x), Y(y + TILE_IN), X(x + TILE_IN) - X(x), Y(y) - Y(y + TILE_IN));
+    }
+  }
+  ctx.fillStyle = "rgba(90,84,74,0.28)";
+  [48, 72].forEach((x) => {
+    ctx.fillRect(X(x - 0.6), Y(y1), X(x + 0.6) - X(x - 0.6), Y(y0) - Y(y1));
+  });
+  [24, 48].forEach((y) => {
+    ctx.fillRect(X(x0), Y(y + 0.6), X(x1) - X(x0), Y(y - 0.6) - Y(y + 0.6));
+  });
+  ctx.strokeStyle = "#1c1915";
+  ctx.lineWidth = 3;
+  ctx.beginPath(); ctx.moveTo(X(x0), Y(0)); ctx.lineTo(X(x1), Y(0)); ctx.stroke();
+  ctx.font = "13px ui-monospace, monospace";
+  ctx.fillStyle = "#5c564c";
+  for (let col = 2; col <= 4; col++) {
+    for (let row = 1; row <= 3; row++) {
+      ctx.fillText("(" + col + "," + row + ")", X((col - 1) * TILE_IN) + 8, Y(row * TILE_IN) + 18);
+    }
+  }
+  ctx.fillStyle = "#1c1915";
+  ctx.font = "12px ui-monospace, monospace";
+  ctx.fillText("bottom wall", X(x0) + 8, Y(0) + 16);
+  const outline = mouthOutline();
+  ctx.fillStyle = "rgba(31,107,74,0.55)";
+  ctx.beginPath();
+  outline.forEach(([u, lat], i) => {
+    const p = mouthAt(u, lat);
+    const sx = MOUTH_FROM_SIDE_IN + lat, sy = fieldX(p.x);
+    if (i === 0) ctx.moveTo(X(sx), Y(sy)); else ctx.lineTo(X(sx), Y(sy));
+  });
+  ctx.closePath();
+  ctx.fill();
+  ctx.strokeStyle = "#1f6b4a";
+  ctx.lineWidth = 2;
+  ctx.stroke();
+  const lip = LOW_LIP_FROM_WALL;
+  const hitHere = hitMouth(fly(s.v, s.angle, -s.dist, s.height, s.drag));
+  const room = hitHere ? mouthHalf(hitHere.u) : mouthHalf(EAVE);
+  const half = s.width / 2;
+  const xMid = s.side;
+  ctx.strokeStyle = "#9a3412";
+  ctx.lineWidth = 1.5;
+  ctx.setLineDash([4, 3]);
+  ctx.beginPath();
+  ctx.moveTo(X(xMid + half), Y(s.exitFromWall)); ctx.lineTo(X(xMid + half), Y(lip));
+  ctx.moveTo(X(xMid - half), Y(s.exitFromWall)); ctx.lineTo(X(xMid - half), Y(lip));
+  ctx.stroke();
+  ctx.setLineDash([]);
+  ctx.strokeStyle = "#1d4e89";
+  ctx.lineWidth = 2;
+  ctx.beginPath(); ctx.moveTo(X(xMid), Y(s.exitFromWall)); ctx.lineTo(X(xMid), Y(lip)); ctx.stroke();
+  const xRobot0 = xMid - ROBOT_WIDTH_IN / 2;
+  const xRobot1 = xMid + ROBOT_WIDTH_IN / 2;
+  ctx.fillStyle = "rgba(28,25,21,0.9)";
+  ctx.fillRect(X(xRobot0), Y(s.drive + s.depth), X(xRobot1) - X(xRobot0), Y(s.drive) - Y(s.drive + s.depth));
+  ctx.fillStyle = "#1d4e89";
+  ctx.fillRect(X(xMid) - 3, Y(s.exitFromWall) - 3, 6, 6);
+  ctx.fillStyle = "#1c1915";
+  ctx.font = "11px ui-monospace, monospace";
+  ctx.fillText("robot", X(xRobot1) + 4, Y(s.drive + s.depth / 2));
+  ctx.fillText("X " + xRobot0.toFixed(0) + "–" + xRobot1.toFixed(0), X(xRobot1) + 4, Y(s.drive + 4));
+  ctx.fillText("Y " + s.drive.toFixed(0) + "–" + (s.drive + s.depth).toFixed(0), X(xRobot1) + 4, Y(s.drive + s.depth) - 2);
+  const kind = bucketCall(fly(s.v, s.angle, -s.dist, s.height, s.drag), s.lat, half);
+  ctx.fillStyle = kind === "in" ? "#1f6b4a" : "#9a3412";
+  const fitText = kind === "in" ? "path stays in the bucket"
+    : kind === "roof" ? "path hits the roof"
+    : kind === "outside" ? "path is wider than the mouth"
+    : "ball misses the bucket";
+  ctx.fillText(fitText, padL, 14);
+}
+
+function drawChart(s) {
+  const c = $("chart");
+  const ctx = c.getContext("2d");
+  const w = c.width, h = c.height;
+  ctx.clearRect(0, 0, w, h);
+  const speeds = [];
+  for (let v = 100; v <= 420; v += 8) speeds.push(v);
+  const rows = speeds.map((v) => ({ v, hit: hitMouth(fly(v, s.angle, -s.dist, s.height, s.drag)) }));
+  const padL = 44, padR = 16, padT = 28, padB = 40;
+  const v0 = 100, v1 = 420, z0 = 40, z1 = 80;
+  const X = (v) => padL + (v - v0) / (v1 - v0) * (w - padL - padR);
+  const Y = (z) => h - padB - (z - z0) / (z1 - z0) * (h - padT - padB);
+  ctx.font = "11px ui-monospace, monospace";
+  ctx.lineWidth = 1;
+  ctx.strokeStyle = "#e4ded2";
+  ctx.fillStyle = "#1c1915";
+  for (let z = z0; z <= z1; z += 10) {
+    ctx.beginPath(); ctx.moveTo(padL, Y(z)); ctx.lineTo(w - padR, Y(z)); ctx.stroke();
+    ctx.fillText(String(z), 6, Y(z) + 4);
+  }
+  for (let v = 100; v <= 400; v += 100) {
+    ctx.beginPath(); ctx.moveTo(X(v), padT); ctx.lineTo(X(v), h - padB); ctx.stroke();
+    ctx.fillText(String(v), X(v) - 12, h - 22);
+  }
+  ctx.strokeStyle = "#1c1915";
+  ctx.beginPath();
+  ctx.moveTo(padL, padT); ctx.lineTo(padL, h - padB); ctx.lineTo(w - padR, h - padB);
+  ctx.stroke();
+  ctx.fillStyle = "rgba(31,107,74,0.15)";
+  ctx.fillRect(padL, Y(65.6), w - padL - padR, Y(53.5) - Y(65.6));
+  ctx.strokeStyle = "#1f6b4a";
+  ctx.beginPath(); ctx.moveTo(padL, Y(53.5)); ctx.lineTo(w - padR, Y(53.5)); ctx.moveTo(padL, Y(65.6)); ctx.lineTo(w - padR, Y(65.6)); ctx.stroke();
+  ctx.beginPath();
+  ctx.strokeStyle = "#1d4e89";
+  ctx.lineWidth = 2;
+  let started = false;
+  rows.forEach((r) => {
+    if (!r.hit) return;
+    const x = X(r.v), y = Y(r.hit.z);
+    if (!started) { ctx.moveTo(x, y); started = true; } else ctx.lineTo(x, y);
+  });
+  ctx.stroke();
+  const mark = (v, color) => {
+    const hit = hitMouth(fly(v, s.angle, -s.dist, s.height, s.drag));
+    if (!hit) return;
+    ctx.fillStyle = color;
+    ctx.beginPath(); ctx.arc(X(v), Y(hit.z), 4, 0, Math.PI * 2); ctx.fill();
+  };
+  mark(s.v, "#1c1915");
+  mark(s.v - s.vTol, "#7aa2c4");
+  mark(s.v + s.vTol, "#7aa2c4");
+  ctx.fillStyle = "#1c1915";
+  ctx.font = "12px ui-monospace, monospace";
+  ctx.fillText("exit speed (in/s)", padL, h - 6);
+  ctx.fillText("height at mouth (in)", padL, 16);
+  ctx.fillStyle = "#1f6b4a";
+  ctx.fillText("green lines are the opening, 53.5 and 65.6 in", w - 330, 16);
+}
+
+let yaw = -0.7, pitch = 0.45;
+function project(x, y, z, w, h) {
+  const cx = -3.5, cy = 0, cz = 59;
+  let X = x - cx, Y = y - cy, Z = z - cz;
+  const cyaw = Math.cos(yaw), sy = Math.sin(yaw);
+  const cp = Math.cos(pitch), sp = Math.sin(pitch);
+  const x1 = cyaw * X - sy * Y;
+  const y1 = sy * X + cyaw * Y;
+  const y2 = cp * y1 - sp * Z;
+  const z2 = sp * y1 + cp * Z;
+  const depth = 140 + x1;
+  const f = 520 / depth;
+  return [w / 2 + y2 * f, h / 2 - z2 * f];
+}
+
+function poly(ctx, pts, color, width) {
+  ctx.strokeStyle = color;
+  ctx.lineWidth = width;
+  ctx.beginPath();
+  pts.forEach((p, i) => { if (i === 0) ctx.moveTo(p[0], p[1]); else ctx.lineTo(p[0], p[1]); });
+  ctx.stroke();
+}
+
+function draw3d(s) {
+  const c = $("view3d");
+  const ctx = c.getContext("2d");
+  const w = c.width, h = c.height;
+  ctx.clearRect(0, 0, w, h);
+  const P = (x, y, z) => project(x, y, z, w, h);
+  const floor = [];
+  ctx.strokeStyle = "#e4ded2";
+  for (let x = -s.dist - 10; x <= 20; x += 12) {
+    poly(ctx, [P(x, -18, 0), P(x, 18, 0)], "#e4ded2", 1);
+  }
+  for (let y = -18; y <= 18; y += 6) {
+    poly(ctx, [P(-s.dist - 10, y, 0), P(20, y, 0)], "#e4ded2", 1);
+  }
+  const house = mouthOutline().map(([u, y]) => {
+    const p = mouthAt(u, y);
+    return P(p.x, p.y, p.z);
+  });
+  poly(ctx, [...house, house[0]], "#1f6b4a", 2.4);
+  const half = s.width / 2;
+  [s.lat, s.lat + half, s.lat - half].forEach((y, i) => {
+    const pts = fly(i === 0 ? s.v : s.v, s.angle, -s.dist, s.height, s.drag);
+    const vUse = i === 0 ? s.v : s.v;
+    const path = fly(vUse, s.angle, -s.dist, s.height, s.drag).map((p) => P(p.x, y, p.z));
+    poly(ctx, path, i === 0 ? "#1d4e89" : "#9a3412", i === 0 ? 2 : 1);
+  });
+  [s.v - s.vTol, s.v + s.vTol].forEach((v) => {
+    poly(ctx, fly(v, s.angle, -s.dist, s.height, s.drag).map((p) => P(p.x, s.lat, p.z)), "#7aa2c4", 1);
+  });
+  const nose = P(-s.dist, s.lat, s.height);
+  ctx.fillStyle = "#1c1915";
+  ctx.fillRect(nose[0] - 5, nose[1] - 4, 10, 8);
+  ctx.fillStyle = "#8a8378";
+  ctx.font = "12px ui-monospace, monospace";
+  ctx.fillText("drag to rotate", 12, 18);
+}
+
+function fillTable(s) {
+  const rows = [];
+  for (let v = 140; v <= 360; v += 20) {
+    const pts = fly(v, s.angle, -s.dist, s.height, s.drag);
+    const hit = hitMouth(pts);
+    const kind = bucketCall(pts, s.lat, s.width / 2);
+    rows.push({ v, z: hit ? hit.z : null, kind });
+  }
+  const word = { in: "in the bucket", roof: "hits the roof", outside: "outside", miss: "misses" };
+  $("table").innerHTML = "<tr><th>Exit speed</th><th>Height at mouth</th><th>Center of ball</th></tr>" +
+    rows.map((r) => `<tr><td>${r.v} in/s</td><td>${r.z == null ? "misses the plane" : r.z.toFixed(1) + " in"}</td><td class="${r.kind === "in" ? "ok" : "bad"}">${word[r.kind]}</td></tr>`).join("");
+}
+
+function readout(s) {
+  const flyAt = (v, ang) => fly(v, ang, -s.dist, s.height, s.drag);
+  const pass = throughBucket(flyAt(s.v, s.angle));
+  const kind = bucketCall(flyAt(s.v, s.angle), s.lat, s.width / 2);
+  const bandOk = ["v", "slow", "fast", "low", "high"].every((_, i) => {
+    const cases = [
+      [s.v, s.angle],
+      [Math.max(20, s.v - s.vTol), s.angle],
+      [s.v + s.vTol, s.angle],
+      [s.v, s.angle - s.angTol],
+      [s.v, s.angle + s.angTol]
+    ];
+    return bucketCall(flyAt(cases[i][0], cases[i][1]), s.lat, s.width / 2) === "in";
+  });
+  const lines = [
+    bandOk ? "IN   the band stays in the bucket, under the roof" : "OUT  some of this band misses the bucket or hits the roof",
+    `closest exit ${s.minFromWall.toFixed(1)} in from the wall, with the rear bumper touching it`,
+    `drive up ${s.drive.toFixed(0)} in, exit at ${s.exitFromWall.toFixed(1)} in from the bottom wall`,
+    `robot center ${s.side.toFixed(0)} in from the left wall, ${Math.abs(s.lat).toFixed(1)} in off the mouth center`,
+    `low lip ${LOW_LIP_FROM_WALL.toFixed(1)} in from the bottom wall, mouth center ${MOUTH_FROM_SIDE_IN.toFixed(1)} in from the left wall`,
+    `exit height ${s.height.toFixed(2)} in above the tiles, from the measured wheel and ramp`,
+    `grid exit ${s.angle.toFixed(1)}°  ±${s.angTol.toFixed(1)}°. Measured release is 59°. The plate ends near ${PLATE_END_DEG}°.`,
+    `grid flex ${(s.flex * 100).toFixed(0)}%. The plate squeezes at most ${(s.pinch * 100).toFixed(0)}% of the diameter.`,
+    `exit ${s.v.toFixed(0)} in/s  ±${s.vTol.toFixed(0)}   (${(s.v / 12).toFixed(1)} ft/s)`,
+    pass
+      ? `crosses the opening at ${pass.z.toFixed(1)} in, ${pass.falling ? "on the way down" : "still climbing"}, ${kind === "in" ? "and stays under the roof" : kind === "roof" ? "then hits the roof" : "but misses the opening width"}`
+      : "center misses the bucket",
+    s.link ? `windmill feed strength ${s.feed.toFixed(2)}  (1.0 matches 0.75 power for 0.40 s)` : "direct speed, windmill model off",
+    s.warn
+  ];
+  const el = $("readout");
+  el.className = "result " + (bandOk ? "ok" : "bad");
+  el.textContent = lines.filter(Boolean).join("\n");
+  $("eqn").textContent =
+    "z(x) = z0 + (x-x0) tan θ − g (x-x0)² / (2 v² cos²θ)\n" +
+    "g = 386 in/s².  θ is the grid exit angle. Measured release is 59°. The plate ends near 68°, and the control goes higher.\n" +
+    "Measured on the Fusion model: 96 mm wheel, axle 6.9 in above the tiles, plate ends near 67°.\n" +
+    "Flex moves the release back toward the pinch. The plate never squeezes more than about 7% of the diameter.\n" +
+    "v = (ticks/1600) × speedAt1600 × (1 − 0.08 × feed)\n" +
+    "feed = (|windmill power|/0.75) × (pulse seconds/0.40)\n" +
+    "Drag checkbox adds a small quadratic guess. It is not a measured pollen drag.";
+}
+
+function labels(s) {
+  $("drive").max = String(Math.max(0, LOW_LIP_FROM_WALL - s.depth - 2));
+  $("drive").value = String(s.drive);
+  $("oDepth").textContent = s.depth.toFixed(1) + " in";
+  $("oDrive").textContent = s.drive.toFixed(0) + " in";
+  $("oSide").textContent = s.side.toFixed(0) + " in";
+  $("oDist").textContent = s.exitFromWall.toFixed(1) + " in";
+  $("oFlex").textContent = (s.flex * 100).toFixed(0) + "%";
+  $("oHeight").textContent = s.height.toFixed(2) + " in";
+  $("oAngle").textContent = s.angle.toFixed(1) + "°";
+  $("oAngTol").textContent = "±" + s.angTol.toFixed(1) + "°";
+  $("oTicks").textContent = s.ticks.toFixed(0);
+  $("oCal").textContent = s.cal.toFixed(0) + " in/s";
+  $("oPower").textContent = s.power.toFixed(2);
+  $("oPulse").textContent = s.pulse.toFixed(2) + " s";
+  $("oUsed").textContent = s.v.toFixed(0) + " in/s  ±" + s.vTol.toFixed(0);
+  $("oSpeed").textContent = s.speed.toFixed(0) + " in/s";
+  $("oTol").textContent = "±" + s.tol.toFixed(0) + " in/s";
+  $("oWidth").textContent = s.width.toFixed(1) + " in";
+  $("speed").disabled = s.link;
+  $("tol").disabled = s.link;
+}
+
+function render() {
+  const s = state();
+  labels(s);
+  readout(s);
+  drawSide(s);
+  drawTop(s);
+  drawChart(s);
+  draw3d(s);
+  fillTable(s);
+}
+
+function randomThrows() {
+  const s = state();
+  const n = Math.min(2000, Math.max(10, Math.round(+$("throws").value) || 100));
+  $("throws").value = String(n);
+  let made = 0, roof = 0, wide = 0, plane = 0;
+  for (let i = 0; i < n; i++) {
+    const v = Math.max(20, s.v + (Math.random() * 2 - 1) * s.vTol);
+    const angle = s.angle + (Math.random() * 2 - 1) * s.angTol;
+    const y = s.lat + (Math.random() * 2 - 1) * (s.width / 2);
+    const kind = bucketCall(fly(v, angle, -s.dist, s.height, s.drag), y, 0);
+    if (kind === "in") made++;
+    else if (kind === "roof") roof++;
+    else if (kind === "miss") plane++;
+    else wide++;
+  }
+  const pct = (100 * made / n).toFixed(0);
+  $("stats").innerHTML =
+    `drive ${s.drive.toFixed(0)} in, side ${s.side.toFixed(0)} in, speed ${s.v.toFixed(0)} ±${s.vTol.toFixed(0)} in/s, angle ${s.angle.toFixed(1)} ±${s.angTol.toFixed(1)}°, path ±${(s.width / 2).toFixed(1)} in\n` +
+    `in the bucket: ${made} of ${n} (${pct}%)\n` +
+    `missed: ${n - made}    hits the roof ${roof}    outside the house ${wide}    never entered ${plane}\n` +
+    `<div class="bar"><span style="width:${pct}%"></span></div>`;
+}
+
+inputs.forEach((id) => $(id).addEventListener("input", render));
+$("throwBtn").addEventListener("click", randomThrows);
+
+const view = $("view3d");
+let dragging = false, lx = 0, ly = 0;
+view.addEventListener("pointerdown", (e) => { dragging = true; lx = e.clientX; ly = e.clientY; view.setPointerCapture(e.pointerId); });
+view.addEventListener("pointerup", () => { dragging = false; });
+view.addEventListener("pointermove", (e) => {
+  if (!dragging) return;
+  yaw += (e.clientX - lx) * 0.01;
+  pitch = Math.max(-0.2, Math.min(1.2, pitch + (e.clientY - ly) * 0.01));
+  lx = e.clientX; ly = e.clientY;
+  draw3d(state());
+});
+
+render();
+</script>
+</body>
+</html>
