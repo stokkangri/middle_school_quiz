@@ -42,7 +42,7 @@
 <body>
 <header>
   <h1>Pollen shot into the upward hive cell</h1>
-  <p>The hive stays put. The mouth leans back into the hive. The pollen leaves along the grid plate measured on the robot in Fusion. That plate wraps the 96 mm wheel and the ball leaves where the gap opens back to the pollen diameter, about 59° above horizontal. The plate itself keeps going and ends near 67°, but the ball is no longer touching it there. Drive forward is how far the robot rolls toward the hive before it shoots.</p>
+  <p>The hive stays put. The mouth leans back into the hive. The pollen leaves along the grid plate measured on the robot in Fusion. That plate wraps the 96 mm wheel and the ball leaves where the gap opens back to the pollen diameter, about 59° above horizontal. The plate itself keeps going and ends near 67°, but the ball is no longer touching it there. Drive forward is how far the robot rolls toward the hive before it shoots. Heading is the robot pose: 0° faces +X, toward the right on this page, and counterclockwise is positive. 90° faces the hive.</p>
 </header>
 <main>
   <form id="controls">
@@ -52,8 +52,10 @@
       <label>Drive up from the bottom wall <output id="oDrive"></output>
         <input id="drive" type="range" min="0" max="30" step="1" value="0" /></label>
       <label>Robot center from the left wall <output id="oSide"></output>
-        <input id="placeY" type="range" min="57" max="87" step="0.25" value="59.25" /></label>
-      <label>Exit from wall <output id="oDist"></output></label>
+        <input id="placeY" type="range" min="8.9" max="87" step="0.05" value="59.25" /></label>
+      <label>Heading <output id="oHead"></output>
+        <input id="heading" type="range" min="-180" max="180" step="1" value="90" /></label>
+      <label>Exit from the bottom wall <output id="oDist"></output></label>
       <label>Exit height <output id="oHeight"></output></label>
       <label>Grid exit angle <output id="oAngle"></output>
         <input id="angle" type="number" min="56" max="80" step="0.5" value="59" /></label>
@@ -92,7 +94,7 @@
       <label>Throws
         <input id="throws" type="number" min="10" max="2000" step="10" value="100" /></label>
       <button type="button" id="throwBtn">Throw</button>
-      <div id="stats">Drive, exit speed, and exit angle stay fixed. Each throw is random within the max variability: angle tolerance, speed tolerance, and path width.</div>
+      <div id="stats">Drive, heading, exit speed, and exit angle stay fixed. Each throw is random within the max variability: angle tolerance, speed tolerance, and path width.</div>
     </fieldset>
     <div class="result" id="readout"></div>
     <equation id="eqn"></equation>
@@ -104,7 +106,7 @@
     </section>
     <div id="split">
       <section class="card">
-        <h2>Top view — tiles (2,1) to (4,3). The bottom edge is the wall.</h2>
+        <h2>Top view — tiles (1,1) to (4,3). The left and bottom edges are the walls.</h2>
         <canvas id="top" width="640" height="660"></canvas>
       </section>
       <section class="card">
@@ -113,7 +115,7 @@
       </section>
     </div>
     <section class="card">
-      <h2>3D — drag to turn. Hive is fixed, robot follows the distance slider.</h2>
+      <h2>3D — drag to turn. Hive is fixed. Heading turns the robot and the shot.</h2>
       <canvas id="view3d" width="900" height="460"></canvas>
     </section>
     <section class="card">
@@ -152,7 +154,7 @@ const MOUTH_FROM_SIDE_IN = FIELD_CENTER_IN - PIVOT_OFF_CENTER_IN;
 const ROBOT_WIDTH_IN = 17.8;
 
 const $ = (id) => document.getElementById(id);
-const inputs = ["drive","placeY","angle","angTol","flex","ticks","cal","power","pulse","speed","tol","width","link","drag"];
+const inputs = ["drive","placeY","heading","angle","angTol","flex","ticks","cal","power","pulse","speed","tol","width","link","drag"];
 const POLLEN_IN = 2.8;
 const WHEEL_R_MM = 48;
 const AXLE_ABOVE_GROUND_MM = 175.2;
@@ -176,6 +178,7 @@ function state() {
   const s = {
     drive: +$("drive").value,
     side: +$("placeY").value,
+    heading: Math.min(180, Math.max(-180, +$("heading").value)),
     flex: +$("flex").value / 100,
     angle: Math.min(80, Math.max(56, +$("angle").value)),
     angTol: +$("angTol").value,
@@ -212,6 +215,18 @@ function state() {
   s.drive = Math.min(s.drive, maxDrive);
   s.exitFromWall = s.minFromWall + s.drive;
   s.dist = LOW_LIP_FROM_WALL - s.exitFromWall;
+  // Pose matches the robot: 0° faces +X, counterclockwise positive. 90° faces the hive (+Y).
+  const hr = s.heading * Math.PI / 180;
+  s.fx = Math.cos(hr);
+  s.fy = Math.sin(hr);
+  s.lx = -s.fy;
+  s.ly = s.fx;
+  s.centerX = s.side;
+  s.centerY = s.drive + s.depth / 2;
+  s.along = s.minFromWall - s.depth / 2;
+  s.exitX = s.centerX + s.fx * s.along;
+  s.exitY = s.centerY + s.fy * s.along;
+  s.offHive = s.heading - 90;
   const vSet = s.cal * (s.ticks / 1600);
   const feed = (s.power / 0.75) * (s.pulse / 0.40);
   const slip = 0.08 * Math.min(Math.max(feed, 0), 2);
@@ -232,30 +247,110 @@ function state() {
   return s;
 }
 
-function accel(vx, vz, dragOn) {
-  const speed = Math.hypot(vx, vz);
+function accel3(vx, vy, vz, dragOn) {
+  const speed = Math.hypot(vx, vy, vz);
   const k = dragOn ? 0.004 : 0;
-  return { ax: -k * speed * vx, az: -G - k * speed * vz };
+  return { ax: -k * speed * vx, ay: -k * speed * vy, az: -G - k * speed * vz };
 }
 
-function fly(v, angleDeg, x0, z0, dragOn) {
+// Field point. x is from the left wall, y from the bottom wall, z up.
+// Heading 0 sends the ball toward +X. Heading 90 sends it toward the hive.
+function flyField(v, angleDeg, headingDeg, x0, y0, z0, dragOn) {
   const th = angleDeg * Math.PI / 180;
-  let x = x0, z = z0;
-  let vx = v * Math.cos(th);
+  const hr = headingDeg * Math.PI / 180;
+  const vh = v * Math.cos(th);
+  let x = x0, y = y0, z = z0;
+  let vx = vh * Math.cos(hr);
+  let vy = vh * Math.sin(hr);
   let vz = v * Math.sin(th);
-  const pts = [{ x, z, vz }];
+  const pts = [{ x, y, z, vz }];
   const dt = 0.004;
-  for (let i = 0; i < 800; i++) {
-    const a1 = accel(vx, vz, dragOn);
-    const a2 = accel(vx + a1.ax * dt / 2, vz + a1.az * dt / 2, dragOn);
+  for (let i = 0; i < 1400; i++) {
+    const a1 = accel3(vx, vy, vz, dragOn);
+    const a2 = accel3(vx + a1.ax * dt / 2, vy + a1.ay * dt / 2, vz + a1.az * dt / 2, dragOn);
     vx += a2.ax * dt;
+    vy += a2.ay * dt;
     vz += a2.az * dt;
     x += vx * dt;
+    y += vy * dt;
     z += vz * dt;
-    pts.push({ x, z, vz });
-    if (z < 0 || x > 40) break;
+    pts.push({ x, y, z, vz });
+    if (z < 0 || y > LOW_LIP_FROM_WALL + 40 || Math.hypot(x - x0, y - y0) > 220) break;
   }
   return pts;
+}
+
+function releasePoint(s, cross) {
+  return {
+    x: s.exitX + s.lx * cross,
+    y: s.exitY + s.ly * cross,
+    z: s.height
+  };
+}
+
+function shot(s, v, angle, cross) {
+  const e = releasePoint(s, cross || 0);
+  return flyField(v, angle, s.heading, e.x, e.y, e.z, s.drag);
+}
+
+const MOUTH_SX = MOUTH_B.x - MOUTH_A.x;
+const MOUTH_SZ = MOUTH_B.z - MOUTH_A.z;
+
+function planeValue(p) {
+  return MOUTH_SZ * (p.y - LOW_LIP_FROM_WALL) - MOUTH_SX * (p.z - MOUTH_A.z);
+}
+
+function mouthCross(pts) {
+  for (let i = 1; i < pts.length; i++) {
+    const p = pts[i - 1], q = pts[i];
+    const fp = planeValue(p), fq = planeValue(q);
+    if (fp > 1e-6 || fq < -1e-6) continue;
+    const den = fq - fp;
+    if (Math.abs(den) < 1e-8) continue;
+    const t = -fp / den;
+    if (t < -1e-6 || t > 1 + 1e-6) continue;
+    const y = p.y + t * (q.y - p.y);
+    const z = p.z + t * (q.z - p.z);
+    return {
+      x: p.x + t * (q.x - p.x),
+      y, z,
+      u: (y - LOW_LIP_FROM_WALL) / MOUTH_SX,
+      lat: (p.x + t * (q.x - p.x)) - MOUTH_FROM_SIDE_IN,
+      vz: q.vz
+    };
+  }
+  return null;
+}
+
+function asHive(pts) {
+  return pts.map((p) => ({ x: p.y - LOW_LIP_FROM_WALL, z: p.z, vz: p.vz }));
+}
+
+function callOne(pts) {
+  const hit = mouthCross(pts);
+  const kind = bucketCall(asHive(pts), hit ? hit.lat : 999, 0);
+  return { hit, kind };
+}
+
+function callBand(s, v, angle) {
+  const samples = [-s.width / 2, 0, s.width / 2].map((cross) => callOne(shot(s, v, angle, cross)));
+  const kinds = samples.map((r) => r.kind);
+  let kind = "in";
+  if (kinds.some((k) => k === "roof")) kind = "roof";
+  else if (kinds.some((k) => k === "outside")) kind = "outside";
+  else if (kinds.some((k) => k === "miss")) kind = "miss";
+  return { kind, center: samples[1] };
+}
+
+function robotCorners(s) {
+  const hx = s.fx * s.depth / 2, hy = s.fy * s.depth / 2;
+  const wx = s.lx * ROBOT_WIDTH_IN / 2, wy = s.ly * ROBOT_WIDTH_IN / 2;
+  return [
+    [s.centerX + hx + wx, s.centerY + hy + wy],
+    [s.centerX + hx - wx, s.centerY + hy - wy],
+    [s.centerX - hx - wx, s.centerY - hy - wy],
+    [s.centerX - hx + wx, s.centerY - hy + wy]
+  ];
 }
 
 function mouthHalf(u) {
@@ -439,12 +534,12 @@ function drawSide(s) {
     ctx.beginPath(); ctx.moveTo(wallX, mapPoint(ctx, 0, 78, b)[1]); ctx.lineTo(wallX, groundY); ctx.stroke();
     ctx.fillText("wall", wallX + 4, mapPoint(ctx, 0, 76, b)[1]);
   }
-  const toField = (pts) => pts.map((p) => ({ x: fieldX(p.x), z: p.z, vz: p.vz }));
-  const origin = toField(fly(s.v, s.angle, -s.dist, s.height, s.drag));
-  const slow = toField(fly(s.v - s.vTol, s.angle, -s.dist, s.height, s.drag));
-  const fast = toField(fly(s.v + s.vTol, s.angle, -s.dist, s.height, s.drag));
-  const lowA = toField(fly(s.v, s.angle - s.angTol, -s.dist, s.height, s.drag));
-  const highA = toField(fly(s.v, s.angle + s.angTol, -s.dist, s.height, s.drag));
+  const sideOf = (pts) => pts.map((p) => ({ x: p.y, z: p.z, vz: p.vz }));
+  const origin = sideOf(shot(s, s.v, s.angle, 0));
+  const slow = sideOf(shot(s, s.v - s.vTol, s.angle, 0));
+  const fast = sideOf(shot(s, s.v + s.vTol, s.angle, 0));
+  const lowA = sideOf(shot(s, s.v, s.angle - s.angTol, 0));
+  const highA = sideOf(shot(s, s.v, s.angle + s.angTol, 0));
   strokePath(ctx, lowA, b, "#c4a574", 1, [2, 3]);
   strokePath(ctx, highA, b, "#c4a574", 1, [2, 3]);
   strokePath(ctx, slow, b, "#7aa2c4", 1.5, [4, 3]);
@@ -477,35 +572,38 @@ function drawSide(s) {
   ctx.fillStyle = "#1d4e89";
   ctx.beginPath(); ctx.arc(ax, ay, 3.5, 0, Math.PI * 2); ctx.fill();
   ctx.fillText("peak", ax + 6, ay - 6);
-  const back = mapPoint(ctx, s.drive, 0, b);
-  const front = mapPoint(ctx, s.drive + s.depth, 0, b);
-  const exit = mapPoint(ctx, s.exitFromWall, s.height, b);
+  const span = robotCorners(s).map((p) => p[1]);
+  const back = mapPoint(ctx, Math.min(...span), 0, b);
+  const front = mapPoint(ctx, Math.max(...span), 0, b);
+  const exit = mapPoint(ctx, s.exitY, s.height, b);
   ctx.strokeStyle = "#1c1915";
   ctx.strokeRect(back[0], back[1] - 14, Math.max(8, front[0] - back[0]), 14);
   ctx.fillStyle = "#1c1915";
   ctx.fillRect(exit[0] - 4, exit[1] - 4, 8, 8);
-  ctx.fillText("exit " + s.exitFromWall.toFixed(0) + " in", exit[0] + 6, exit[1] - 6);
+  ctx.fillText("exit " + s.exitY.toFixed(0) + " in", exit[0] + 6, exit[1] - 6);
 }
 
 function drawTop(s) {
   const c = $("top");
   const ctx = c.getContext("2d");
-  const w = c.width, h = c.height;
-  ctx.clearRect(0, 0, w, h);
-  const x0 = TILE_IN, x1 = TILE_IN * 4;
+  const x0 = 0, x1 = TILE_IN * 4;
   const y0 = 0, y1 = TILE_IN * 3;
-  const padL = 18, padR = 14, padT = 22, padB = 28;
-  const X = (x) => padL + (x - x0) / (x1 - x0) * (w - padL - padR);
-  const Y = (y) => h - padB - (y - y0) / (y1 - y0) * (h - padT - padB);
-  for (let col = 1; col <= 3; col++) {
-    for (let row = 0; row <= 2; row++) {
+  const padL = 36, padR = 14, padT = 22, padB = 28;
+  const plotH = 610;
+  const plotW = plotH * (x1 - x0) / (y1 - y0);
+  c.width = Math.round(plotW + padL + padR);
+  c.height = plotH + padT + padB;
+  const X = (x) => padL + (x - x0) / (x1 - x0) * (c.width - padL - padR);
+  const Y = (y) => c.height - padB - (y - y0) / (y1 - y0) * (c.height - padT - padB);
+  for (let col = 0; col < 4; col++) {
+    for (let row = 0; row < 3; row++) {
       const x = col * TILE_IN, y = row * TILE_IN;
       ctx.fillStyle = (col + row) % 2 === 0 ? "#ddd6c8" : "#cfc6b6";
       ctx.fillRect(X(x), Y(y + TILE_IN), X(x + TILE_IN) - X(x), Y(y) - Y(y + TILE_IN));
     }
   }
   ctx.fillStyle = "rgba(90,84,74,0.28)";
-  [48, 72].forEach((x) => {
+  [24, 48, 72].forEach((x) => {
     ctx.fillRect(X(x - 0.6), Y(y1), X(x + 0.6) - X(x - 0.6), Y(y0) - Y(y1));
   });
   [24, 48].forEach((y) => {
@@ -513,17 +611,25 @@ function drawTop(s) {
   });
   ctx.strokeStyle = "#1c1915";
   ctx.lineWidth = 3;
-  ctx.beginPath(); ctx.moveTo(X(x0), Y(0)); ctx.lineTo(X(x1), Y(0)); ctx.stroke();
+  ctx.beginPath();
+  ctx.moveTo(X(0), Y(y1)); ctx.lineTo(X(0), Y(0)); ctx.lineTo(X(x1), Y(0));
+  ctx.stroke();
   ctx.font = "13px ui-monospace, monospace";
   ctx.fillStyle = "#5c564c";
-  for (let col = 2; col <= 4; col++) {
+  for (let col = 1; col <= 4; col++) {
     for (let row = 1; row <= 3; row++) {
       ctx.fillText("(" + col + "," + row + ")", X((col - 1) * TILE_IN) + 8, Y(row * TILE_IN) + 18);
     }
   }
   ctx.fillStyle = "#1c1915";
   ctx.font = "12px ui-monospace, monospace";
-  ctx.fillText("bottom wall", X(x0) + 8, Y(0) + 16);
+  ctx.save();
+  ctx.translate(14, Y(y1 / 2));
+  ctx.rotate(-Math.PI / 2);
+  ctx.textAlign = "center";
+  ctx.fillText("left wall", 0, 0);
+  ctx.restore();
+  ctx.fillText("bottom wall", X(0) + 8, Y(0) + 16);
   const outline = mouthOutline();
   ctx.fillStyle = "rgba(31,107,74,0.55)";
   ctx.beginPath();
@@ -537,39 +643,55 @@ function drawTop(s) {
   ctx.strokeStyle = "#1f6b4a";
   ctx.lineWidth = 2;
   ctx.stroke();
-  const lip = LOW_LIP_FROM_WALL;
-  const hitHere = hitMouth(fly(s.v, s.angle, -s.dist, s.height, s.drag));
-  const room = hitHere ? mouthHalf(hitHere.u) : mouthHalf(EAVE);
-  const half = s.width / 2;
-  const xMid = s.side;
-  ctx.strokeStyle = "#9a3412";
-  ctx.lineWidth = 1.5;
-  ctx.setLineDash([4, 3]);
-  ctx.beginPath();
-  ctx.moveTo(X(xMid + half), Y(s.exitFromWall)); ctx.lineTo(X(xMid + half), Y(lip));
-  ctx.moveTo(X(xMid - half), Y(s.exitFromWall)); ctx.lineTo(X(xMid - half), Y(lip));
-  ctx.stroke();
-  ctx.setLineDash([]);
-  ctx.strokeStyle = "#1d4e89";
-  ctx.lineWidth = 2;
-  ctx.beginPath(); ctx.moveTo(X(xMid), Y(s.exitFromWall)); ctx.lineTo(X(xMid), Y(lip)); ctx.stroke();
-  const xRobot0 = xMid - ROBOT_WIDTH_IN / 2;
-  const xRobot1 = xMid + ROBOT_WIDTH_IN / 2;
+  const strokeGround = (pts, color, width, dash) => {
+    ctx.save();
+    ctx.strokeStyle = color;
+    ctx.lineWidth = width;
+    ctx.setLineDash(dash || []);
+    ctx.beginPath();
+    pts.forEach((p, i) => {
+      const px = X(p.x), py = Y(p.y);
+      if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+    });
+    ctx.stroke();
+    ctx.restore();
+  };
+  strokeGround(shot(s, s.v, s.angle, s.width / 2), "#9a3412", 1.5, [4, 3]);
+  strokeGround(shot(s, s.v, s.angle, -s.width / 2), "#9a3412", 1.5, [4, 3]);
+  strokeGround(shot(s, s.v, s.angle, 0), "#1d4e89", 2, []);
+  const corners = robotCorners(s);
   ctx.fillStyle = "rgba(28,25,21,0.9)";
-  ctx.fillRect(X(xRobot0), Y(s.drive + s.depth), X(xRobot1) - X(xRobot0), Y(s.drive) - Y(s.drive + s.depth));
+  ctx.beginPath();
+  corners.forEach((p, i) => {
+    const px = X(p[0]), py = Y(p[1]);
+    if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+  });
+  ctx.closePath();
+  ctx.fill();
+  ctx.strokeStyle = "#f4efe4";
+  ctx.lineWidth = 2;
+  ctx.beginPath();
+  ctx.moveTo(X(corners[0][0]), Y(corners[0][1]));
+  ctx.lineTo(X(corners[1][0]), Y(corners[1][1]));
+  ctx.stroke();
   ctx.fillStyle = "#1d4e89";
-  ctx.fillRect(X(xMid) - 3, Y(s.exitFromWall) - 3, 6, 6);
+  ctx.fillRect(X(s.exitX) - 3, Y(s.exitY) - 3, 6, 6);
+  const right = corners.reduce((a, p) => p[0] > a[0] ? p : a, corners[0]);
   ctx.fillStyle = "#1c1915";
   ctx.font = "11px ui-monospace, monospace";
-  ctx.fillText("robot", X(xRobot1) + 4, Y(s.drive + s.depth / 2));
-  ctx.fillText("X " + xRobot0.toFixed(0) + "–" + xRobot1.toFixed(0), X(xRobot1) + 4, Y(s.drive + 4));
-  ctx.fillText("Y " + s.drive.toFixed(0) + "–" + (s.drive + s.depth).toFixed(0), X(xRobot1) + 4, Y(s.drive + s.depth) - 2);
-  const kind = bucketCall(fly(s.v, s.angle, -s.dist, s.height, s.drag), s.lat, half);
-  ctx.fillStyle = kind === "in" ? "#1f6b4a" : "#9a3412";
+  ctx.fillText("heading " + s.heading.toFixed(0) + "°", X(right[0]) + 4, Y(right[1]) - 16);
+  ctx.fillText("X " + s.centerX.toFixed(0), X(right[0]) + 4, Y(right[1]));
+  ctx.fillText("Y " + s.centerY.toFixed(0), X(right[0]) + 4, Y(right[1]) + 14);
+  const kind = callBand(s, s.v, s.angle).kind;
   const fitText = kind === "in" ? "path stays in the bucket"
     : kind === "roof" ? "path hits the roof"
     : kind === "outside" ? "path is wider than the mouth"
     : "ball misses the bucket";
+  ctx.font = "11px ui-monospace, monospace";
+  const tw = ctx.measureText(fitText).width;
+  ctx.fillStyle = "#fbfaf7";
+  ctx.fillRect(padL - 2, 1, tw + 6, 16);
+  ctx.fillStyle = kind === "in" ? "#1f6b4a" : "#9a3412";
   ctx.fillText(fitText, padL, 14);
 }
 
@@ -580,7 +702,7 @@ function drawChart(s) {
   ctx.clearRect(0, 0, w, h);
   const speeds = [];
   for (let v = 100; v <= 420; v += 8) speeds.push(v);
-  const rows = speeds.map((v) => ({ v, hit: hitMouth(fly(v, s.angle, -s.dist, s.height, s.drag)) }));
+  const rows = speeds.map((v) => ({ v, hit: mouthCross(shot(s, v, s.angle, 0)) }));
   const padL = 44, padR = 16, padT = 28, padB = 40;
   const v0 = 100, v1 = 420, z0 = 40, z1 = 80;
   const X = (v) => padL + (v - v0) / (v1 - v0) * (w - padL - padR);
@@ -616,7 +738,7 @@ function drawChart(s) {
   });
   ctx.stroke();
   const mark = (v, color) => {
-    const hit = hitMouth(fly(v, s.angle, -s.dist, s.height, s.drag));
+    const hit = mouthCross(shot(s, v, s.angle, 0));
     if (!hit) return;
     ctx.fillStyle = color;
     ctx.beginPath(); ctx.arc(X(v), Y(hit.z), 4, 0, Math.PI * 2); ctx.fill();
@@ -674,17 +796,17 @@ function draw3d(s) {
     return P(p.x, p.y, p.z);
   });
   poly(ctx, [...house, house[0]], "#1f6b4a", 2.4);
-  const half = s.width / 2;
-  [s.lat, s.lat + half, s.lat - half].forEach((y, i) => {
-    const pts = fly(i === 0 ? s.v : s.v, s.angle, -s.dist, s.height, s.drag);
-    const vUse = i === 0 ? s.v : s.v;
-    const path = fly(vUse, s.angle, -s.dist, s.height, s.drag).map((p) => P(p.x, y, p.z));
-    poly(ctx, path, i === 0 ? "#1d4e89" : "#9a3412", i === 0 ? 2 : 1);
+  const projectShot = (p) => P(p.y - LOW_LIP_FROM_WALL, p.x - MOUTH_FROM_SIDE_IN, p.z);
+  [s.width / 2, -s.width / 2].forEach((cross) => {
+    poly(ctx, shot(s, s.v, s.angle, cross).map(projectShot), "#9a3412", 1);
   });
+  poly(ctx, shot(s, s.v, s.angle, 0).map(projectShot), "#1d4e89", 2);
   [s.v - s.vTol, s.v + s.vTol].forEach((v) => {
-    poly(ctx, fly(v, s.angle, -s.dist, s.height, s.drag).map((p) => P(p.x, s.lat, p.z)), "#7aa2c4", 1);
+    poly(ctx, shot(s, v, s.angle, 0).map(projectShot), "#7aa2c4", 1);
   });
-  const nose = P(-s.dist, s.lat, s.height);
+  const foot = robotCorners(s).map((p) => P(p[1] - LOW_LIP_FROM_WALL, p[0] - MOUTH_FROM_SIDE_IN, 0));
+  poly(ctx, [...foot, foot[0]], "#1c1915", 2);
+  const nose = projectShot({ x: s.exitX, y: s.exitY, z: s.height });
   ctx.fillStyle = "#1c1915";
   ctx.fillRect(nose[0] - 5, nose[1] - 4, 10, 8);
   ctx.fillStyle = "#8a8378";
@@ -695,42 +817,42 @@ function draw3d(s) {
 function fillTable(s) {
   const rows = [];
   for (let v = 140; v <= 360; v += 20) {
-    const pts = fly(v, s.angle, -s.dist, s.height, s.drag);
-    const hit = hitMouth(pts);
-    const kind = bucketCall(pts, s.lat, s.width / 2);
-    rows.push({ v, z: hit ? hit.z : null, kind });
+    const band = callBand(s, v, s.angle);
+    const hit = band.center.hit;
+    rows.push({ v, z: hit ? hit.z : null, kind: band.kind });
   }
   const word = { in: "in the bucket", roof: "hits the roof", outside: "outside", miss: "misses" };
-  $("table").innerHTML = "<tr><th>Exit speed</th><th>Height at mouth</th><th>Center of ball</th></tr>" +
+  $("table").innerHTML = "<tr><th>Exit speed</th><th>Height at mouth</th><th>Shot</th></tr>" +
     rows.map((r) => `<tr><td>${r.v} in/s</td><td>${r.z == null ? "misses the plane" : r.z.toFixed(1) + " in"}</td><td class="${r.kind === "in" ? "ok" : "bad"}">${word[r.kind]}</td></tr>`).join("");
 }
 
 function readout(s) {
-  const flyAt = (v, ang) => fly(v, ang, -s.dist, s.height, s.drag);
-  const pass = throughBucket(flyAt(s.v, s.angle));
-  const kind = bucketCall(flyAt(s.v, s.angle), s.lat, s.width / 2);
-  const bandOk = ["v", "slow", "fast", "low", "high"].every((_, i) => {
-    const cases = [
-      [s.v, s.angle],
-      [Math.max(20, s.v - s.vTol), s.angle],
-      [s.v + s.vTol, s.angle],
-      [s.v, s.angle - s.angTol],
-      [s.v, s.angle + s.angTol]
-    ];
-    return bucketCall(flyAt(cases[i][0], cases[i][1]), s.lat, s.width / 2) === "in";
-  });
+  const cases = [
+    [s.v, s.angle],
+    [Math.max(20, s.v - s.vTol), s.angle],
+    [s.v + s.vTol, s.angle],
+    [s.v, s.angle - s.angTol],
+    [s.v, s.angle + s.angTol]
+  ];
+  const bands = cases.map(([v, ang]) => callBand(s, v, ang));
+  const bandOk = bands.every((b) => b.kind === "in");
+  const center = bands[0].center;
+  const kind = bands[0].kind;
+  const aim = Math.abs(s.offHive) < 0.5
+    ? "aimed straight at the hive"
+    : `aimed ${Math.abs(s.offHive).toFixed(0)}° ${s.offHive > 0 ? "counterclockwise" : "clockwise"} from the hive`;
   const lines = [
     bandOk ? "IN   the band stays in the bucket, under the roof" : "OUT  some of this band misses the bucket or hits the roof",
-    `closest exit ${s.minFromWall.toFixed(1)} in from the wall, with the rear bumper touching it`,
-    `drive up ${s.drive.toFixed(0)} in, exit at ${s.exitFromWall.toFixed(1)} in from the bottom wall`,
-    `robot center ${s.side.toFixed(0)} in from the left wall, ${Math.abs(s.lat).toFixed(1)} in off the mouth center`,
+    `drive up ${s.drive.toFixed(0)} in, robot center (${s.centerX.toFixed(1)}, ${s.centerY.toFixed(1)}) in, ${Math.abs(s.lat).toFixed(1)} in off the mouth`,
+    `heading ${s.heading.toFixed(0)}°. 0° faces +X, 90° faces the hive, ${aim}`,
+    `exit (${s.exitX.toFixed(1)}, ${s.exitY.toFixed(1)}) in from the left wall and the bottom wall`,
     `low lip ${LOW_LIP_FROM_WALL.toFixed(1)} in from the bottom wall, mouth center ${MOUTH_FROM_SIDE_IN.toFixed(1)} in from the left wall`,
     `exit height ${s.height.toFixed(2)} in above the tiles, from the measured wheel and ramp`,
     `grid exit ${s.angle.toFixed(1)}°  ±${s.angTol.toFixed(1)}°. Measured release is 59°. The plate ends near ${PLATE_END_DEG}°.`,
     `grid flex ${(s.flex * 100).toFixed(0)}%. The plate squeezes at most ${(s.pinch * 100).toFixed(0)}% of the diameter.`,
     `exit ${s.v.toFixed(0)} in/s  ±${s.vTol.toFixed(0)}   (${(s.v / 12).toFixed(1)} ft/s)`,
-    pass
-      ? `crosses the opening at ${pass.z.toFixed(1)} in, ${pass.falling ? "on the way down" : "still climbing"}, ${kind === "in" ? "and stays under the roof" : kind === "roof" ? "then hits the roof" : "but misses the opening width"}`
+    center.hit
+      ? `crosses the opening at ${center.hit.z.toFixed(1)} in, ${center.hit.vz < 0 ? "on the way down" : "still climbing"}, ${kind === "in" ? "and the path stays under the roof" : kind === "roof" ? "then hits the roof" : kind === "outside" ? "but the path is wider than the mouth" : "but the path misses the opening"}`
       : "center misses the bucket",
     s.link ? `windmill feed strength ${s.feed.toFixed(2)}  (1.0 matches 0.75 power for 0.40 s)` : "direct speed, windmill model off",
     s.warn
@@ -741,6 +863,7 @@ function readout(s) {
   $("eqn").textContent =
     "z(x) = z0 + (x-x0) tan θ − g (x-x0)² / (2 v² cos²θ)\n" +
     "g = 386 in/s².  θ is the grid exit angle. Measured release is 59°. The plate ends near 68°, and the control goes higher.\n" +
+    "Heading turns that aim on the field. 0° faces +X. 90° faces the hive. Only the part of the speed aimed at the hive carries the ball to the mouth.\n" +
     "Measured on the Fusion model: 96 mm wheel, axle 6.9 in above the tiles, plate ends near 67°.\n" +
     "Flex moves the release back toward the pinch. The plate never squeezes more than about 7% of the diameter.\n" +
     "v = (ticks/1600) × speedAt1600 × (1 − 0.08 × feed)\n" +
@@ -753,8 +876,10 @@ function labels(s) {
   $("drive").value = String(s.drive);
   $("oDepth").textContent = s.depth.toFixed(1) + " in";
   $("oDrive").textContent = s.drive.toFixed(0) + " in";
+  $("placeY").min = (ROBOT_WIDTH_IN / 2).toFixed(1);
   $("oSide").textContent = s.side.toFixed(0) + " in";
-  $("oDist").textContent = s.exitFromWall.toFixed(1) + " in";
+  $("oHead").textContent = s.heading.toFixed(0) + "°";
+  $("oDist").textContent = s.exitY.toFixed(1) + " in";
   $("oFlex").textContent = (s.flex * 100).toFixed(0) + "%";
   $("oHeight").textContent = s.height.toFixed(2) + " in";
   $("oAngle").textContent = s.angle.toFixed(1) + "°";
@@ -790,8 +915,8 @@ function randomThrows() {
   for (let i = 0; i < n; i++) {
     const v = Math.max(20, s.v + (Math.random() * 2 - 1) * s.vTol);
     const angle = s.angle + (Math.random() * 2 - 1) * s.angTol;
-    const y = s.lat + (Math.random() * 2 - 1) * (s.width / 2);
-    const kind = bucketCall(fly(v, angle, -s.dist, s.height, s.drag), y, 0);
+    const cross = (Math.random() * 2 - 1) * (s.width / 2);
+    const kind = callOne(shot(s, v, angle, cross)).kind;
     if (kind === "in") made++;
     else if (kind === "roof") roof++;
     else if (kind === "miss") plane++;
@@ -799,7 +924,7 @@ function randomThrows() {
   }
   const pct = (100 * made / n).toFixed(0);
   $("stats").innerHTML =
-    `drive ${s.drive.toFixed(0)} in, side ${s.side.toFixed(0)} in, speed ${s.v.toFixed(0)} ±${s.vTol.toFixed(0)} in/s, angle ${s.angle.toFixed(1)} ±${s.angTol.toFixed(1)}°, path ±${(s.width / 2).toFixed(1)} in\n` +
+    `drive ${s.drive.toFixed(0)} in, side ${s.side.toFixed(0)} in, heading ${s.heading.toFixed(0)}°, speed ${s.v.toFixed(0)} ±${s.vTol.toFixed(0)} in/s, angle ${s.angle.toFixed(1)} ±${s.angTol.toFixed(1)}°, path ±${(s.width / 2).toFixed(1)} in\n` +
     `in the bucket: ${made} of ${n} (${pct}%)\n` +
     `missed: ${n - made}    hits the roof ${roof}    outside the house ${wide}    never entered ${plane}\n` +
     `<div class="bar"><span style="width:${pct}%"></span></div>`;
